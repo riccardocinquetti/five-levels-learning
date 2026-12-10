@@ -1,6 +1,10 @@
 ---
 name: five-levels-learning
 description: "Learn, teach or explain ANY topic or skill with the 5-level ladder from WIRED's 5 Levels of Difficulty (child, teen, college, grad, expert), as a full learning system: explains a concept at all five levels with fitting examples; places the learner on the ladder; builds the bridge to the next level (what to know and how: methods, books, papers, videos, courses, exit tests); tutors, quizzes and runs level exams with spaced review. Use it whenever someone wants to learn, study, revise or master something or prepare for an exam; asks to be quizzed or tested on a topic; wants something explained in 5 levels or beginner to expert; wants a study plan, roadmap, curriculum or reading/watch list; asks what their level is or how to reach the next one, including CEFR language levels (A2 to B2), chess ratings, belts, music grades, job seniority. Any domain, any language (e.g. \"spiegami X in 5 livelli\", \"voglio imparare X\", \"interrogami su X\", \"piano di studio per il B2\"), even if WIRED or levels are never mentioned."
+license: MIT
+metadata:
+  version: "1.0.0"
+  repository: "https://github.com/riccardocinquetti/five-levels-learning"
 ---
 
 # Five Levels Learning

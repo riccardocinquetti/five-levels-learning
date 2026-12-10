@@ -1,18 +1,23 @@
 # five-levels-learning
 
+[![CI](https://github.com/riccardocinquetti/five-levels-learning/actions/workflows/ci.yml/badge.svg)](https://github.com/riccardocinquetti/five-levels-learning/actions/workflows/ci.yml)
+[![Licenza: MIT](https://img.shields.io/badge/licenza-MIT-blue.svg)](LICENSE)
+
 Una skill per Claude che trasforma il formato dei video WIRED *5 Levels of Difficulty* (bambino → adolescente → universitario → dottorando → esperto) in un sistema di apprendimento completo, per **qualsiasi argomento** e in **qualsiasi lingua**.
 
 I video mostrano i gradini della scala. Questa skill costruisce **le scale tra un gradino e l'altro**: cosa cambia salendo di livello, cosa devi sapere, come impararlo (metodi, libri, articoli, video, corsi, comunità) e come dimostrare di esserci arrivato.
 
+*English summary [below](#english).*
+
 ## Cosa fa
 
-| Modalità | Esempio di richiesta | Cosa ottieni |
-|---|---|---|
-| **Spiega** | "Spiegami la crittografia a chiave pubblica in 5 livelli" | Lo stesso concetto ai 5 livelli: esempi scelti sulla persona, analogie con i loro limiti, un'autoverifica per livello |
-| **Colloca** | "A che livello sono sulla Rivoluzione francese?" | Il livello attuale con le prove, separando sapere e saper fare, più un'autoverifica di massimo 8 domande |
-| **Roadmap** | "Voglio capire l'armonia jazz, ho 5 ore a settimana" | Il passaggio al livello successivo: concetti soglia, prerequisiti, metodi con il perché, risorse verificate (come usarle e quanto tempo richiedono), piano settimanale, esame finale senza IA, primo passo da fare oggi |
-| **Tutor** | "Interrogami sul ciclo di Krebs" | Una domanda alla volta: prima provi tu, poi suggerimenti graduali, poi un biglietto d'uscita e flashcard |
-| **Esame** | "Sono davvero L3 sulle derivate?" | Una prova con la rubrica scritta prima, una soglia dell'80% e recupero mirato sui punti mancati |
+| Modalità | Esempio di richiesta | Cosa ottieni | Esempio reale |
+|---|---|---|---|
+| **Spiega** | "Spiegami la crittografia a chiave pubblica in 5 livelli" | Lo stesso concetto ai 5 livelli: esempi scelti sulla persona, analogie con i loro limiti, un'autoverifica per livello | [01](examples/01-spiega-crittografia/response.md) |
+| **Colloca** | "A che livello sono sulla Rivoluzione francese?" | Il livello attuale con le prove, separando sapere e saper fare, più un'autoverifica di massimo 8 domande | [02](examples/02-colloca-rivoluzione-francese/response.md) |
+| **Roadmap** | "Voglio capire l'armonia jazz, ho 5 ore a settimana" | Il passaggio al livello successivo: concetti soglia, prerequisiti, metodi con il perché, risorse verificate con modo d'uso e tempi, piano settimanale, esame finale senza IA, primo passo da fare oggi; più roadmap completa, mazzo Anki e calendario | [03](examples/03-roadmap-chitarra-jazz/response.md), [04 (EN)](examples/04-roadmap-interpretability-en/response.md) |
+| **Tutor** | "Interrogami sul ciclo di Krebs" | Una domanda alla volta: prima provi tu, poi suggerimenti graduali, poi un biglietto d'uscita e flashcard | — |
+| **Esame** | "Sono davvero L3 sulle derivate?" | Una prova con la rubrica scritta prima, una soglia dell'80% e recupero mirato sui punti mancati | — |
 
 Il metodo segue le prove scientifiche disponibili a dicembre 2026:
 - richiamo attivo e ripasso distanziato (Anki con FSRS);
@@ -20,18 +25,25 @@ Il metodo segue le prove scientifiche disponibili a dicembre 2026:
 - concetti soglia e curricolo a spirale;
 - pratica deliberata.
 
-L'IA fa da **tutor, non da stampella**: prima provi da solo, ci sono verifiche senza IA, e si tiene conto degli studi 2025–2026 sull'illusione di aver imparato.
+L'IA fa da **tutor, non da stampella**: prima provi da solo, ci sono verifiche senza IA, e si tiene conto degli studi 2025–2026 sull'illusione di aver imparato. Indice degli esempi, con le imprecisioni note di ciascuno: [examples/](examples/README.md).
 
 ## Installazione
 
-Scarica [`dist/five-levels-learning.skill`](dist/five-levels-learning.skill) e caricalo tra le Skill nelle impostazioni di Claude. In Claude Code puoi anche copiare la cartella [`five-levels-learning/`](five-levels-learning/) in `~/.claude/skills/`.
+**App di Claude (web, desktop):** scarica [`dist/five-levels-learning.skill`](dist/five-levels-learning.skill) e caricalo nella sezione Skill delle impostazioni.
+
+**Claude Code:** copia la cartella della skill tra le tue skill personali.
+
+```bash
+git clone https://github.com/riccardocinquetti/five-levels-learning.git
+cp -r five-levels-learning/five-levels-learning ~/.claude/skills/
+```
 
 La skill si attiva da sola quando chiedi di imparare, studiare, ripassare, essere interrogato o ricevere un piano di studio. Non serve nominare WIRED né i livelli.
 
 ## Struttura
 
 ```
-five-levels-learning/          la skill
+five-levels-learning/          la skill (è questa cartella che va installata)
 ├── SKILL.md                   istruzioni principali
 ├── references/                approfondimenti caricati solo quando servono
 │   ├── levels.md              i 5 livelli: registro, esempi, domande di verifica, collocazione
@@ -42,14 +54,16 @@ five-levels-learning/          la skill
 │   ├── tutoring.md            protocollo da tutor, prompt da copiare per qualsiasi IA
 │   └── examples.md            esempio completo per calibrare la qualità
 ├── assets/roadmap_template.md modello della roadmap
-├── scripts/                   Python 3, solo libreria standard
+├── scripts/                   Python 3.7+, solo libreria standard
 │   ├── make_anki_deck.py      domande/risposte → mazzo Anki importabile, con tag per livello
 │   ├── review_schedule.py     piano di ripasso distanziato (.md + calendario .ics), --lang, --skip
 │   └── check_links.py         controlla gli URL di una roadmap
-└── evals/                     i 4 casi di test con le verifiche
+└── evals/                     i 4 casi di test (non inclusi nel pacchetto)
 dist/five-levels-learning.skill  pacchetto pronto da installare
+examples/                      un output reale per ogni modalità
 benchmarks/                    tutte le esecuzioni di test, i voti e i risultati sull'attivazione
-examples/chitarra-jazz/        un output reale: risposta, roadmap, mazzo Anki, calendario
+tools/build_skill.py           validazione e build del pacchetto
+tests/                         test degli script e del pacchetto
 ```
 
 ## Come è stata verificata
@@ -73,26 +87,59 @@ Senza skill il modello resta forte sui contenuti e sulle fonti. La skill aggiung
 - esami finali controllabili e senza IA;
 - regole d'uso dell'IA e primo passo da fare oggi.
 
-**Attivazione automatica:** 26/26. Su 26 richieste, ciascuna ripetuta 3 volte, la skill scatta su tutte e 14 quelle di apprendimento e su nessuna delle 12 simili ma fuori tema. Dati in [`benchmarks/trigger-eval/`](benchmarks/trigger-eval/).
+**Attivazione automatica:** 26/26. Su 26 richieste, ciascuna ripetuta 3 volte, la skill scatta su tutte e 14 quelle di apprendimento e su nessuna delle 12 simili ma fuori tema.
 
 **Accuratezza:** nessuna risorsa inventata in nessuna esecuzione con la skill. I valutatori hanno ricontrollato più di 40 posizioni di accordi e tablature, i conti RSA e una ventina di fatti storici, senza trovare errori.
 
-Il confronto affiancato si apre in [`benchmarks/review-iteration-3.html`](benchmarks/review-iteration-3.html): scaricalo e aprilo nel browser.
+Dettagli, metodo e limiti in [benchmarks/](benchmarks/README.md). Il confronto affiancato è in [`benchmarks/review-iteration-3.html`](benchmarks/review-iteration-3.html): scaricalo e aprilo nel browser.
 
 ## Limiti noti
 
-- **Link verificati tramite ricerca web, non aperti uno per uno:** l'ambiente di test non permetteva connessioni dirette. Prima di usare una roadmap, lancia `python scripts/check_links.py roadmap.md` sul tuo computer.
+- **Link verificati tramite ricerca web, non aperti uno per uno:** l'ambiente di test non permetteva connessioni dirette. Prima di usare una roadmap, lancia `check_links.py` sul tuo computer (vedi sotto).
 - **Più lenta e più cara:** con la skill una risposta richiede circa il doppio di tempo e token, perché verifica le fonti e prepara roadmap, mazzo Anki e calendario.
 - **Poche esecuzioni:** ogni caso è stato eseguito una volta per configurazione, quindi le percentuali sono indicative.
 - **Ultimi ritocchi non ritestati:** gli ultimi chiarimenti alle istruzioni (calendario generato prima della tabella settimanale, chiave dell'autovalutazione solo nel file) non sono passati da un nuovo test completo.
 
-## Uso degli script
+## Gli script
+
+Funzionano anche da soli, senza Claude:
 
 ```bash
+# flashcard (tabella Markdown, blocchi D:/R: o Q:/A:, JSON, TSV) → file da importare in Anki
 python five-levels-learning/scripts/make_anki_deck.py carte.md --deck "Jazz::L1-L2" --topic "Armonia jazz" -o mazzo.txt
-python five-levels-learning/scripts/review_schedule.py --start 2026-12-14 --titles "Note guida|ii-V-I|Blues in Fa" --gap-days 2 --lang it --skip 2026-12-24,2026-12-25 --out-md piano.md --out-ics piano.ics
+
+# piano di ripasso distanziato (+1, +3, +7, +14, +30 giorni) in Markdown e calendario .ics
+python five-levels-learning/scripts/review_schedule.py --start 2026-12-14 --titles "Note guida|ii-V-I|Blues in Fa" \
+  --gap-days 2 --lang it --skip 2026-12-24,2026-12-25 --out-md piano.md --out-ics piano.ics
+
+# controllo dei link di una roadmap (esce con 1 se ce n'è almeno uno rotto)
 python five-levels-learning/scripts/check_links.py roadmap.md
 ```
+
+## Sviluppo
+
+```bash
+python -m unittest discover -s tests -v   # test (solo libreria standard)
+python tools/build_skill.py               # valida la skill e ricostruisce dist/five-levels-learning.skill
+python tools/build_skill.py --check       # fallisce se dist/ non è allineato al sorgente
+```
+
+Dopo ogni modifica alla cartella `five-levels-learning/`, ricostruisci il pacchetto e fai il commit anche di `dist/`. La CI controlla che sia aggiornato, lancia i test su Linux e Windows ed esegue la validazione: per quella installa `pyyaml`, che in locale è facoltativo. Le versioni sono descritte nel [CHANGELOG](CHANGELOG.md).
+
+## English
+
+**five-levels-learning** is a Claude skill that turns WIRED's *5 Levels of Difficulty* format (child → teen → college student → grad student → expert) into a learning system for any topic, in any language. It has five modes:
+- **explain** a concept at all five levels, with personalised examples and stated analogy limits;
+- **place** the learner on the ladder, with knowing and doing assessed separately;
+- **build the bridge** to the next level: threshold concepts, prerequisites, methods with the reason for each, verified resources with how to use them and the time they take, a weekly plan with spaced review, a checkable AI-free exit test and a first step for today;
+- **tutor** one question at a time;
+- **examine** whether a level is really reached.
+
+The methods follow the evidence as of December 2026: retrieval and spacing, worked examples, threshold concepts, deliberate practice, and AI used as a tutor rather than a crutch.
+
+**Install:** upload [`dist/five-levels-learning.skill`](dist/five-levels-learning.skill) in Claude's Skills settings, or copy [`five-levels-learning/`](five-levels-learning/) into `~/.claude/skills/` for Claude Code.
+
+**Results:** over four test iterations, replies with the skill met 94–100% of the assertions, against 64–78% without it. Trigger accuracy was 26/26. Graders found no invented resources. See [benchmarks/](benchmarks/README.md) and one real output per mode in [examples/](examples/README.md). The skill's own instructions are in English and its output follows the learner's language.
 
 ## Licenza
 

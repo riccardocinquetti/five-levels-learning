@@ -1,0 +1,238 @@
+"""Tests for the skill's helper scripts and the build tool (standard library only).
+
+Run from the repository root:
+    python -m unittest discover -s tests -v
+"""
+from __future__ import annotations
+
+import contextlib
+import io
+import json
+import re
+import sys
+import tempfile
+import unittest
+import urllib.error
+from datetime import date
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parent.parent
+SKILL = ROOT / "five-levels-learning"
+sys.path.insert(0, str(SKILL / "scripts"))
+sys.path.insert(0, str(ROOT / "tools"))
+
+import build_skill  # noqa: E402
+import check_links  # noqa: E402
+import make_anki_deck  # noqa: E402
+import review_schedule  # noqa: E402
+
+
+def quiet(fn, *args, **kwargs):
+    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+        return fn(*args, **kwargs)
+
+
+class AnkiDeckTests(unittest.TestCase):
+    def test_markdown_table_with_level_and_tags(self):
+        text = ("| Domanda | Risposta | Livello | Tags |\n|---|---|---|---|\n"
+                "| Cos'è un ii-V-I? | Una cadenza **II-V-I** | L2 | jazz armonia |\n")
+        cards = make_anki_deck.parse(text)
+        self.assertEqual(len(cards), 1)
+        self.assertEqual(cards[0]["level"], "L2")
+        self.assertEqual(cards[0]["tags"], ["jazz", "armonia"])
+
+    def test_qa_blocks_in_italian_and_multiline(self):
+        text = "D: Prima domanda\nsegue qui\nR: Risposta\nLivello: L3\n\nD: Seconda\nR: Due"
+        cards = make_anki_deck.parse(text)
+        self.assertEqual([c["front"] for c in cards], ["Prima domanda\nsegue qui", "Seconda"])
+        self.assertEqual(cards[0]["level"], "L3")
+
+    def test_json_tsv_and_semicolon_inputs(self):
+        js = json.dumps([{"front": "a", "back": "b", "level": "L1", "tags": ["x"]}])
+        self.assertEqual(make_anki_deck.parse(js)[0]["tags"], ["x"])
+        self.assertEqual(make_anki_deck.parse("front\tback\nq1\ta1\tL4\n")[0]["level"], "L4")
+        self.assertEqual(make_anki_deck.parse("Capitale d'Italia ; Roma\n")[0]["back"], "Roma")
+        self.assertEqual(make_anki_deck.parse("domanda;risposta\nUno;Due\n")[0]["front"], "Uno")  # header skipped
+
+    def test_markdown_starting_with_a_link_is_not_json(self):
+        cards = make_anki_deck.parse("[Intro](https://example.com)\n\nQ: Uno?\nA: Sì")
+        self.assertEqual(len(cards), 1)
+
+    def test_fields_are_escaped_for_anki(self):
+        field = make_anki_deck.to_field('"Citazione" con **grassetto**, `code`<br>riga\ttab')
+        self.assertFalse(field.startswith('"'), "a leading raw quote breaks Anki's importer")
+        self.assertIn("<b>grassetto</b>", field)
+        self.assertIn("<code>code</code>", field)
+        self.assertIn("<br>riga", field)
+        self.assertNotIn("\t", field)
+
+    def test_build_output_headers_tags_and_dedup(self):
+        cards = [{"front": "q", "back": "a", "level": None, "tags": []}] * 2
+        out = make_anki_deck.build(cards, "Deck::Sub", "Armonia jazz", "l2").splitlines()
+        self.assertEqual(out[:5], ["#separator:tab", "#html:true", "#notetype:Basic",
+                                   "#deck:Deck::Sub", "#tags column:3"])
+        self.assertEqual(len(out), 6, "duplicate card should be dropped")
+        self.assertEqual(out[5].split("\t")[2], "level::L2 armonia_jazz five_levels")
+
+    def test_cli_writes_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            src = Path(d, "c.md")
+            src.write_text("Q: uno\nA: due\n", encoding="utf-8")
+            self.assertEqual(quiet(make_anki_deck.main, [str(src), "-o", str(Path(d, "o.txt"))]), 0)
+            self.assertEqual(len(Path(d, "o.txt").read_text(encoding="utf-8").splitlines()), 6)
+            bom = Path(d, "bom.md")
+            bom.write_bytes("\ufeffQ: uno\nA: due\n".encode("utf-8"))  # files saved by Windows editors
+            self.assertEqual(quiet(make_anki_deck.main, [str(bom), "-o", str(Path(d, "b.txt"))]), 0)
+            self.assertNotIn("\ufeff", Path(d, "b.txt").read_text(encoding="utf-8"))
+            empty = Path(d, "e.md")
+            empty.write_text("nothing here", encoding="utf-8")
+            self.assertEqual(quiet(make_anki_deck.main, [str(empty)]), 1)
+
+
+class ReviewScheduleTests(unittest.TestCase):
+    def run_schedule(self, *extra):
+        d = tempfile.mkdtemp()
+        md, ics = Path(d, "s.md"), Path(d, "s.ics")
+        args = ["--start", "2026-12-21", "--titles", "A|B|C|D", "--gap-days", "2",
+                "--topic", "Jazz", "--out-md", str(md), "--out-ics", str(ics), *extra]
+        self.assertEqual(quiet(review_schedule.main, args), 0)
+        return md.read_text(encoding="utf-8"), ics.read_bytes()
+
+    @staticmethod
+    def table(md: str) -> list[list[str]]:
+        rows = [r for r in md.splitlines() if re.match(r"^\| \d{4}-", r)]
+        return [[c.strip() for c in r.strip("|").split("|")] for r in rows]
+
+    def test_reviews_follow_intervals(self):
+        md, _ = self.run_schedule()
+        rows = {r[0][:10]: r for r in self.table(md)}
+        self.assertIn("A (#1)", rows["2026-12-22"][2])  # +1
+        self.assertIn("A (#2)", rows["2026-12-24"][2])  # +3
+        self.assertIn("A (#5)", rows["2027-01-20"][2])  # +30
+        reviews = sum(len(re.findall(r"\(#\d\)", r[2])) for r in rows.values())
+        self.assertEqual(reviews, 4 * 5)
+
+    def test_skip_moves_sessions_and_reviews_without_same_day_duplicates(self):
+        skip = {"2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-01"}
+        md, ics = self.run_schedule("--skip", ",".join(sorted(skip)))
+        rows = self.table(md)
+        self.assertFalse({r[0][:10] for r in rows} & skip, "an event landed on a skipped day")
+        for r in rows:
+            items = re.findall(r"(\w) \(#\d\)", r[2])
+            self.assertEqual(len(items), len(set(items)), f"same item twice on {r[0]}")
+        starts = re.findall(rb"DTSTART:(\d{8})", ics)
+        self.assertFalse({s.decode() for s in starts} & {d.replace("-", "") for d in skip})
+
+    def test_language_labels(self):
+        md, ics = self.run_schedule("--lang", "it")
+        self.assertIn("piano di studio e ripasso distanziato", md)
+        self.assertIn("(lun)", md)
+        self.assertIn("Ripasso Jazz:".encode(), ics)
+        self.assertNotIn(b"Review", ics)
+
+    def test_ics_is_well_formed(self):
+        _, ics = self.run_schedule("--titles", "Un titolo molto lungo con accenti àèìòù e virgole, punti; e altro|B")
+        self.assertTrue(ics.endswith(b"\r\n"))
+        self.assertNotIn(b"\r\r", ics, "text-mode write doubled the carriage returns (Windows bug)")
+        lines = ics.split(b"\r\n")[:-1]
+        self.assertNotIn(b"\n", b"".join(lines), "bare LF inside the calendar")
+        self.assertTrue(all(len(line) <= 75 for line in lines), "line longer than 75 octets")
+        unfolded = ics.replace(b"\r\n ", b"").decode("utf-8")  # also proves folding never split a character
+        self.assertEqual(unfolded.count("BEGIN:VEVENT"), unfolded.count("END:VEVENT"))
+        uids = re.findall(r"^UID:(.+)$", unfolded, re.MULTILINE)
+        self.assertEqual(len(uids), len(set(uids)))
+        self.assertIn(r"virgole\, punti\; e altro", unfolded)
+
+    def test_plan_file_input(self):
+        with tempfile.TemporaryDirectory() as d:
+            plan = Path(d, "p.json")
+            plan.write_text(json.dumps([{"date": "2027-01-04", "title": "X", "minutes": 30}]), encoding="utf-8")
+            args = ["--plan", str(plan), "--out-md", str(Path(d, "m.md")), "--out-ics", str(Path(d, "c.ics"))]
+            self.assertEqual(quiet(review_schedule.main, args), 0)
+            self.assertIn("| 2027-01-04 (Mon) | X | — | 30 |", Path(d, "m.md").read_text(encoding="utf-8"))
+
+    def test_bump(self):
+        skip = {date(2026, 12, 25), date(2026, 12, 26)}
+        self.assertEqual(review_schedule.bump(date(2026, 12, 25), skip), date(2026, 12, 27))
+        self.assertEqual(review_schedule.bump(date(2026, 12, 24), skip), date(2026, 12, 24))
+
+
+class CheckLinksTests(unittest.TestCase):
+    def test_extract_handles_wikipedia_style_urls_and_markdown(self):
+        text = ("[Mercurio](https://it.wikipedia.org/wiki/Mercurio_(astronomia)), "
+                "https://it.wikipedia.org/wiki/L'Aquila. (vedi https://example.com/a). "
+                "Template: https://example.com/{slug} e di nuovo https://example.com/a")
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d, "r.md")
+            p.write_text(text, encoding="utf-8")
+            urls = check_links.extract([str(p)])
+        self.assertEqual(urls, ["https://it.wikipedia.org/wiki/Mercurio_(astronomia)",
+                                "https://it.wikipedia.org/wiki/L'Aquila",
+                                "https://example.com/a"])
+
+    def fake(self, outcomes):
+        calls = iter(outcomes)
+
+        def request(url, method, timeout, ctx):
+            outcome = next(calls)
+            if isinstance(outcome, Exception):
+                raise outcome
+            return outcome
+        return mock.patch.object(check_links, "request", side_effect=request)
+
+    @staticmethod
+    def http(code):
+        return urllib.error.HTTPError("u", code, "x", {}, None)
+
+    def test_classification(self):
+        cases = [
+            ([(200, "u")], "OK"),
+            ([self.http(405), (200, "u")], "OK"),            # HEAD refused, GET works
+            ([self.http(404)], "BROKEN"),
+            ([self.http(403), self.http(403)], "BLOCKED?"),
+            ([urllib.error.URLError("Tunnel connection failed: 403 Forbidden")], "PROXY"),
+            ([urllib.error.URLError("Name or service not known")], "BROKEN"),
+        ]
+        for outcomes, expected in cases:
+            with self.subTest(expected=expected), self.fake(outcomes):
+                self.assertEqual(check_links.check("https://example.com", 1)["result"], expected)
+
+    def test_exit_code_only_fails_on_broken(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d, "r.md")
+            p.write_text("https://example.com/x", encoding="utf-8")
+            with self.fake([urllib.error.URLError("Tunnel connection failed: 403 Forbidden")]):
+                self.assertEqual(quiet(check_links.main, [str(p)]), 0)
+            with self.fake([self.http(404)]):
+                self.assertEqual(quiet(check_links.main, [str(p)]), 1)
+
+
+class SkillPackageTests(unittest.TestCase):
+    def test_skill_is_valid(self):
+        self.assertEqual(build_skill.validate(), [])
+
+    def test_package_contents_and_reproducibility(self):
+        names = [p.relative_to(SKILL).as_posix() for p in build_skill.files_to_pack()]
+        self.assertIn("SKILL.md", names)
+        self.assertFalse([n for n in names if n.startswith("evals/") or n.endswith(".pyc")])
+        self.assertEqual(build_skill.build_bytes(), build_skill.build_bytes())
+
+    def test_committed_package_is_up_to_date(self):
+        self.assertTrue(build_skill.DIST.exists(), "dist/ package missing")
+        self.assertEqual(build_skill.DIST.read_bytes(), build_skill.build_bytes(),
+                         "dist/ is stale: run python tools/build_skill.py")
+
+    def test_eval_cases_are_complete(self):
+        cases = sorted(p for p in (SKILL / "evals").iterdir() if p.is_dir())
+        self.assertGreaterEqual(len(cases), 4)
+        for case in cases:
+            with self.subTest(case=case.name):
+                self.assertTrue((case / "prompt.md").read_text(encoding="utf-8").strip())
+                self.assertIn(f"name: {case.name}", (case / "case.yaml").read_text(encoding="utf-8"))
+                graders = list((case / "graders").glob("*.md"))
+                self.assertGreaterEqual(len(graders), 10)
+
+
+if __name__ == "__main__":
+    unittest.main()

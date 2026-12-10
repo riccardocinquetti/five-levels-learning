@@ -1,0 +1,405 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Rivoluzione francese — 5 livelli
+BEGIN:VEVENT
+UID:9732e178fa610cf86b870197cca7866904da91f6@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261210T183000
+DTEND:20261210T194500
+SUMMARY:📘 Rivoluzione francese: Antico regime e bancarotta (Barbero + in
+ izio Vovelle)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:a0514bc5551c97c55965b8901f648ec6f9aa9cda@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261212T183000
+DTEND:20261212T194500
+SUMMARY:📘 Rivoluzione francese: 1787-89: dagli Stati generali all'Assemb
+ lea nazionale
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:0587fb66e180c431f845cfbc3172bb530d082e5a@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261215T183000
+DTEND:20261215T194500
+SUMMARY:📘 Rivoluzione francese: Estate 1789: Bastiglia\, Grande Paura\, 
+ 4 agosto\, Dichiarazione
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:c8b27a0dc61df647947f068a777770817aeb0253@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261217T183000
+DTEND:20261217T194500
+SUMMARY:📘 Rivoluzione francese: 1790-91: Chiesa\, Varennes\, Costituzion
+ e del 1791
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:d3708e882b7166c35a784eb9a1d9672ec9258e98@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261219T183000
+DTEND:20261219T194500
+SUMMARY:📘 Rivoluzione francese: 1792: guerra\, 10 agosto\, Repubblica
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:d2df556a02a8a09fe112c15ce610953ab5fa1a7a@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261222T183000
+DTEND:20261222T194500
+SUMMARY:📘 Rivoluzione francese: 1793: re giustiziato\, Vandea\, girondin
+ i\, legge dei sospetti
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:b81c43c14abef73aaacfbb5f1489ecba8a85152e@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261229T183000
+DTEND:20261229T194500
+SUMMARY:📘 Rivoluzione francese: 1794: Grande Terrore\, abolizione della 
+ schiavitù\, 9 termidoro
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:6606237ae42e9f2f80cbac4456c24b97969c9716@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270102T183000
+DTEND:20270102T194500
+SUMMARY:📘 Rivoluzione francese: 1795-99: Direttorio\, Italia\, Brumaio
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:8da2fe871e2de61faa38cf5ba16cc3196f4237f6@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270107T183000
+DTEND:20270107T193000
+SUMMARY:📘 Rivoluzione francese: Prova generale: catena causale e miti
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:371c6ab7f6a9927dd0bba98997f3c829d621a20a@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261211T183000
+DTEND:20261211T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: Antico regime e bancarotta (Barb
+ ero + inizio Vovelle)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Antico regime e bancarott
+ a (Barbero + inizio Vovelle) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:14c04a4a1d8136143e33189803c235d519a2fb2d@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261213T183000
+DTEND:20261213T184000
+SUMMARY:🔁 Ripasso Rivoluzione francese: Antico regime e bancarotta (Barb
+ ero + inizio Vovelle)\, 1787-89: dagli Stati generali all'Assemblea nazion
+ ale
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Antico regime e bancarott
+ a (Barbero + inizio Vovelle) (ripasso #2)\; 1787-89: dagli Stati generali 
+ all'Assemblea nazionale (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:142ffaacc9986962a76e3d96f0dbc2f9f4c22c53@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261215T182500
+DTEND:20261215T183000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1787-89: dagli Stati generali al
+ l'Assemblea nazionale
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1787-89: dagli Stati gene
+ rali all'Assemblea nazionale (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:3b895e13346e162d34681e6dac50775f527e58c5@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261216T183000
+DTEND:20261216T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: Estate 1789: Bastiglia\, Grande 
+ Paura\, 4 agosto\, Dichiarazione
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Estate 1789: Bastiglia\, 
+ Grande Paura\, 4 agosto\, Dichiarazione (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f7696a92710c2be721cf29dd595534ec5a04f2@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261217T182500
+DTEND:20261217T183000
+SUMMARY:🔁 Ripasso Rivoluzione francese: Antico regime e bancarotta (Barb
+ ero + inizio Vovelle)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Antico regime e bancarott
+ a (Barbero + inizio Vovelle) (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:aabe22794834e668bdb892bc99d3b29e482e8137@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261218T183000
+DTEND:20261218T184000
+SUMMARY:🔁 Ripasso Rivoluzione francese: Estate 1789: Bastiglia\, Grande 
+ Paura\, 4 agosto\, Dichiarazione\, 1790-91: Chiesa\, Varennes\, Costituzio
+ ne del 1791
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Estate 1789: Bastiglia\, 
+ Grande Paura\, 4 agosto\, Dichiarazione (ripasso #2)\; 1790-91: Chiesa\, V
+ arennes\, Costituzione del 1791 (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:978fdf6888b34f15d6ba67ee6797268eec7d146a@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261219T182500
+DTEND:20261219T183000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1787-89: dagli Stati generali al
+ l'Assemblea nazionale
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1787-89: dagli Stati gene
+ rali all'Assemblea nazionale (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:b4fdf6105442770f60faf9d81a11bb5d116bd6a1@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261220T183000
+DTEND:20261220T184000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1790-91: Chiesa\, Varennes\, Cos
+ tituzione del 1791\, 1792: guerra\, 10 agosto\, Repubblica
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1790-91: Chiesa\, Varenne
+ s\, Costituzione del 1791 (ripasso #2)\; 1792: guerra\, 10 agosto\, Repubb
+ lica (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261222T182000
+DTEND:20261222T183000
+SUMMARY:🔁 Ripasso Rivoluzione francese: Estate 1789: Bastiglia\, Grande 
+ Paura\, 4 agosto\, Dichiarazione\, 1792: guerra\, 10 agosto\, Repubblica
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Estate 1789: Bastiglia\, 
+ Grande Paura\, 4 agosto\, Dichiarazione (ripasso #3)\; 1792: guerra\, 10 a
+ gosto\, Repubblica (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c556736540b9f50d3fe84a14bd22f58820d4fd@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261223T183000
+DTEND:20261223T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1793: re giustiziato\, Vandea\, 
+ girondini\, legge dei sospetti
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1793: re giustiziato\, Va
+ ndea\, girondini\, legge dei sospetti (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:4f19d1ae3b8266dd4d0b5e1ed2613fd74d771017@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261227T183000
+DTEND:20261227T185500
+SUMMARY:🔁 Ripasso Rivoluzione francese: Antico regime e bancarotta (Barb
+ ero + inizio Vovelle)\, 1787-89: dagli Stati generali all'Assemblea nazion
+ ale\, 1790-91: Chiesa\, Varennes\, Costituzione del 1791 +2
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Antico regime e bancarott
+ a (Barbero + inizio Vovelle) (ripasso #4)\; 1787-89: dagli Stati generali 
+ all'Assemblea nazionale (ripasso #4)\; 1790-91: Chiesa\, Varennes\, Costit
+ uzione del 1791 (ripasso #3)\; 1792: guerra\, 10 agosto\, Repubblica (ripa
+ sso #3)\; 1793: re giustiziato\, Vandea\, girondini\, legge dei sospetti (
+ ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16f33b6d8abc5958f73fb5e63c650dc4f595e@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261229T182000
+DTEND:20261229T183000
+SUMMARY:🔁 Ripasso Rivoluzione francese: Estate 1789: Bastiglia\, Grande 
+ Paura\, 4 agosto\, Dichiarazione\, 1793: re giustiziato\, Vandea\, girondi
+ ni\, legge dei sospetti
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Estate 1789: Bastiglia\, 
+ Grande Paura\, 4 agosto\, Dichiarazione (ripasso #4)\; 1793: re giustiziat
+ o\, Vandea\, girondini\, legge dei sospetti (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:e03c5ce775dc4231f07e02110add8e9f38d8a59c@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20261230T183000
+DTEND:20261230T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1794: Grande Terrore\, abolizion
+ e della schiavitù\, 9 termidoro
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1794: Grande Terrore\, ab
+ olizione della schiavitù\, 9 termidoro (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:76fac4fcf102e068086446169bca41cf13ed7f8e@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270102T181500
+DTEND:20270102T183000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1790-91: Chiesa\, Varennes\, Cos
+ tituzione del 1791\, 1792: guerra\, 10 agosto\, Repubblica\, 1794: Grande 
+ Terrore\, abolizione della schiavitù\, 9 termidoro
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1790-91: Chiesa\, Varenne
+ s\, Costituzione del 1791 (ripasso #4)\; 1792: guerra\, 10 agosto\, Repubb
+ lica (ripasso #4)\; 1794: Grande Terrore\, abolizione della schiavitù\, 9
+  termidoro (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:610a2d302a763e2d8379c299908a8968e058c4bc@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270103T183000
+DTEND:20270103T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1795-99: Direttorio\, Italia\, B
+ rumaio
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1795-99: Direttorio\, Ita
+ lia\, Brumaio (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1fdeca07a6aa2813bd2b0ca662604cd8ee740e@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270105T183000
+DTEND:20270105T184500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1793: re giustiziato\, Vandea\, 
+ girondini\, legge dei sospetti\, 1794: Grande Terrore\, abolizione della s
+ chiavitù\, 9 termidoro\, 1795-99: Direttorio\, Italia\, Brumaio
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1793: re giustiziato\, Va
+ ndea\, girondini\, legge dei sospetti (ripasso #4)\; 1794: Grande Terrore\
+ , abolizione della schiavitù\, 9 termidoro (ripasso #3)\; 1795-99: Dirett
+ orio\, Italia\, Brumaio (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ae60fd9469e8481d892d7795219ef80ba51f57@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270108T183000
+DTEND:20270108T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: Prova generale: catena causale e
+  miti
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Prova generale: catena ca
+ usale e miti (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:40481b31346dcb1aa1bf8f91a200f313c7c48672@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270109T183000
+DTEND:20270109T184000
+SUMMARY:🔁 Ripasso Rivoluzione francese: Antico regime e bancarotta (Barb
+ ero + inizio Vovelle)\, 1795-99: Direttorio\, Italia\, Brumaio
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Antico regime e bancarott
+ a (Barbero + inizio Vovelle) (ripasso #5)\; 1795-99: Direttorio\, Italia\,
+  Brumaio (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:d295c8858a96cccf7d7aab7684c3e833d5f69345@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270110T183000
+DTEND:20270110T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: Prova generale: catena causale e
+  miti
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Prova generale: catena ca
+ usale e miti (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:dd735a6b60a87f3cc661335dc4d1ce18d6a64d90@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270111T183000
+DTEND:20270111T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1787-89: dagli Stati generali al
+ l'Assemblea nazionale
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1787-89: dagli Stati gene
+ rali all'Assemblea nazionale (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:02c84982efabe2b61cd02b6c8795b0903f48c40f@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270112T183000
+DTEND:20270112T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1794: Grande Terrore\, abolizion
+ e della schiavitù\, 9 termidoro
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1794: Grande Terrore\, ab
+ olizione della schiavitù\, 9 termidoro (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:c151a4e65ecbcea4e6fd4aa8272e0c200eea5507@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270114T183000
+DTEND:20270114T184000
+SUMMARY:🔁 Ripasso Rivoluzione francese: Estate 1789: Bastiglia\, Grande 
+ Paura\, 4 agosto\, Dichiarazione\, Prova generale: catena causale e miti
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Estate 1789: Bastiglia\, 
+ Grande Paura\, 4 agosto\, Dichiarazione (ripasso #5)\; Prova generale: cat
+ ena causale e miti (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:60dbb2cb75a5dec716c0b6c37a876ee28aee4809@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270116T183000
+DTEND:20270116T184000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1790-91: Chiesa\, Varennes\, Cos
+ tituzione del 1791\, 1795-99: Direttorio\, Italia\, Brumaio
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1790-91: Chiesa\, Varenne
+ s\, Costituzione del 1791 (ripasso #5)\; 1795-99: Direttorio\, Italia\, Br
+ umaio (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270118T183000
+DTEND:20270118T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1792: guerra\, 10 agosto\, Repub
+ blica
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1792: guerra\, 10 agosto\
+ , Repubblica (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:99c9d1ca2c9aaeb4fe0e626a09543f532b20d13e@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270121T183000
+DTEND:20270121T184000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1793: re giustiziato\, Vandea\, 
+ girondini\, legge dei sospetti\, Prova generale: catena causale e miti
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1793: re giustiziato\, Va
+ ndea\, girondini\, legge dei sospetti (ripasso #5)\; Prova generale: caten
+ a causale e miti (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7854a258c92260ba380e08312c250d5ca48144@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270128T183000
+DTEND:20270128T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1794: Grande Terrore\, abolizion
+ e della schiavitù\, 9 termidoro
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1794: Grande Terrore\, ab
+ olizione della schiavitù\, 9 termidoro (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:4472781ccad397fafd8a2f86fab2b945ae67070a@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270201T183000
+DTEND:20270201T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1795-99: Direttorio\, Italia\, B
+ rumaio
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1795-99: Direttorio\, Ita
+ lia\, Brumaio (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:5caaeea98cd900502f12979a63073e3134a211db@five-levels
+DTSTAMP:20261209T190419Z
+DTSTART:20270206T183000
+DTEND:20270206T183500
+SUMMARY:🔁 Ripasso Rivoluzione francese: Prova generale: catena causale e
+  miti
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Prova generale: catena ca
+ usale e miti (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-uscita-L1-L2-20270109@five-levels
+DTSTAMP:20261209T120000Z
+DTSTART:20270109T103000
+DTEND:20270109T111500
+SUMMARY:🏁 Rivoluzione francese: prova d'uscita L1→L2
+DESCRIPTION:Senza appunti né IA. Roadmap §2 e Appendice B (copri le chiav
+ i).
+END:VEVENT
+END:VCALENDAR

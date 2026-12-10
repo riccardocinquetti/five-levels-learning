@@ -1,0 +1,543 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:LLM interpretability — 5 levels
+BEGIN:VEVENT
+UID:e256b3bfaef3cd08550a1d132b2f2bd7ce7a87f6@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261209T190000
+DTEND:20261209T192500
+SUMMARY:📘 LLM interpretability: First step: guess the inside\, 3B1B ch.5
+  first 15 min\, correct drawing
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:ff0cbeacc7674682a95bb7d7f2573afcaacbc7e6@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261210T190000
+DTEND:20261210T205000
+SUMMARY:📘 LLM interpretability: 3B1B ch.5 transformers + Transformer Exp
+ lainer tokens/temperature
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:43743fee34a05904fd7ed144b79f37cf8b30334d@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261212T190000
+DTEND:20261212T205000
+SUMMARY:📘 LLM interpretability: Karpathy Deep Dive: pretraining part + s
+ ummary from memory
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:2628d8f1e30fb730405a1f32487eaa3c75bc5338@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261215T190000
+DTEND:20261215T205000
+SUMMARY:📘 LLM interpretability: 3B1B ch.6 attention + softmax by hand
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:56f7df5a7d092b7066c5cb07624988438eadd1db@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261217T190000
+DTEND:20261217T205000
+SUMMARY:📘 LLM interpretability: 3B1B ch.7 MLPs + forward pass drawn from
+  memory
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:b38fb17ca7020ebf273c0073014a13d88e28430f@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261219T190000
+DTEND:20261219T205000
+SUMMARY:📘 LLM interpretability: Retrieval quiz + Zoom In: features\, cir
+ cuits\, universality
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a8efac44cd65eef9c4a1b3f97e887461e1429bb@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261222T190000
+DTEND:20261222T205000
+SUMMARY:📘 LLM interpretability: Anthropic Tracing the thoughts (2025): c
+ ases + non-example
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:98f71ddbf5a2e7f918db673a8c72d49c4d81d6c5@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261226T190000
+DTEND:20261226T205000
+SUMMARY:📘 LLM interpretability: Induction heads: two-head circuit + 2-mi
+ n recording
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:99e64eb45bed960003f5bd8d8711e6548c3d0d68@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261229T190000
+DTEND:20261229T205000
+SUMMARY:📘 LLM interpretability: Neuronpedia / Gemma Scope 2: features fr
+ om your product domain + steering
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:b570b9d171a30c807812da9ae0474bdc2340ff53@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270102T190000
+DTEND:20270102T205000
+SUMMARY:📘 LLM interpretability: Code taster: Colab + TransformerLens\, G
+ PT-2 small top-5 tokens
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:6497ff1dbe5def2da16dea719952abedd2514fc9@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270105T190000
+DTEND:20270105T205000
+SUMMARY:📘 LLM interpretability: Build the 10-minute team talk
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:357018f462fb552f28675d9f81876a248fb9ece6@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270107T190000
+DTEND:20270107T205000
+SUMMARY:📘 LLM interpretability: Give/record the talk + misconception hun
+ ter
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:dc9d7d2156e9ad79131c6d2deb5e139444a18c7d@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270109T190000
+DTEND:20270109T205000
+SUMMARY:📘 LLM interpretability: Bridge 1 exit test (AI-free) + plan Brid
+ ge 2 prerequisites
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:ad71a5b4d610065a83bc4e683949e5b1993f972f@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261210T185500
+DTEND:20261210T190000
+SUMMARY:🔁 Review LLM interpretability: First step: guess the inside\, 3B
+ 1B ch.5 first 15 min\, correct drawing
+DESCRIPTION:Closed-book first\, then check. First step: guess the inside\, 
+ 3B1B ch.5 first 15 min\, correct drawing (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:371c6ab7f6a9927dd0bba98997f3c829d621a20a@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261211T190000
+DTEND:20261211T190500
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.5 transformers + Transfor
+ mer Explainer tokens/temperature
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.5 transformers + Transf
+ ormer Explainer tokens/temperature (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:3944f83dab9c8e7085cace0df46853d93590c27e@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261212T185500
+DTEND:20261212T190000
+SUMMARY:🔁 Review LLM interpretability: First step: guess the inside\, 3B
+ 1B ch.5 first 15 min\, correct drawing
+DESCRIPTION:Closed-book first\, then check. First step: guess the inside\, 
+ 3B1B ch.5 first 15 min\, correct drawing (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:14c04a4a1d8136143e33189803c235d519a2fb2d@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261213T190000
+DTEND:20261213T191000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.5 transformers + Transfor
+ mer Explainer tokens/temperature\, Karpathy Deep Dive: pretraining part + 
+ summary from memory
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.5 transformers + Transf
+ ormer Explainer tokens/temperature (review #2)\; Karpathy Deep Dive: pretr
+ aining part + summary from memory (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:142ffaacc9986962a76e3d96f0dbc2f9f4c22c53@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261215T185500
+DTEND:20261215T190000
+SUMMARY:🔁 Review LLM interpretability: Karpathy Deep Dive: pretraining p
+ art + summary from memory
+DESCRIPTION:Closed-book first\, then check. Karpathy Deep Dive: pretraining
+  part + summary from memory (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:3b895e13346e162d34681e6dac50775f527e58c5@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261216T190000
+DTEND:20261216T191000
+SUMMARY:🔁 Review LLM interpretability: First step: guess the inside\, 3B
+ 1B ch.5 first 15 min\, correct drawing\, 3B1B ch.6 attention + softmax by 
+ hand
+DESCRIPTION:Closed-book first\, then check. First step: guess the inside\, 
+ 3B1B ch.5 first 15 min\, correct drawing (review #3)\; 3B1B ch.6 attention
+  + softmax by hand (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f7696a92710c2be721cf29dd595534ec5a04f2@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261217T185500
+DTEND:20261217T190000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.5 transformers + Transfor
+ mer Explainer tokens/temperature
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.5 transformers + Transf
+ ormer Explainer tokens/temperature (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:aabe22794834e668bdb892bc99d3b29e482e8137@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261218T190000
+DTEND:20261218T191000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.6 attention + softmax by 
+ hand\, 3B1B ch.7 MLPs + forward pass drawn from memory
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.6 attention + softmax b
+ y hand (review #2)\; 3B1B ch.7 MLPs + forward pass drawn from memory (revi
+ ew #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:978fdf6888b34f15d6ba67ee6797268eec7d146a@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261219T185500
+DTEND:20261219T190000
+SUMMARY:🔁 Review LLM interpretability: Karpathy Deep Dive: pretraining p
+ art + summary from memory
+DESCRIPTION:Closed-book first\, then check. Karpathy Deep Dive: pretraining
+  part + summary from memory (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:b4fdf6105442770f60faf9d81a11bb5d116bd6a1@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261220T190000
+DTEND:20261220T191000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.7 MLPs + forward pass dra
+ wn from memory\, Retrieval quiz + Zoom In: features\, circuits\, universal
+ ity
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.7 MLPs + forward pass d
+ rawn from memory (review #2)\; Retrieval quiz + Zoom In: features\, circui
+ ts\, universality (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261222T185000
+DTEND:20261222T190000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.6 attention + softmax by 
+ hand\, Retrieval quiz + Zoom In: features\, circuits\, universality
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.6 attention + softmax b
+ y hand (review #3)\; Retrieval quiz + Zoom In: features\, circuits\, unive
+ rsality (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c556736540b9f50d3fe84a14bd22f58820d4fd@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261223T190000
+DTEND:20261223T191000
+SUMMARY:🔁 Review LLM interpretability: First step: guess the inside\, 3B
+ 1B ch.5 first 15 min\, correct drawing\, Anthropic Tracing the thoughts (2
+ 025): cases + non-example
+DESCRIPTION:Closed-book first\, then check. First step: guess the inside\, 
+ 3B1B ch.5 first 15 min\, correct drawing (review #4)\; Anthropic Tracing t
+ he thoughts (2025): cases + non-example (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:525d2feed22e48d9616b57780131b10837776b7a@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261226T183500
+DTEND:20261226T190000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.5 transformers + Transfor
+ mer Explainer tokens/temperature\, Karpathy Deep Dive: pretraining part + 
+ summary from memory\, 3B1B ch.7 MLPs + forward pass drawn from memory +2
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.5 transformers + Transf
+ ormer Explainer tokens/temperature (review #4)\; Karpathy Deep Dive: pretr
+ aining part + summary from memory (review #4)\; 3B1B ch.7 MLPs + forward p
+ ass drawn from memory (review #3)\; Retrieval quiz + Zoom In: features\, c
+ ircuits\, universality (review #3)\; Anthropic Tracing the thoughts (2025)
+ : cases + non-example (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:4f19d1ae3b8266dd4d0b5e1ed2613fd74d771017@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261227T190000
+DTEND:20261227T190500
+SUMMARY:🔁 Review LLM interpretability: Induction heads: two-head circuit
+  + 2-min recording
+DESCRIPTION:Closed-book first\, then check. Induction heads: two-head circu
+ it + 2-min recording (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16f33b6d8abc5958f73fb5e63c650dc4f595e@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261229T184500
+DTEND:20261229T190000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.6 attention + softmax by 
+ hand\, Anthropic Tracing the thoughts (2025): cases + non-example\, Induct
+ ion heads: two-head circuit + 2-min recording
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.6 attention + softmax b
+ y hand (review #4)\; Anthropic Tracing the thoughts (2025): cases + non-ex
+ ample (review #3)\; Induction heads: two-head circuit + 2-min recording (r
+ eview #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:e03c5ce775dc4231f07e02110add8e9f38d8a59c@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20261230T190000
+DTEND:20261230T190500
+SUMMARY:🔁 Review LLM interpretability: Neuronpedia / Gemma Scope 2: feat
+ ures from your product domain + steering
+DESCRIPTION:Closed-book first\, then check. Neuronpedia / Gemma Scope 2: fe
+ atures from your product domain + steering (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:76fac4fcf102e068086446169bca41cf13ed7f8e@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270102T184000
+DTEND:20270102T190000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.7 MLPs + forward pass dra
+ wn from memory\, Retrieval quiz + Zoom In: features\, circuits\, universal
+ ity\, Induction heads: two-head circuit + 2-min recording +1
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.7 MLPs + forward pass d
+ rawn from memory (review #4)\; Retrieval quiz + Zoom In: features\, circui
+ ts\, universality (review #4)\; Induction heads: two-head circuit + 2-min 
+ recording (review #3)\; Neuronpedia / Gemma Scope 2: features from your pr
+ oduct domain + steering (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:610a2d302a763e2d8379c299908a8968e058c4bc@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270103T190000
+DTEND:20270103T190500
+SUMMARY:🔁 Review LLM interpretability: Code taster: Colab + TransformerL
+ ens\, GPT-2 small top-5 tokens
+DESCRIPTION:Closed-book first\, then check. Code taster: Colab + Transforme
+ rLens\, GPT-2 small top-5 tokens (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1fdeca07a6aa2813bd2b0ca662604cd8ee740e@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270105T184500
+DTEND:20270105T190000
+SUMMARY:🔁 Review LLM interpretability: Anthropic Tracing the thoughts (2
+ 025): cases + non-example\, Neuronpedia / Gemma Scope 2: features from you
+ r product domain + steering\, Code taster: Colab + TransformerLens\, GPT-2
+  small top-5 tokens
+DESCRIPTION:Closed-book first\, then check. Anthropic Tracing the thoughts 
+ (2025): cases + non-example (review #4)\; Neuronpedia / Gemma Scope 2: fea
+ tures from your product domain + steering (review #3)\; Code taster: Colab
+  + TransformerLens\, GPT-2 small top-5 tokens (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:3fc4df55a5e9eee5f5940a14dc794c0af7059539@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270106T190000
+DTEND:20270106T190500
+SUMMARY:🔁 Review LLM interpretability: Build the 10-minute team talk
+DESCRIPTION:Closed-book first\, then check. Build the 10-minute team talk (
+ review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ae60fd9469e8481d892d7795219ef80ba51f57@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270108T190000
+DTEND:20270108T191500
+SUMMARY:🔁 Review LLM interpretability: First step: guess the inside\, 3B
+ 1B ch.5 first 15 min\, correct drawing\, Build the 10-minute team talk\, G
+ ive/record the talk + misconception hunter
+DESCRIPTION:Closed-book first\, then check. First step: guess the inside\, 
+ 3B1B ch.5 first 15 min\, correct drawing (review #5)\; Build the 10-minute
+  team talk (review #2)\; Give/record the talk + misconception hunter (revi
+ ew #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:40481b31346dcb1aa1bf8f91a200f313c7c48672@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270109T184500
+DTEND:20270109T190000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.5 transformers + Transfor
+ mer Explainer tokens/temperature\, Induction heads: two-head circuit + 2-m
+ in recording\, Code taster: Colab + TransformerLens\, GPT-2 small top-5 to
+ kens
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.5 transformers + Transf
+ ormer Explainer tokens/temperature (review #5)\; Induction heads: two-head
+  circuit + 2-min recording (review #4)\; Code taster: Colab + TransformerL
+ ens\, GPT-2 small top-5 tokens (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:d295c8858a96cccf7d7aab7684c3e833d5f69345@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270110T190000
+DTEND:20270110T191000
+SUMMARY:🔁 Review LLM interpretability: Give/record the talk + misconcept
+ ion hunter\, Bridge 1 exit test (AI-free) + plan Bridge 2 prerequisites
+DESCRIPTION:Closed-book first\, then check. Give/record the talk + misconce
+ ption hunter (review #2)\; Bridge 1 exit test (AI-free) + plan Bridge 2 pr
+ erequisites (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:dd735a6b60a87f3cc661335dc4d1ce18d6a64d90@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270111T190000
+DTEND:20270111T190500
+SUMMARY:🔁 Review LLM interpretability: Karpathy Deep Dive: pretraining p
+ art + summary from memory
+DESCRIPTION:Closed-book first\, then check. Karpathy Deep Dive: pretraining
+  part + summary from memory (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:02c84982efabe2b61cd02b6c8795b0903f48c40f@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270112T190000
+DTEND:20270112T191500
+SUMMARY:🔁 Review LLM interpretability: Neuronpedia / Gemma Scope 2: feat
+ ures from your product domain + steering\, Build the 10-minute team talk\,
+  Bridge 1 exit test (AI-free) + plan Bridge 2 prerequisites
+DESCRIPTION:Closed-book first\, then check. Neuronpedia / Gemma Scope 2: fe
+ atures from your product domain + steering (review #4)\; Build the 10-minu
+ te team talk (review #3)\; Bridge 1 exit test (AI-free) + plan Bridge 2 pr
+ erequisites (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c151a4e65ecbcea4e6fd4aa8272e0c200eea5507@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270114T190000
+DTEND:20270114T191000
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.6 attention + softmax by 
+ hand\, Give/record the talk + misconception hunter
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.6 attention + softmax b
+ y hand (review #5)\; Give/record the talk + misconception hunter (review #
+ 3)
+END:VEVENT
+BEGIN:VEVENT
+UID:60dbb2cb75a5dec716c0b6c37a876ee28aee4809@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270116T190000
+DTEND:20270116T191500
+SUMMARY:🔁 Review LLM interpretability: 3B1B ch.7 MLPs + forward pass dra
+ wn from memory\, Code taster: Colab + TransformerLens\, GPT-2 small top-5 
+ tokens\, Bridge 1 exit test (AI-free) + plan Bridge 2 prerequisites
+DESCRIPTION:Closed-book first\, then check. 3B1B ch.7 MLPs + forward pass d
+ rawn from memory (review #5)\; Code taster: Colab + TransformerLens\, GPT-
+ 2 small top-5 tokens (review #4)\; Bridge 1 exit test (AI-free) + plan Bri
+ dge 2 prerequisites (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270118T190000
+DTEND:20270118T190500
+SUMMARY:🔁 Review LLM interpretability: Retrieval quiz + Zoom In: feature
+ s\, circuits\, universality
+DESCRIPTION:Closed-book first\, then check. Retrieval quiz + Zoom In: featu
+ res\, circuits\, universality (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:fa309d5cc71458ae932b9a07084c899c3dfc7f79@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270119T190000
+DTEND:20270119T190500
+SUMMARY:🔁 Review LLM interpretability: Build the 10-minute team talk
+DESCRIPTION:Closed-book first\, then check. Build the 10-minute team talk (
+ review #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:99c9d1ca2c9aaeb4fe0e626a09543f532b20d13e@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270121T190000
+DTEND:20270121T191000
+SUMMARY:🔁 Review LLM interpretability: Anthropic Tracing the thoughts (2
+ 025): cases + non-example\, Give/record the talk + misconception hunter
+DESCRIPTION:Closed-book first\, then check. Anthropic Tracing the thoughts 
+ (2025): cases + non-example (review #5)\; Give/record the talk + misconcep
+ tion hunter (review #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:8247b2102ce1020472f9390fd3b7635ed9f23c65@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270123T190000
+DTEND:20270123T190500
+SUMMARY:🔁 Review LLM interpretability: Bridge 1 exit test (AI-free) + pl
+ an Bridge 2 prerequisites
+DESCRIPTION:Closed-book first\, then check. Bridge 1 exit test (AI-free) + 
+ plan Bridge 2 prerequisites (review #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:9dba175c7f3772ed584a12b56de69614675e23f4@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270125T190000
+DTEND:20270125T190500
+SUMMARY:🔁 Review LLM interpretability: Induction heads: two-head circuit
+  + 2-min recording
+DESCRIPTION:Closed-book first\, then check. Induction heads: two-head circu
+ it + 2-min recording (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7854a258c92260ba380e08312c250d5ca48144@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270128T190000
+DTEND:20270128T190500
+SUMMARY:🔁 Review LLM interpretability: Neuronpedia / Gemma Scope 2: feat
+ ures from your product domain + steering
+DESCRIPTION:Closed-book first\, then check. Neuronpedia / Gemma Scope 2: fe
+ atures from your product domain + steering (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:4472781ccad397fafd8a2f86fab2b945ae67070a@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270201T190000
+DTEND:20270201T190500
+SUMMARY:🔁 Review LLM interpretability: Code taster: Colab + TransformerL
+ ens\, GPT-2 small top-5 tokens
+DESCRIPTION:Closed-book first\, then check. Code taster: Colab + Transforme
+ rLens\, GPT-2 small top-5 tokens (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a191bc39b6475dae8207e21fbfa6e70d6d5fec2@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270204T190000
+DTEND:20270204T190500
+SUMMARY:🔁 Review LLM interpretability: Build the 10-minute team talk
+DESCRIPTION:Closed-book first\, then check. Build the 10-minute team talk (
+ review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:5caaeea98cd900502f12979a63073e3134a211db@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270206T190000
+DTEND:20270206T190500
+SUMMARY:🔁 Review LLM interpretability: Give/record the talk + misconcept
+ ion hunter
+DESCRIPTION:Closed-book first\, then check. Give/record the talk + misconce
+ ption hunter (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:c04acb2da3b6391b644b072f706644db273165f8@five-levels
+DTSTAMP:20261209T190128Z
+DTSTART:20270208T190000
+DTEND:20270208T190500
+SUMMARY:🔁 Review LLM interpretability: Bridge 1 exit test (AI-free) + pl
+ an Bridge 2 prerequisites
+DESCRIPTION:Closed-book first\, then check. Bridge 1 exit test (AI-free) + 
+ plan Bridge 2 prerequisites (review #5)
+END:VEVENT
+END:VCALENDAR

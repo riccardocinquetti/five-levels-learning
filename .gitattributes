@@ -1,0 +1,8 @@
+# Calendar files must keep CRLF line endings (RFC 5545): never convert them.
+*.ics -text
+# Build output: binary, rebuilt by tools/build_skill.py.
+*.skill binary
+# Generated pages and test outputs: keep them out of GitHub's language stats and diffs.
+benchmarks/review-iteration-3.html linguist-generated=true
+benchmarks/** linguist-documentation=true
+examples/** linguist-documentation=true

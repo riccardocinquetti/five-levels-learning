@@ -86,7 +86,7 @@ def load_plan(args) -> list[dict]:
     sessions = []
     if args.plan:
         p = Path(args.plan)
-        text = p.read_text(encoding="utf-8")
+        text = p.read_text(encoding="utf-8-sig")
         if p.suffix.lower() == ".json" or text.lstrip().startswith("["):
             for item in json.loads(text):
                 sessions.append({
@@ -221,7 +221,8 @@ def main(argv=None) -> int:
         lines += event(uid, start, args.review_minutes * len(items),
                        review_summary(T["review"], args.topic, items), desc)
     lines.append("END:VCALENDAR")
-    Path(args.out_ics).write_text("\r\n".join(lines) + "\r\n", encoding="utf-8")
+    # bytes, not text mode: on Windows text mode would turn every \r\n into \r\r\n
+    Path(args.out_ics).write_bytes(("\r\n".join(lines) + "\r\n").encode("utf-8"))
 
     print(f"{len(sessions)} study sessions, {sum(len(v) for v in reviews.values())} reviews on "
           f"{len(reviews)} days → {args.out_md}, {args.out_ics}")

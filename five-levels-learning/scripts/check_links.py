@@ -25,16 +25,28 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-URL_RE = re.compile(r"https?://[^\s<>\"'`\]\)|]+")
-TRAILING = ".,;:!?*_~"
+URL_RE = re.compile(r"https?://[^\s<>\"`\]|]+")
+TRAILING = ".,;:!?*_~'"
+
+
+def clean_url(u: str) -> str:
+    """Trim punctuation that ends a sentence or a Markdown link, keeping balanced
+    parentheses that belong to the URL (e.g. Wikipedia's Mercury_(planet))."""
+    while True:
+        before = u
+        u = u.rstrip(TRAILING)
+        while u.endswith(")") and u.count(")") > u.count("("):
+            u = u[:-1]
+        if u == before:
+            return u
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) five-levels-link-check/1.0"
 
 
 def extract(paths: list[str]) -> list[str]:
     urls = []
     for p in paths:
-        for m in URL_RE.finditer(Path(p).read_text(encoding="utf-8")):
-            u = m.group(0).rstrip(TRAILING)
+        for m in URL_RE.finditer(Path(p).read_text(encoding="utf-8-sig")):
+            u = clean_url(m.group(0))
             if "{" in u or "}" in u:  # template placeholders
                 continue
             urls.append(u)

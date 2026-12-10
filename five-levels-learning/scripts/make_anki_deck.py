@@ -45,6 +45,7 @@ def to_field(text: str) -> str:
     text = html.escape(text, quote=True)  # a leading " would otherwise be read as a CSV quote by Anki
     text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)        # **bold**
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)       # `code`
+    text = re.sub(r"&lt;br\s*/?&gt;", "<br>", text, flags=re.IGNORECASE)  # <br> typed in Markdown tables
     return text.replace("\r\n", "\n").replace("\n", "<br>").replace("\t", " ")
 
 
@@ -164,7 +165,10 @@ def parse_delimited(text: str) -> list[dict]:
 def parse(text: str) -> list[dict]:
     stripped = text.lstrip()
     if stripped.startswith("[") or stripped.startswith("{"):
-        return parse_json(text)
+        try:
+            return parse_json(text)
+        except (json.JSONDecodeError, AttributeError, TypeError):
+            pass  # e.g. a Markdown file that starts with a [link]
     if re.search(r"^\s*\|.*\|\s*$", text, re.MULTILINE):
         cards = parse_md_table(text)
         if cards:
@@ -209,7 +213,7 @@ def main(argv=None) -> int:
     ap.add_argument("-o", "--output", help="output .txt path (default: <input>_anki.txt)")
     args = ap.parse_args(argv)
 
-    text = sys.stdin.read() if args.input == "-" else Path(args.input).read_text(encoding="utf-8")
+    text = sys.stdin.read() if args.input == "-" else Path(args.input).read_text(encoding="utf-8-sig")
     cards = parse(text)
     if not cards:
         print("No cards found. Check the input format (see --help).", file=sys.stderr)
