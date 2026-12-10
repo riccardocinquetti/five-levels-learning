@@ -4,8 +4,9 @@
 The .skill file is a zip of the skill folder (top-level folder included),
 without evals/, __pycache__/, *.pyc and .DS_Store. Entries are sorted, carry
 a fixed timestamp and text files are stored with LF line endings, so the same
-sources always give a byte-identical file (on Windows too) and `--check` can
-tell whether the committed package is out of date.
+sources always give the same archive. `--check` compares the archives entry by
+entry (name, order, date, permissions, uncompressed bytes), so a different zlib
+on another OS does not make the committed package look out of date.
 
 Usage:
   python tools/build_skill.py            # validate + rebuild dist/
@@ -103,7 +104,9 @@ def included(rel: Path) -> bool:
 
 
 def files_to_pack(skill_dir: Path = SKILL_DIR) -> list[Path]:
-    return sorted(p for p in skill_dir.rglob("*") if p.is_file() and included(p.relative_to(skill_dir)))
+    files = [p for p in skill_dir.rglob("*") if p.is_file() and included(p.relative_to(skill_dir))]
+    # Sort on the POSIX string: Windows paths compare case-insensitively, which moves SKILL.md.
+    return sorted(files, key=lambda p: p.relative_to(skill_dir).as_posix())
 
 
 def read_for_zip(path: Path) -> bytes:
@@ -124,6 +127,16 @@ def build_bytes(skill_dir: Path = SKILL_DIR) -> bytes:
     return buf.getvalue()
 
 
+def entries(data: bytes) -> list[tuple]:
+    """What a package holds, independent of how zlib compressed it."""
+    with zipfile.ZipFile(io.BytesIO(data)) as zf:
+        return [(i.filename, i.date_time, i.external_attr, zf.read(i)) for i in zf.infolist()]
+
+
+def same_package(a: bytes, b: bytes) -> bool:
+    return a == b or entries(a) == entries(b)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     mode = ap.add_mutually_exclusive_group()
@@ -141,7 +154,7 @@ def main(argv=None) -> int:
 
     data = build_bytes()
     if args.check:
-        if not DIST.exists() or DIST.read_bytes() != data:
+        if not DIST.exists() or not same_package(DIST.read_bytes(), data):
             print(f"{DIST.relative_to(ROOT)} is out of date: run `python tools/build_skill.py` and commit it.")
             return 1
         print(f"{DIST.relative_to(ROOT)} is up to date.")

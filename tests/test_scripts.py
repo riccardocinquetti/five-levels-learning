@@ -14,6 +14,7 @@ import sys
 import tempfile
 import unittest
 import urllib.error
+import zipfile
 from datetime import date
 from pathlib import Path
 from unittest import mock
@@ -232,6 +233,7 @@ class SkillPackageTests(unittest.TestCase):
         names = [p.relative_to(SKILL).as_posix() for p in build_skill.files_to_pack()]
         self.assertIn("SKILL.md", names)
         self.assertFalse([n for n in names if n.startswith("evals/") or n.endswith(".pyc")])
+        self.assertEqual(names, sorted(names), "order must not depend on the OS")
         self.assertEqual(build_skill.build_bytes(), build_skill.build_bytes())
 
     def test_crlf_checkout_builds_the_same_package(self):
@@ -246,8 +248,23 @@ class SkillPackageTests(unittest.TestCase):
 
     def test_committed_package_is_up_to_date(self):
         self.assertTrue(build_skill.DIST.exists(), "dist/ package missing")
-        self.assertEqual(build_skill.DIST.read_bytes(), build_skill.build_bytes(),
-                         "dist/ is stale: run python tools/build_skill.py")
+        self.assertTrue(build_skill.same_package(build_skill.DIST.read_bytes(), build_skill.build_bytes()),
+                        "dist/ is stale: run python tools/build_skill.py")
+
+    def test_check_ignores_compression_but_not_content(self):
+        data = build_skill.build_bytes()
+        recompressed = io.BytesIO()
+        with zipfile.ZipFile(io.BytesIO(data)) as src, \
+                zipfile.ZipFile(recompressed, "w", zipfile.ZIP_DEFLATED, compresslevel=1) as dst:
+            for info in src.infolist():
+                dst.writestr(info, src.read(info), compresslevel=1)
+        self.assertTrue(build_skill.same_package(data, recompressed.getvalue()))
+        changed = io.BytesIO()
+        with zipfile.ZipFile(io.BytesIO(data)) as src, zipfile.ZipFile(changed, "w", zipfile.ZIP_DEFLATED) as dst:
+            for info in src.infolist():
+                body = src.read(info)
+                dst.writestr(info, body + b"x" if info.filename.endswith("SKILL.md") else body)
+        self.assertFalse(build_skill.same_package(data, changed.getvalue()))
 
     def test_eval_cases_are_complete(self):
         cases = sorted(p for p in (SKILL / "evals").iterdir() if p.is_dir())
