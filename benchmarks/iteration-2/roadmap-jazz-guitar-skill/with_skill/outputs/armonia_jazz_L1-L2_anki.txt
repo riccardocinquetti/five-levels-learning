@@ -1,0 +1,52 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Armonia jazz chitarra::L1-L2
+#tags column:3
+Quanti semitoni ha una 3ª maggiore? Esempio da Do	4 semitoni (Do → Mi)	intervalli level::L1 armonia_jazz five_levels
+Quanti semitoni ha una 3ª minore? Esempio da Do	3 semitoni (Do → Mib)	intervalli level::L1 armonia_jazz five_levels
+Quanti semitoni ha una 5ª giusta?	7 semitoni (Do → Sol)	intervalli level::L1 armonia_jazz five_levels
+Quanti semitoni ha una 7ª minore?	10 semitoni (Do → Sib)	intervalli level::L1 armonia_jazz five_levels
+Quanti semitoni ha una 7ª maggiore?	11 semitoni (Do → Si)	intervalli level::L1 armonia_jazz five_levels
+Che cos'è il tritono? Esempio dentro G7	Intervallo di 6 semitoni (4ª aumentata / 5ª diminuita). In G7 è Si–Fa, cioè la 3ª e la 7ª dell'accordo	intervalli funzione level::L2 armonia_jazz five_levels
+Formula dell'accordo maj7 (es. Cmaj7)	1-3-5-7 → Do Mi Sol Si	accordi level::L2 armonia_jazz five_levels
+Formula dell'accordo di settima di dominante (es. C7)	1-3-5-b7 → Do Mi Sol Sib	accordi level::L2 armonia_jazz five_levels
+Formula dell'accordo m7 (es. Cm7)	1-b3-5-b7 → Do Mib Sol Sib	accordi level::L2 armonia_jazz five_levels
+Formula dell'accordo m7b5, semidiminuito (es. Cm7b5)	1-b3-b5-b7 → Do Mib Solb Sib	accordi level::L2 armonia_jazz five_levels
+Formula dell'accordo °7, diminuito (es. C°7)	1-b3-b5-bb7 → Do Mib Solb Sibb (= La)	accordi level::L2 armonia_jazz five_levels
+Da Cmaj7 a C7: quale nota cambia?	Si abbassa la 7ª: Si → Sib	accordi level::L2 armonia_jazz five_levels
+Da C7 a Cm7: quale nota cambia?	Si abbassa la 3ª: Mi → Mib	accordi level::L2 armonia_jazz five_levels
+Da Cm7 a Cm7b5: quale nota cambia?	Si abbassa la 5ª: Sol → Solb	accordi level::L2 armonia_jazz five_levels
+Che cosa significano CΔ, C-7, Cø, C°7?	Cmaj7 · Cm7 · Cm7b5 (semidiminuito) · Cdim7 (diminuito)	sigle level::L2 armonia_jazz five_levels
+Scala maggiore armonizzata: la qualità di ogni grado	Imaj7 · ii m7 · iii m7 · IVmaj7 · V7 · vi m7 · viiø (m7b5)	scala-armonizzata level::L2 armonia_jazz five_levels
+Accordi di settima di Do maggiore	Cmaj7 Dm7 Em7 Fmaj7 G7 Am7 Bm7b5	scala-armonizzata level::L2 armonia_jazz five_levels
+Accordi di settima di Fa maggiore	Fmaj7 Gm7 Am7 Bbmaj7 C7 Dm7 Em7b5	scala-armonizzata level::L2 armonia_jazz five_levels
+Accordi di settima di Sib maggiore	Bbmaj7 Cm7 Dm7 Ebmaj7 F7 Gm7 Am7b5	scala-armonizzata level::L2 armonia_jazz five_levels
+Funzioni: quali gradi sono tonica, sottodominante, dominante?	Tonica: I, iii, vi · Sottodominante: ii, IV · Dominante: V, vii	funzione level::L2 armonia_jazz five_levels
+Perché G7 "vuole" andare a C?	Contiene il tritono Si–Fa, instabile: il Fa scende al Mi, il Si sale al Do (in jazz spesso resta fermo come 7ª di Cmaj7)	funzione level::L2 armonia_jazz five_levels
+ii-V-I in Do	Dm7 – G7 – Cmaj7	ii-v-i level::L2 armonia_jazz five_levels
+ii-V-I in Fa	Gm7 – C7 – Fmaj7	ii-v-i level::L2 armonia_jazz five_levels
+ii-V-I in Sib	Cm7 – F7 – Bbmaj7	ii-v-i level::L2 armonia_jazz five_levels
+ii-V-I in Mib	Fm7 – Bb7 – Ebmaj7	ii-v-i level::L2 armonia_jazz five_levels
+ii-V-I in Sol	Am7 – D7 – Gmaj7	ii-v-i level::L2 armonia_jazz five_levels
+ii-V-i minore in Do minore	Dm7b5 – G7(b9) – Cm6 o Cm7	ii-v-i minore level::L2 armonia_jazz five_levels
+ii-V-i minore in Sol minore	Am7b5 – D7(b9) – Gm6 o Gm7	ii-v-i minore level::L2 armonia_jazz five_levels
+Che cosa sono le note guida?	La 3ª e la 7ª: definiscono la qualità dell'accordo (maj7, 7, m7…)	note-guida level::L2 armonia_jazz five_levels
+Regola della conduzione delle voci nel ii-V-I	La 7ª di ogni accordo scende di un semitono e diventa la 3ª del successivo; l'altra nota guida resta ferma	note-guida level::L2 armonia_jazz five_levels
+Shell voicing: che cosa omette e perché?	Omette la 5ª (e lascia la fondamentale al basso, se c'è un bassista): la qualità sta nella 3ª e nella 7ª	voicing level::L2 armonia_jazz five_levels
+Shell con fondamentale sulla 6ª corda: Cmaj7 / C7 / Cm7	<code>8-x-9-9-x-x</code> / <code>8-x-8-9-x-x</code> / <code>8-x-8-8-x-x</code>	voicing level::L2 armonia_jazz five_levels
+Shell con fondamentale sulla 5ª corda: Cmaj7 / C7 / Cm7	<code>x-3-2-4-x-x</code> / <code>x-3-2-3-x-x</code> / <code>x-3-1-3-x-x</code>	voicing level::L2 armonia_jazz five_levels
+Cm7b5 con fondamentale sulla 6ª e sulla 5ª corda	<code>8-x-8-8-7-x</code> / <code>x-3-4-3-4-x</code>	voicing level::L2 armonia_jazz five_levels
+Il ii-V-I in Do con le shell (Dm7 – G7 – Cmaj7)	<code>x-5-3-5-x-x</code> → <code>3-x-3-4-x-x</code> → <code>x-3-2-4-x-x</code>	voicing ii-v-i level::L2 armonia_jazz five_levels
+Ciclo delle quarte (12 tonalità)	C F Bb Eb Ab Db Gb B E A D G	tonalità level::L2 armonia_jazz five_levels
+Sigla del blues jazz in Fa (versione base)	F7 · Bb7 · F7 · Cm7 F7 · Bb7 · B°7 · F7 · D7 · Gm7 · C7 · F7 D7 · Gm7 C7	blues level::L2 armonia_jazz five_levels
+Blues jazz in Fa: che cos'è Cm7–F7 alla battuta 4?	Un ii–V verso Bb7, il IV grado	blues analisi level::L2 armonia_jazz five_levels
+Blues jazz in Fa: che cos'è D7 alla battuta 8?	Una dominante secondaria (V7/ii): porta a Gm7	blues analisi level::L2 armonia_jazz five_levels
+Blues jazz in Fa: che cos'è B°7 alla battuta 6?	Un diminuito di passaggio tra Bb7 e F7	blues analisi level::L2 armonia_jazz five_levels
+Turnaround I–VI–ii–V in Fa	F7 (o Fmaj7) – D7 – Gm7 – C7	blues level::L2 armonia_jazz five_levels
+Blues rock e blues jazz: che cosa cambia?	Stessa cornice I7–IV7–V7, ma con ii–V aggiunti, dominanti secondarie, turnaround e diminuiti di passaggio	blues level::L2 armonia_jazz five_levels
+Autumn Leaves (Sol minore), battute 1–4: analisi	Cm7–F7–Bbmaj7 = ii–V–I in Sib maggiore; Ebmaj7 = IV di Sib (VI di Sol minore)	autumn-leaves analisi level::L2 armonia_jazz five_levels
+Autumn Leaves, battute 5–7: analisi	Am7b5–D7–Gm = iiø–V–i in Sol minore	autumn-leaves analisi level::L2 armonia_jazz five_levels
+Comping swing: su quali tempi metti il metronomo?	Sul 2 e sul 4	ritmo level::L2 armonia_jazz five_levels
+Ritmo Charleston	Colpi sull'1 e sull'"e" del 2 (semiminima puntata + croma), accordi corti	ritmo level::L2 armonia_jazz five_levels
+Una tensione (9, 13) cambia la funzione di un accordo di dominante?	No: G7, G9 e G13 sono tutti accordi di dominante; la tensione aggiunge solo colore	tensioni level::L2 armonia_jazz five_levels

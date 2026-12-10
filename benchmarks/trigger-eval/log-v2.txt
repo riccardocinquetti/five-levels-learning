@@ -1,0 +1,28 @@
+Evaluating: Learn, teach or explain ANY topic or skill with the 5-level ladder from WIRED's 5 Levels of Difficulty (child, teen, college, grad, expert), as a full learning system: explains a concept at all five levels with fitting examples; places the learner on the ladder; builds the bridge to the next level (what to know and how: methods, books, papers, videos, courses, exit tests); tutors, quizzes and runs level exams with spaced review. Use it whenever someone wants to learn, study, revise or master something or prepare for an exam; asks to be quizzed or tested on a topic; wants something explained in 5 levels or beginner to expert; wants a study plan, roadmap, curriculum or reading/watch list; asks what their level is or how to reach the next one, including CEFR language levels (A2 to B2), chess ratings, belts, music grades, job seniority. Any domain, any language (e.g. \"spiegami X in 5 livelli\", \"voglio imparare X\", \"interrogami su X\", \"piano di studio per il B2\"), even if WIRED or levels are never mentioned.
+Results: 26/26 passed
+  [PASS] rate=3/3 expected=True: spiegami la blockchain come nei video di wired, dal bambino all'espert
+  [PASS] rate=3/3 expected=True: voglio imparare a fare il pane con lievito madre sul serio, ora faccio
+  [PASS] rate=3/3 expected=True: I'm a nurse and want to learn statistics properly so I can actually re
+  [PASS] rate=3/3 expected=True: quiz me on the Krebs cycle, I have an exam friday and I keep forgettin
+  [PASS] rate=3/3 expected=True: mi fai un piano di studio di 3 mesi per arrivare al B2 di tedesco? ade
+  [PASS] rate=3/3 expected=True: explain quantum entanglement at five levels of difficulty - my kid is 
+  [PASS] rate=3/3 expected=True: come passo dal livello intermedio all'avanzato negli scacchi? ho 1400 
+  [PASS] rate=3/3 expected=True: test me to see if I really understand derivatives at a college level, 
+  [PASS] rate=3/3 expected=True: what should I read and watch to go from knowing nothing about Byzantin
+  [PASS] rate=3/3 expected=True: ho fatto un corso base di python, come arrivo a capire davvero il mach
+  [PASS] rate=0/3 expected=False: riassumi questo articolo sulla crisi energetica in 5 punti: [testo inc
+  [PASS] rate=0/3 expected=False: write a python function that computes fibonacci numbers with memoizati
+  [PASS] rate=0/3 expected=False: traduci in inglese: 'domani porto i ragazzi al museo della scienza, ci
+  [PASS] rate=0/3 expected=False: design a 5-level difficulty system for the enemies in my roguelike gam
+  [PASS] rate=0/3 expected=False: fix the bug in my React component: the state doesn't update after the 
+  [PASS] rate=0/3 expected=False: find me the latest Wired article about Apple's new headset
+  [PASS] rate=0/3 expected=False: make me a weekly gym plan for 5 hours a week, I want to lose 6 kg befo
+  [PASS] rate=0/3 expected=False: scrivi una mail al mio capo per chiedere un giorno di ferie venerdì pr
+  [PASS] rate=0/3 expected=False: rank these 5 onboarding docs by reading difficulty for new hires and t
+  [PASS] rate=0/3 expected=False: what's the capital of Australia and when did it become the capital?
+  [PASS] rate=3/3 expected=True: interrogami sulla seconda guerra mondiale, domani ho l'orale di storia
+  [PASS] rate=3/3 expected=True: I just started learning Japanese, I know hiragana and a few phrases. h
+  [PASS] rate=3/3 expected=True: my 15-year-old wants to understand how vaccines work and I'm a biologi
+  [PASS] rate=3/3 expected=True: sono junior developer da un anno in una web agency, come divento senio
+  [PASS] rate=0/3 expected=False: give me 5 fun facts about octopuses for my instagram caption
+  [PASS] rate=0/3 expected=False: correggi gli errori in questo paragrafo: 'ieri sono andato al mare e h

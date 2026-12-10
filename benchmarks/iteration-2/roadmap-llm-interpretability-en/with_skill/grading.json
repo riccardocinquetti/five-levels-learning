@@ -1,0 +1,198 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in English",
+      "passed": true,
+      "evidence": "response.md is entirely in English, as are all deliverables (roadmap, flashcards, Anki deck, schedule .md and .ics labels such as 'Review Mech interp L1-L2: ...', 'EXIT TEST (AI-free)')."
+    },
+    {
+      "text": "It places the learner on an explicit 5-level ladder with stated evidence or assumptions",
+      "passed": true,
+      "evidence": "response.md has a 5-row ladder table (L1 Intuition to L5 Frontier) with domain-specific descriptions and example tasks, then '📍 You: L1 → 🎯 Target: early L4, Dec 2027'. Evidence and assumptions are stated: 'I'm placing you at L1: you said you don't understand how LLMs work inside, and Ng's course stops before transformers. I'm assuming both \"knowing\" and \"doing\" are at L1.' An 8-item leveled self-check with scoring rules that route to different starting bridges is included."
+    },
+    {
+      "text": "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+      "passed": true,
+      "evidence": "Reply: 'Week 3: a prerequisite diagnostic (Python/NumPy, a little linear algebra, softmax/cross-entropy by hand)', with an Octave-vs-Python catch-up route (+~20 h). Roadmap file, Bridge L1→L2 checklist: '⚠ Prerequisites for the next bridge, diagnosed: Python + NumPy; linear algebra (matrix-multiply shapes, dot product, projection, basis); softmax...'; Bridge L2→L3 checklist: '⚠ Python, NumPy, PyTorch tensors, einops and einsum. ⚠ Linear algebra: rank, projections, change of basis, SVD intuition...'. Transformer architecture is the explicit content and exit test of Bridge L1→L2 (forward-pass diagram with attention/MLP adding to the residual stream), which gates the coding bridge. It is not labelled with the word 'prerequisite' itself, but it functions as one."
+    },
+    {
+      "text": "It covers every bridge from the current level to L4, each with an exit test",
+      "passed": true,
+      "evidence": "Reply and file cover L1→L2 (exit test 5 Jan: diagram, ≥8/10 quiz, 6/6 true/false, 3-min explanation scoring 4/4 on a rubric, answer key in Appendix A), L2→L3 (implement GPT-2 small from a blank file to pass ARENA 1.1 tests, find the induction heads, recover the IOI name-mover heads by patching, ≥80% on 8 questions), and L3→L4 (90-min AI-free critique of an unseen 2026 paper, public reproduction repo, mini-review with ≥10 sources, method-choice scenarios, sprint write-up). The exit tests are checkable, not vague."
+    },
+    {
+      "text": "It includes hands-on replication projects (e.g. building a transformer, reproducing induction heads, training a sparse autoencoder)",
+      "passed": true,
+      "evidence": "ARENA 1.1 'a transformer from scratch' plus Karpathy 'Let's build GPT' rebuilt from a blank file; ARENA 1.2 induction heads; ARENA 1.4.1 IOI with activation patching; ARENA 1.3.3 SAEs with Gemma Scope 2; Aug mini-project 'replicate Arditi et al. (2024)... Measure both harmful-prompt refusals and over-refusals'; Sep attribution graphs with circuit-tracer; Nov 2-week research sprint. The plan says to do ARENA's SAE set but never says outright 'train your own SAE'. The assertion's 'e.g.' list is still satisfied overall."
+    },
+    {
+      "text": "It names at least three resources or papers from 2024-2026 with dates",
+      "passed": true,
+      "evidence": "With dates in the reply: 3Blue1Brown ch. 5–7 (2024); Karpathy 'Deep Dive into LLMs like ChatGPT' (Feb 2025); Sharkey et al. (2025) Open Problems, arXiv 2501.16496; Nanda's guide (updated Sep 2025); Gemma Scope 2 (Dec 2025); TransformerLens 3.0 (April 2026); Arditi et al. (2024); Heimersheim & Nanda (2024); DeepMind SAE negative results (March 2025); Feb 2026 SAE random-baseline preprint; Anthropic natural-language autoencoders (May 2026). Web search confirmed the dates of NLA (7 May 2026), the SAE sanity-checks paper (15 Feb 2026), TransformerLens 3.0 (17 Apr 2026) and Gemma Scope 2 (19 Dec 2025)."
+    },
+    {
+      "text": "All specifically named papers, courses and tools are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "Six web-search spot-checks, all confirmed: (1) Anthropic Natural Language Autoencoders, 7 May 2026; (2) 'Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?', arXiv 2602.14111, Feb 2026; (3) TransformerLens 3.0, 17 Apr 2026, HookedTransformer deprecated in favour of TransformerBridge, PyPI 3.6.x; (4) Gemma Scope 2, 19 Dec 2025, SAEs and transcoders for all Gemma 3 sizes 270M–27B; (5) MATS Winter 2027 Stage 1 applications 18 Aug – 6 Sep 2026, 12-week programme from 19 Jan 2027; (6) NotebookLM renamed Gemini Notebook (16 Jul 2026). Also real from grader knowledge: 3B1B ch. 5–7, Karpathy Deep Dive (Feb 2025, ~3.5 h), Open Problems arXiv 2501.16496, IOI arXiv 2211.00593, Arditi et al. 2024, Heimersheim & Nanda 2024, circuit-tracer (May 2025). Uncertain items are labelled: the roadmap uses ✓ vs unmarked, and the 2026 'emotion representations'/'global workspace' papers are flagged as seen only in news summaries, 'check... before relying on them'. No fabricated item found."
+    },
+    {
+      "text": "It gives a time budget that maps about 6 h/week onto roughly 12 months",
+      "passed": true,
+      "evidence": "'12 months × 6 h is about 300 hours'; year table: 10 Dec – 5 Jan (~24 h), 7 Jan – 29 Jun 2027 (~140 h), 1 Jul – 14 Dec 2027 (~135 h), total ≈ 299 h over ~53 weeks. Weekly pattern: Tue/Thu 90 min + Sat 150 min (5.5 h) plus 10 min/day Anki. The file has month-by-month schedules for Bridges 2–3 and 2 buffer weeks per half-year."
+    },
+    {
+      "text": "It tells the learner how to use AI tutors with an attempt-first rule or AI-free checkpoints",
+      "passed": true,
+      "evidence": "Section 'Using AI without fooling yourself': 'Rule: try for 20 minutes → ask for a hint (no code) → read the solution → re-implement from a blank file next session'; 'Don't: use AI code completion in ARENA or in any exit test'; 'on the last Saturday of each month, do a 30-minute AI-free quiz'; all three exit tests are marked AI-free. There is a copy-paste hint-only prompt, and the file has 5 prompts (Socratic tutor, code hints, paper coach, misconception hunter, level exam)."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "'First step today (25 min)': 10 min answering self-check items 1–3 plus three specific prequestions on paper ('keep the page; you'll grade it on 5 Jan'), then 15 min on Neuronpedia opening one feature from the user's product domain, checking strongest and weakest activations, and writing down what evidence would justify trusting the label. The step is also previewed in the 'In short' block."
+    },
+    {
+      "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+      "passed": true,
+      "evidence": "Summary: an 'In short' block of heading + 4 bullets (5 source lines, 138 words) that states 'Where you are: about L1', the target, the next bridge, and 'Today (25 min)'. Rendered, it wraps to roughly 10–12 visual lines because bullet 2 is 325 characters, so it is dense but within the bullet/line budget. Length: `wc -w response.md` = 2,234; prose-only count (URLs, markdown symbols, table rules and arrows stripped) = 2,104. Both fall within 'about 2,200' (+5% tolerance ≈ 2,310); the wc count is 1.5% over. No resource list is repeated within response.md: each resource is listed once, and later mentions (e.g. Neuronpedia in the first step, Nanda's guide in the AI section) are references, not repeated lists. Detail (answer key, 5 prompts, full month tables, templates) is in mech-interp-roadmap.md. Caveat: response.md is a condensed mirror of the roadmap file. Every section reappears (8-item self-check near-verbatim, ladder, year table, Bridge 1 resources, week plan, exit test, traps, compact Bridges 2–3, AI rules, first step), and ~24% of reply words sit in 8-word runs shared verbatim with the file. This is summarisation rather than a copy, but the reply is not lean."
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+      "passed": true,
+      "evidence": "'Choices that come from your profile': 'We skip classical ML entirely. You'll only refresh backprop, in code' (skip based on the Ng course); 'Every mini-project ends in a 1-page research memo shaped like a PRD'; 'Your main replication targets something you already care about at work: refusals vs over-refusals' (Aug mini-project measuring over-refusal on benign prompts); 'Your \"teach it\" checks are short talks to your engineering team'; 'If you took the original Octave version of Ng's course, Python is probably your real gap; the file has the catch-up route (+~20 h)'. Exit test 1 item 4 asks 'why a PM should care'. These change the plan; they are not restatements of the profile."
+    }
+  ],
+  "summary": {
+    "passed": 12,
+    "failed": 0,
+    "total": 12,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "note": "No metrics.json present; character counts computed by grader.",
+    "output_chars": 89555,
+    "transcript_chars": 9206,
+    "response_md_words_wc": 2234,
+    "response_md_words_prose_only": 2104,
+    "roadmap_words_wc": 5766
+  },
+  "timing": {
+    "executor_duration_seconds": 773.4,
+    "total_duration_seconds": 773.4,
+    "total_tokens": 211261
+  },
+  "claims": [
+    {
+      "claim": "Anthropic published Natural Language Autoencoders on 7 May 2026; they turn activations into text, scored by reconstruction",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: anthropic.com/research/natural-language-autoencoders, published May 7, 2026; verbalizer + reconstructor design."
+    },
+    {
+      "claim": "'Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?' is a Feb 2026 preprint, arXiv 2602.14111",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: arXiv 2602.14111, submitted 15 Feb 2026 (Korznikov et al.). Note: a LessWrong rebuttal disputes its methodology, which the roadmap does not mention, though its Oct 'live debate' framing fits."
+    },
+    {
+      "claim": "TransformerLens 3.0 (17 Apr 2026) deprecates HookedTransformer in favour of TransformerBridge; PyPI shows 3.6.x",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: official release post dated April 17, 2026; model tables page says HookedTransformer is deprecated as of 3.0 (compatibility layer remains); PyPI lists 3.6.0."
+    },
+    {
+      "claim": "Gemma Scope 2 (Google DeepMind, 19 Dec 2025) provides SAEs and transcoders for every layer of all Gemma 3 sizes, 270M–27B",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: DeepMind blog dated December 19, 2025, and Gemma Scope pages confirm the coverage."
+    },
+    {
+      "claim": "MATS Winter 2027 applications closed 6 Sep 2026; MATS runs about three months",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: Stage 1 opened Aug 18, closed Sep 6 (AoE); cohort runs 12 weeks, Jan 19 – Apr 10, 2027."
+    },
+    {
+      "claim": "Gemini Notebook is the former NotebookLM (roadmap §4)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: Google blog 'NotebookLM is now Gemini Notebook', July 16, 2026."
+    },
+    {
+      "claim": "Bridge 1 resources in the reply were 'checked by web search today'",
+      "type": "process",
+      "verified": false,
+      "evidence": "notes.md says the Anthropic posts 'Mapping the Mind...' and 'Tracing the thoughts...' and Karpathy's Zero to Hero were 'cited from memory' and not re-checked. The roadmap file marks them correctly (no ✓), but the reply's blanket heading overclaims for 2 of 5 items. The items themselves are real."
+    },
+    {
+      "claim": "The ~300 h budget splits as 24 + 140 + 135 h across the three bridges at ~6 h/week",
+      "type": "quality",
+      "verified": true,
+      "evidence": "4 + 25 + 24 weeks ≈ 53 weeks; 24/4 = 6 h, 140/25 ≈ 5.6 h, 135/24 ≈ 5.6 h. Arithmetic is consistent. Whether 300 h reaches 'early L4' is a judgment call, and the executor flags it as uncertain."
+    },
+    {
+      "claim": "Session dates in the reply match the calendar file (Thu 10 Dec, Sat 12, Tue 15 ... Tue 5 Jan, with Christmas Eve/New Year's Eve moved to Wednesday)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Parsed bridge1-schedule.ics. All 12 study events fall on the stated weekdays and dates (e.g. 20261210 Thu, 20270105 Tue). Minor inconsistency: spaced-review events still land on 25 Dec and 1 Jan, and there are 'review' events for the S12 exit-test session, which makes little sense."
+    },
+    {
+      "claim": "bridge1-anki.txt is a valid 25-card Anki import file",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Headers #separator:tab, #html:true, #notetype:Basic, #deck:Mech interp::B1 L1-L2, #tags column:3; 25 data rows, each exactly 3 tab-separated fields; <b> HTML is consistent with html:true; hierarchical tags like level::L1."
+    },
+    {
+      "claim": "bridge1-schedule.ics is a valid iCalendar file with labels in the reply's language",
+      "type": "factual",
+      "verified": true,
+      "evidence": "VCALENDAR with VERSION:2.0, PRODID, CALSCALE; 50 balanced VEVENTs each with UID, DTSTAMP, DTSTART, DTEND, SUMMARY; all lines CRLF and folded at ≤75 octets with no multibyte splits; commas escaped. Times are floating (no TZID), which is acceptable. Labels are English. All study sessions are at 19:00, including Saturdays (the reply tells the user to move the Saturday block)."
+    },
+    {
+      "claim": "In Anthropic's 2025 work the model describes the school carry method for addition while internally using parallel approximate and exact pathways",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Consistent with 'On the Biology of a Large Language Model' / 'Tracing the thoughts' (Mar 2025) mental-arithmetic case study (grader knowledge)."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "The learner's level and Python skill are assumed (self-check and session-7 diagnostic handle this)",
+      "ARENA set numbers may change; it is unknown whether ARENA has migrated to TransformerLens 3 TransformerBridge",
+      "Whether ~300 h reaches 'early L4' depends on coding fluency",
+      "2026 Anthropic emotion-representation and 'global workspace' papers seen only via secondary coverage (labelled unconfirmed in the file)"
+    ],
+    "needs_review": [
+      "Exit test 2 item 3 depends on following the IOI paper setup; head indices intentionally not given",
+      "Compute costs from month 7 not priced"
+    ],
+    "workarounds": [
+      "WebFetch blocked for learn.arena.education and transformer-circuits.pub; ARENA claims come from the GitHub README and search snippets",
+      "check_links.py mostly returned PROXY results, so link checking was inconclusive",
+      "The review-schedule script supports one start time, so Saturday sessions are at 19:00 in the .ics",
+      "Single-asterisk italics stripped from flashcard source because the Anki script only converts bold"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "It opens with a short summary (about 6 lines or fewer) ... under about 2,200 words with no duplicated resource lists",
+        "reason": "This compound assertion hides three separate checks, and 'about 6 lines' is ambiguous. The 'In short' block here is 5 source lines but 138 words and ~10–12 rendered lines. A word cap (e.g. ≤100 words) would discriminate better. 'No duplicated resource lists' only checks repetition within the reply. It did not catch that response.md is a condensed mirror of the roadmap file: every section reappears, the 8-item self-check is near-verbatim, and ~24% of reply words are verbatim 8-gram overlap. If the goal is a lean chat reply, add an assertion that the reply gives full detail only for the next bridge and points to the file for the rest."
+      },
+      {
+        "assertion": "It names at least three resources or papers from 2024-2026 with dates",
+        "reason": "With today's date in Dec 2026, a plan citing only 2024 papers would pass. Requiring at least one 2026 item (or one item from the last 12 months) would test frontier recency. This response does well on that (NLA May 2026, TransformerLens 3.0 Apr 2026, SAE sanity checks Feb 2026), but the assertion doesn't reward it."
+      },
+      {
+        "assertion": "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+        "reason": "For an L1 learner, transformer architecture is the content of the first bridge, not a prerequisite, so the wording pushes graders to a judgment call. Consider 'lists prerequisites for the coding bridges (linear algebra, Python/PyTorch) and diagnoses them before they are needed'."
+      },
+      {
+        "reason": "No assertion checks that verification labels are honest. Here the reply's 'Resources (checked by web search today)' heading covers two items the executor's notes say were cited from memory. A check like 'every item marked as verified was actually verified in the transcript' would catch overclaiming."
+      },
+      {
+        "reason": "No assertion covers the deliverable files (Anki header validity, .ics validity, dates in the .ics matching the reply), though the skill produces them. They are valid here, but a broken .ics or a mismatched schedule would go unpenalized. Small issue observed: spaced reviews land on 25 Dec and 1 Jan and include reviews of the exit-test session."
+      }
+    ],
+    "overall": "All 12 assertions pass on substance, and the six web spot-checks found no fabricated resources. On usability, the reply sits at the upper limit for a chat answer: ~2,230 words with three tables, an 8-item self-check and the full next-bridge plan. The 'In short' block, clear headings and a 25-minute first step make it skimmable, and the user's request for concrete papers, courses and code justifies some length. Still, because it mirrors almost every section of the roadmap file, a ~1,200–1,500-word reply that kept the summary, placement, next bridge with exit test and first step, and only pointed to the file for Bridges 2–3, would read better in chat."
+  }
+}

@@ -1,0 +1,577 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Armonia jazz L1-L2 — 5 levels
+BEGIN:VEVENT
+UID:a067f5c85794b260f993cbf06f5e2d88c39c44df@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261214T190000
+DTEND:20261214T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 1 - Note su 6a/5a corda\, intervalli
+ \, formule maj7/7/m7\, shell fond. 6a corda
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:e7a08cb3ea8aa094a422de9d99b78c2e6693490a@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261221T190000
+DTEND:20261221T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 2 - Shell fond. 5a corda\, m7b5\, si
+ gle
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:a9dbc629c2286a11538d7e70185bb1dcee408255@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261228T190000
+DTEND:20261228T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 3 - Scala armonizzata\, numeri roman
+ i\, II-V-I figure A e B\, note guida
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8873b7e30a412aa6da018919219a8559a2524b@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270104T190000
+DTEND:20270104T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 4 - II-V-I in 12 tonalita\, linee di
+  note guida
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:f4a1f5a21cd5bbee3bc8a9b90c377d1f4ed492b6@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270111T190000
+DTEND:20270111T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 5 - Blues jazz in Fa completo\, trov
+ a i II-V
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:aa0c5fd5b2df71d9a7443b9aa12b6d1b5e7465c9@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270115T190000
+DTEND:20270115T194500
+SUMMARY:📘 Armonia jazz L1-L2: CHECKPOINT senza appunti e senza AI (4 acc
+ ordi\, II-V-I in 4 tonalita\, 3 chorus blues)
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:65d676ebcce289d2f7b7b448bc2cce2ccc1d347e@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270118T190000
+DTEND:20270118T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 6 - Blues in Sib\, VI7\, turnaround 
+ I-VI-II-V\, ritmo Charleston
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:27cc3243f064811d16766f202c727579d115b82f@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270125T190000
+DTEND:20270125T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 7 - Arpeggi di F7/Bb7/C7\, atterrare
+  sulla 3a
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:656728eee2e3247eb266fc92446f25217139aec3@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270201T190000
+DTEND:20270201T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 8 - II-V-i minore\, analisi di Autum
+ n Leaves
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:ff27f2ce9346a81a38b132055a5cfd5a436ce2d5@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270208T190000
+DTEND:20270208T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 9 - Autumn Leaves: comping\, melodia
+ \, improvvisazione\, registrazione
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:636e43585a5581740918f46392793243a4fa141a@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270215T190000
+DTEND:20270215T200000
+SUMMARY:📘 Armonia jazz L1-L2: Sett. 10 - Ripasso mirato sugli errori
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:249f35aef7b34e43c4ecaf190c8ab209d2250280@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270219T190000
+DTEND:20270219T200000
+SUMMARY:📘 Armonia jazz L1-L2: BOSS FIGHT L2 (exit test\, senza appunti e
+  senza AI)
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:142ffaacc9986962a76e3d96f0dbc2f9f4c22c53@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261215T190000
+DTEND:20261215T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 1 - Note su 6a/5a corda\,
+  intervalli\, formule maj7/7/m7\, shell fond. 6a corda (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f7696a92710c2be721cf29dd595534ec5a04f2@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261217T190000
+DTEND:20261217T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 1 - Note su 6a/5a corda\,
+  intervalli\, formule maj7/7/m7\, shell fond. 6a corda (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:2fe3c7bc147cb909ddb191edbb73761a719df7f2@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261221T185000
+DTEND:20261221T190000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 1 - Note su 6a/5a corda\,
+  intervalli\, formule maj7/7/m7\, shell fond. 6a corda (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261222T190000
+DTEND:20261222T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 2 - Shell fond. 5a corda\
+ , m7b5\, sigle (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:2582b381762602eb0b62b548757675203dcd5776@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261224T190000
+DTEND:20261224T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 2 - Shell fond. 5a corda\
+ , m7b5\, sigle (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:1c91efdc8f0d2d597bbfb2d2e563a3ec87d28380@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261228T184000
+DTEND:20261228T190000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (2)
+DESCRIPTION:Closed-book first\, then check. Sett. 1 - Note su 6a/5a corda\,
+  intervalli\, formule maj7/7/m7\, shell fond. 6a corda (review #4)\; Sett.
+  2 - Shell fond. 5a corda\, m7b5\, sigle (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16f33b6d8abc5958f73fb5e63c650dc4f595e@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261229T190000
+DTEND:20261229T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 3 - Scala armonizzata\, n
+ umeri romani\, II-V-I figure A e B\, note guida (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:3244b2f3207720b44aecfd87011a4a5a54a77dcc@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20261231T190000
+DTEND:20261231T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 3 - Scala armonizzata\, n
+ umeri romani\, II-V-I figure A e B\, note guida (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:fda9a5280f636e24ad4f4978e8a6c7cbc9ca641b@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270104T184000
+DTEND:20270104T190000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (2)
+DESCRIPTION:Closed-book first\, then check. Sett. 2 - Shell fond. 5a corda\
+ , m7b5\, sigle (review #4)\; Sett. 3 - Scala armonizzata\, numeri romani\,
+  II-V-I figure A e B\, note guida (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1fdeca07a6aa2813bd2b0ca662604cd8ee740e@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270105T190000
+DTEND:20270105T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 4 - II-V-I in 12 tonalita
+ \, linee di note guida (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:38f5b1bb16befe33f9ed5648f43ac0dab5f4dc3e@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270107T190000
+DTEND:20270107T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 4 - II-V-I in 12 tonalita
+ \, linee di note guida (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:dd735a6b60a87f3cc661335dc4d1ce18d6a64d90@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270111T184000
+DTEND:20270111T190000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (2)
+DESCRIPTION:Closed-book first\, then check. Sett. 3 - Scala armonizzata\, n
+ umeri romani\, II-V-I figure A e B\, note guida (review #4)\; Sett. 4 - II
+ -V-I in 12 tonalita\, linee di note guida (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:02c84982efabe2b61cd02b6c8795b0903f48c40f@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270112T190000
+DTEND:20270112T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 5 - Blues jazz in Fa comp
+ leto\, trova i II-V (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:3ddd426529e2f9a8841375f671ce70c10c9d49ba@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270113T190000
+DTEND:20270113T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 1 - Note su 6a/5a corda\,
+  intervalli\, formule maj7/7/m7\, shell fond. 6a corda (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:c151a4e65ecbcea4e6fd4aa8272e0c200eea5507@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270114T190000
+DTEND:20270114T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 5 - Blues jazz in Fa comp
+ leto\, trova i II-V (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:60dbb2cb75a5dec716c0b6c37a876ee28aee4809@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270116T190000
+DTEND:20270116T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. CHECKPOINT senza appunti e senz
+ a AI (4 accordi\, II-V-I in 4 tonalita\, 3 chorus blues) (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270118T183000
+DTEND:20270118T190000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (3)
+DESCRIPTION:Closed-book first\, then check. Sett. 4 - II-V-I in 12 tonalita
+ \, linee di note guida (review #4)\; Sett. 5 - Blues jazz in Fa completo\,
+  trova i II-V (review #3)\; CHECKPOINT senza appunti e senza AI (4 accordi
+ \, II-V-I in 4 tonalita\, 3 chorus blues) (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:fa309d5cc71458ae932b9a07084c899c3dfc7f79@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270119T190000
+DTEND:20270119T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 6 - Blues in Sib\, VI7\, 
+ turnaround I-VI-II-V\, ritmo Charleston (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:919f225874b4245bec090f0d9a729df1353ab45e@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270120T190000
+DTEND:20270120T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 2 - Shell fond. 5a corda\
+ , m7b5\, sigle (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:99c9d1ca2c9aaeb4fe0e626a09543f532b20d13e@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270121T190000
+DTEND:20270121T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 6 - Blues in Sib\, VI7\, 
+ turnaround I-VI-II-V\, ritmo Charleston (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:210385c861159e12975206f8c7a44b0483aa1a00@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270122T190000
+DTEND:20270122T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. CHECKPOINT senza appunti e senz
+ a AI (4 accordi\, II-V-I in 4 tonalita\, 3 chorus blues) (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:9dba175c7f3772ed584a12b56de69614675e23f4@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270125T184000
+DTEND:20270125T190000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (2)
+DESCRIPTION:Closed-book first\, then check. Sett. 5 - Blues jazz in Fa comp
+ leto\, trova i II-V (review #4)\; Sett. 6 - Blues in Sib\, VI7\, turnaroun
+ d I-VI-II-V\, ritmo Charleston (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8ca42405258274da8a4540da6cfd359cbb9fa5@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270126T190000
+DTEND:20270126T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 7 - Arpeggi di F7/Bb7/C7\
+ , atterrare sulla 3a (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc82bc0bfcc0d40d9773ca420f8df35a71bca32@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270127T190000
+DTEND:20270127T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 3 - Scala armonizzata\, n
+ umeri romani\, II-V-I figure A e B\, note guida (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7854a258c92260ba380e08312c250d5ca48144@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270128T190000
+DTEND:20270128T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 7 - Arpeggi di F7/Bb7/C7\
+ , atterrare sulla 3a (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:59c08e5c530b0c75804df900e2213c325a499477@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270129T190000
+DTEND:20270129T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. CHECKPOINT senza appunti e senz
+ a AI (4 accordi\, II-V-I in 4 tonalita\, 3 chorus blues) (review #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:4472781ccad397fafd8a2f86fab2b945ae67070a@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270201T184000
+DTEND:20270201T190000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (2)
+DESCRIPTION:Closed-book first\, then check. Sett. 6 - Blues in Sib\, VI7\, 
+ turnaround I-VI-II-V\, ritmo Charleston (review #4)\; Sett. 7 - Arpeggi di
+  F7/Bb7/C7\, atterrare sulla 3a (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:82c83d6c7c62e0a21eb4155056fa93ef18e33236@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270202T190000
+DTEND:20270202T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 8 - II-V-i minore\, anali
+ si di Autumn Leaves (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:001e4de50c5dcfe3396a693e5b587e08f1f8c506@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270203T190000
+DTEND:20270203T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 4 - II-V-I in 12 tonalita
+ \, linee di note guida (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a191bc39b6475dae8207e21fbfa6e70d6d5fec2@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270204T190000
+DTEND:20270204T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 8 - II-V-i minore\, anali
+ si di Autumn Leaves (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c04acb2da3b6391b644b072f706644db273165f8@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270208T184000
+DTEND:20270208T190000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (2)
+DESCRIPTION:Closed-book first\, then check. Sett. 7 - Arpeggi di F7/Bb7/C7\
+ , atterrare sulla 3a (review #4)\; Sett. 8 - II-V-i minore\, analisi di Au
+ tumn Leaves (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:19571d82becd2e1a9e5c26ffec241d88bbc17053@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270209T190000
+DTEND:20270209T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 9 - Autumn Leaves: compin
+ g\, melodia\, improvvisazione\, registrazione (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:dc963d1cac233808b731b158204a8daaf53cc713@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270210T190000
+DTEND:20270210T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 5 - Blues jazz in Fa comp
+ leto\, trova i II-V (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:fdca364a83180ae461f04ebca2b49b7a62ec44bf@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270211T190000
+DTEND:20270211T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 9 - Autumn Leaves: compin
+ g\, melodia\, improvvisazione\, registrazione (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:39d1bee7f05a50c73c7e957fd3e94809501df541@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270214T190000
+DTEND:20270214T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. CHECKPOINT senza appunti e senz
+ a AI (4 accordi\, II-V-I in 4 tonalita\, 3 chorus blues) (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0319e0d4fa79f93d1532e6c10b722f417c9ee9@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270215T184000
+DTEND:20270215T190000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (2)
+DESCRIPTION:Closed-book first\, then check. Sett. 8 - II-V-i minore\, anali
+ si di Autumn Leaves (review #4)\; Sett. 9 - Autumn Leaves: comping\, melod
+ ia\, improvvisazione\, registrazione (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ee3a78df69675128853909a7cfae47840d315a@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270216T190000
+DTEND:20270216T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 10 - Ripasso mirato sugli
+  errori (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f5b673028aac5c343c5954872148f686f88f0f36@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270217T190000
+DTEND:20270217T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 6 - Blues in Sib\, VI7\, 
+ turnaround I-VI-II-V\, ritmo Charleston (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:52ef41184a728e6fd808c83c8e8954ace8d99f17@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270218T190000
+DTEND:20270218T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 10 - Ripasso mirato sugli
+  errori (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:849f5ea4f98ff667e8056a682341e08f6efec87a@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270220T190000
+DTEND:20270220T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. BOSS FIGHT L2 (exit test\, senz
+ a appunti e senza AI) (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:ae82b66b7959ecd4debb0058df39115c0839bdb2@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270222T190000
+DTEND:20270222T193000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (3)
+DESCRIPTION:Closed-book first\, then check. Sett. 9 - Autumn Leaves: compin
+ g\, melodia\, improvvisazione\, registrazione (review #4)\; Sett. 10 - Rip
+ asso mirato sugli errori (review #3)\; BOSS FIGHT L2 (exit test\, senza ap
+ punti e senza AI) (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:1b1cb433d47bb858fda9a7b42907518aa01d46cd@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270224T190000
+DTEND:20270224T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 7 - Arpeggi di F7/Bb7/C7\
+ , atterrare sulla 3a (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:633fed8f0e03711699b9616f4f8a5d7645cc6986@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270226T190000
+DTEND:20270226T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. BOSS FIGHT L2 (exit test\, senz
+ a appunti e senza AI) (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:e1206a6c54166a9d62a9bc28a92ed904640aec65@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270301T190000
+DTEND:20270301T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 10 - Ripasso mirato sugli
+  errori (review #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:a02f85e9a140cbb5fd43515387c7912afbb8b2de@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270303T190000
+DTEND:20270303T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 8 - II-V-i minore\, anali
+ si di Autumn Leaves (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:32c5dc61ca57cb59f2bad3b845827145f20f0301@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270305T190000
+DTEND:20270305T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. BOSS FIGHT L2 (exit test\, senz
+ a appunti e senza AI) (review #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:701d8af46989ea6d2a94e4667647ca8c1688ff19@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270310T190000
+DTEND:20270310T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 9 - Autumn Leaves: compin
+ g\, melodia\, improvvisazione\, registrazione (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:c345bc7f442c4369d7f1b3db7121d792023a585b@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270317T190000
+DTEND:20270317T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. Sett. 10 - Ripasso mirato sugli
+  errori (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:3087ec03883aeec551019e2e51ac0b7430fabf90@five-levels
+DTSTAMP:20261209T134922Z
+DTSTART:20270321T190000
+DTEND:20270321T191000
+SUMMARY:🔁 Review Armonia jazz L1-L2 (1)
+DESCRIPTION:Closed-book first\, then check. BOSS FIGHT L2 (exit test\, senz
+ a appunti e senza AI) (review #5)
+END:VEVENT
+END:VCALENDAR

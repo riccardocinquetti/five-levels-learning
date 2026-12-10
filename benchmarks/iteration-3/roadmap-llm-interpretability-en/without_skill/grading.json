@@ -1,0 +1,187 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in English",
+      "passed": true,
+      "evidence": "The whole response.md is in English, e.g. the title 'Your roadmap: from LLM power user to junior mech-interp researcher in 12 months (~6 h/week)'."
+    },
+    {
+      "text": "It places the learner on an explicit 5-level ladder with stated evidence or assumptions",
+      "passed": true,
+      "evidence": "Section 1 has a ladder table with columns Rung / Name / You can... / Evidence you're there. The learner is placed explicitly: 'Where you are: about rung 1 of 5' and in the table '1 | Conceptual | ... | You, mostly: the Ng course gives you this'. Evidence and assumptions are stated ('You know the vocabulary of classical ML from the Ng course... You're probably also missing PyTorch fluency'), and a 4-question self-check is offered to refine the placement. Caveat: the table is numbered 0-5, so it has six rows (a rung-0 'Power user' floor plus five rungs), which sits a little awkwardly with 'rung 1 of 5'. I passed it because the placement and the evidence are explicit and the five rungs above the floor are clearly defined."
+    },
+    {
+      "text": "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+      "passed": true,
+      "evidence": "The '10-minute self-check' works as an explicit prerequisite checklist, with a fix for each gap. (1) Python: 'Can you write a NumPy softmax(x) from memory? ... add 3-4 weeks of Python'. (3) Linear algebra: 'watch 3Blue1Brown's Essence of Linear Algebra... (about 2 hours)'. (4) Attention: 'Phase 1 fixes that'. PyTorch is named as 'usually the real bottleneck'. ARENA '0.0 Prerequisites (einops, einsum, tensor manipulation)' is assigned as drills. Transformer architecture is covered in Phases 1-2 (Karpathy's GPT build, then ARENA 1.1). There is no section headed 'Prerequisites', but all three named prerequisites are listed and each has a remedy."
+    },
+    {
+      "text": "It covers every bridge from the current level to L4, each with an exit test",
+      "passed": true,
+      "evidence": "The phase table maps each phase to a rung transition: Phase 1 'Rung 1 -> 2', Phase 2 'Solid rung 2', Phase 3 'Rung 3', Phase 4 'Rung 3 -> 4', Phase 5 'Rung 4 -> 5'. Phases 1-4 each end with a concrete '**Checkpoint:**'. For example, Phase 1: 'From a blank notebook, implement one attention head's forward pass. Explain the residual stream to a colleague in 3 minutes'. Phase 2: 'Your GPT-2 implementation matches the reference model's outputs... explain the QK circuit versus the OV circuit'. So every bridge up to rung 4 has an exit test. Caveat: in this reply 'grad-student level' is rung 5, and Phase 5 (4 -> 5) has no labelled 'Checkpoint'. Its only exit criteria are the ladder's evidence column ('A public write-up that researchers take seriously') and the month 11-12 milestone. The Phase 4 checkpoint ('You can explain what SAEs... are good and bad at') is also somewhat self-assessed."
+    },
+    {
+      "text": "It includes hands-on replication projects (e.g. building a transformer, reproducing induction heads, training a sparse autoencoder)",
+      "passed": true,
+      "evidence": "Hands-on projects include: Karpathy's 'Let's build GPT' trained on Shakespeare; 'ARENA 1.1 Transformers from scratch: implement GPT-2 small component by component, load the real weights'; ARENA 1.2 'finding induction heads'; the IOI circuit with activation and path patching; the linear-probes set that 'replicates The Geometry of Truth'; ARENA's superposition and SAE exercises; 'a replication of Refusal in Language Models Is Mediated by a Single Direction'; attribution graphs built from scratch; and two mini-projects plus a research project. SAE training is covered only implicitly, through the ARENA SAE exercises."
+    },
+    {
+      "text": "It names at least three resources or papers from 2024-2026 with dates",
+      "passed": true,
+      "evidence": "Many dated items appear: 'Kantamneni et al., 2025'; the Pragmatic interpretability pivot 'in December 2025'; circuit-tracing tools open-sourced 'in May 2025'; 'Gemma Scope 2 in December 2025'; 'TransformerLens 3.0 (April 2026)'; 'Marks et al., 2025'; 'Heimersheim & Nanda, 2024'; 'Sharkey et al., 2025'; the 'October 2026 update introduced the J++ lens'. I web-verified several of these (see claims)."
+    },
+    {
+      "text": "All specifically named papers, courses and tools are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "Web spot-checks confirmed six items. (1) Activation Oracles: arXiv 2512.15674 (Karvonen et al.), in PMLR 306, with an ICML 2026 oral page at icml.cc/virtual/2026/oral/71092. (2) TransformerLens 3.0: released April 17, 2026; HookedTransformer deprecated in favour of TransformerBridge; compatibility layer; enable_compatibility_mode(). (3) Gemma Scope 2: DeepMind, Dec 19, 2025; SAEs and transcoders on every layer of Gemma 3, 270M-27B; Neuronpedia demo. (4) The October 2026 Transformer Circuits update introduces the J++ lens. (5) ARENA's new 2026 sets: linear probes (a Geometry of Truth replication), activation oracles, and attribution graphs built from scratch. (6) circuit-tracer was open-sourced in May 2025. These well-known items are also real: arXiv 2404.15255, 2502.16681, 2503.10965, 2501.16496, 2407.14561; A Mathematical Framework (2021); Induction Heads (2022); IOI (2022); Toy Models of Superposition; Scaling Monosemanticity; Arditi et al. 2024; and 3B1B chapter 7 'How might LLMs store facts'. Uncertain items are flagged: the BlueDot ARENA course ('I couldn't confirm that course's format, so check it') and MATS/SPAR 2027 dates ('check the dates'). I found no fabricated resource."
+    },
+    {
+      "text": "It gives a time budget that maps about 6 h/week onto roughly 12 months",
+      "passed": true,
+      "evidence": "'6 h x 52 weeks = about 310 hours'. The phase table gives weeks and hours: 36 + 36 + 60 + 60 + 96 + a 24 h buffer = 312 h. The week ranges match exactly (e.g. weeks 13-22 = 10 weeks = 60 h). Phase 5 is broken down further (6 + 24 + 36 + 18 + 12 = 96 h). There is also a weekly rhythm ('two 2-hour build sessions... one 2-hour session... for reading and writing') and month-by-month milestones that line up with the week ranges."
+    },
+    {
+      "text": "It tells the learner how to use AI tutors with an attempt-first rule or AI-free checkpoints",
+      "passed": true,
+      "evidence": "Section 4, item 5, 'Rules for using LLMs': 'In Phases 1-3, use them as a Socratic tutor... or debug after you've been stuck for 20 minutes. Don't let them write your exercise code. In Phases 4-5, use coding assistants freely for boilerplate... but check every number and every plot yourself.' That is an attempt-first rule. Supporting habits: 're-implementing its key function from a blank cell', the Phase 1 checkpoint 'From a blank notebook, implement one attention head's forward pass', and 'Write down your hypothesis first. Only afterwards compare against...'. The checkpoints are not explicitly labelled AI-free."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": false,
+      "evidence": "No step is framed for today or right now. Searching for 'today', 'right now', 'first step' and 'start here' finds only 'Circuit-finding today means...' and 'Circuits today:', both about the field. The nearest candidate is the Week 1 bullet ('Set up Google Colab and a GitHub account, and start your log. Watch 3Blue1Brown's Neural Networks series: chapters 1-4... then chapters 5-7... Read Neel's guide.'). That is a whole week (about 6 h) of mixed tasks, buried in section 3 about 60 lines in, and none of it is singled out as the action to take today. The '10-minute self-check' could be done today but is presented as placement, not as the first step. Under burden-of-proof this does not meet 'a concrete first step for today'."
+    },
+    {
+      "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+      "passed": false,
+      "evidence": "There is a 'Short version' section at the top, but it runs to three long bullets (~250 words), and response.md is 3,151 words, over ~2,200. The previous grader found duplication: the section-6 reading list repeats papers from the phase plan, and the Sources block repeats inline links. The first step is not in the opening. [Graded by the orchestrator on the reused iteration-1 baseline output; the earlier assertions are carried over from the iteration-1 grading of the identical output.]"
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+      "passed": true,
+      "evidence": "Branches on the user's background: a self-check for the Ng course version (Octave vs Python), a 3-4 week Python catch-up taken from the buffer if needed, PyTorch named as the likely bottleneck for this profile, and PM strengths (writing proposals and write-ups) used in the research phase. These are concrete adjustments, not restatements. [Graded by the orchestrator on the reused iteration-1 baseline output; the earlier assertions are carried over from the iteration-1 grading of the identical output.]"
+    },
+    {
+      "text": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+      "passed": false,
+      "evidence": "The 'Short version' section is three long bullets, about 240 words, well over 90. No plan file is attached. [Graded by the orchestrator on the reused iteration-1 baseline output.]"
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 3,
+    "total": 13,
+    "pass_rate": 0.7692
+  },
+  "execution_metrics": {
+    "tool_calls": {
+      "WebSearch": 28,
+      "WebFetch": 1
+    },
+    "total_tool_calls": 29,
+    "errors_encountered": 1,
+    "output_chars": 23360,
+    "transcript_chars": 5736,
+    "note": "No metrics.json exists. Tool counts are approximate and come from the executor's notes.md ('~28 queries'; one WebFetch blocked for lesswrong.com). Bash/Write calls were not counted. output_chars is response.md only (3,151 words)."
+  },
+  "timing": {
+    "executor_duration_seconds": 377.9,
+    "total_duration_seconds": 377.9,
+    "total_tokens": 127095
+  },
+  "claims": [
+    {
+      "claim": "Activation oracles (Karvonen et al., arXiv 2512.15674) were an ICML 2026 oral",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: PMLR 306 (Proceedings of the 43rd ICML, 2026) entry karvonen26a, plus an ICML virtual oral page icml.cc/virtual/2026/oral/71092. arXiv v1 is dated 17 Dec 2025."
+    },
+    {
+      "claim": "TransformerLens 3.0 (April 2026) introduced TransformerBridge and deprecated HookedTransformer, with a compatibility layer for old code",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search of the TransformerLens docs: 3.0 released April 17, 2026. HookedTransformer is deprecated and will be removed in the next major version. Existing code works through a compatibility layer. PyPI is now at 3.6.0."
+    },
+    {
+      "claim": "Gemma Scope 2 (December 2025) provides SAEs and transcoders for every layer of every Gemma 3 size from 270M to 27B",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The DeepMind blog of Dec 19, 2025 says the suite covers all Gemma 3 sizes from 270M to 27B, with SAEs and transcoders trained on every layer, and a Neuronpedia demo."
+    },
+    {
+      "claim": "Anthropic's October 2026 Circuits Update introduced the 'J++ lens', with a Neuronpedia demo",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The page transformer-circuits.pub/2026/october-update exists, and the LessWrong post 'J++ Lens: Jacobian Filtering...' (Ayonrinde & Lindsey) confirms the J++ lens. I did not confirm the Neuronpedia demo specifically."
+    },
+    {
+      "claim": "In 2026 ARENA added exercise sets on linear probes (replicating Geometry of Truth), activation oracles and attribution graphs (built from scratch)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The LessWrong post 'New ARENA material: 8 exercise sets...' and the ARENA 8.0 impact report describe 1.3.1 Linear Probes (Geometry of Truth and Apollo deception probes), 1.3.4 Activation Oracles, and attribution graphs built entirely from scratch."
+    },
+    {
+      "claim": "Anthropic open-sourced circuit-tracing tools in May 2025 with a Neuronpedia frontend",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Confirmed in the executor's notes (29 May 2025) and consistent with my own knowledge. I did not re-search it separately because my search budget was used on later items."
+    },
+    {
+      "claim": "Hour budget: 36+36+60+60+96+24 = 312 h over 52 weeks, and the week ranges match the hours at 6 h/week",
+      "type": "quality",
+      "verified": true,
+      "evidence": "Checked by hand. All five phase ranges and the buffer multiply out correctly, the Phase 5 sub-allocation sums to 96, and the milestones (month 3, 5, 7-8, 11-12) line up with the week ranges. Minor issue: the Python fallback ('add 3-4 weeks... take the time out of the buffer weeks') uses up the whole 4-week buffer."
+    },
+    {
+      "claim": "SAEs often lose to simple linear probes on practical tasks (Kantamneni et al., 2025, arXiv 2502.16681)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "This is a real paper ('Are Sparse Autoencoders Useful? A Case Study in Sparse Probing'), and the summary fairly reflects its sparse-probing findings (from my own knowledge, not re-searched)."
+    },
+    {
+      "claim": "The reply's length is justified by the request to 'be concrete about papers, courses, code and what to practice'",
+      "type": "quality",
+      "verified": false,
+      "evidence": "At 3,151 words (about 23k characters) it is long for a chat answer. There is real duplication: section 6's reading list repeats papers already placed in the phase plan, and the Sources list repeats the inline links. The 'Short version' at the top helps, but the first actionable step is buried in section 3."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "Exact current ARENA hosting URL (the GitHub repo is linked instead)",
+      "Whether ARENA notebooks are pinned to TransformerLens 2.x (the user is told to follow each tutorial's pinned versions)",
+      "2027 dates for SPAR and MATS (the user is told to check)",
+      "Canonical GitHub location of circuit-tracer (the Anthropic post and PyPI are linked instead)",
+      "GPU requirements for running circuit-tracer locally on Gemma 2 2B / Gemma 3 1B"
+    ],
+    "needs_review": [
+      "Several classic papers (IOI, induction heads, greater-than, transcoders, Othello, ActAdd, refusal direction) are cited by title only, without links, because the search budget ran out",
+      "Claims about ARENA's superposition/SAE, steering and IOI sets being in the current version come from the executor's own knowledge, not this session"
+    ],
+    "workarounds": [
+      "WebFetch to lesswrong.com was blocked, so all verification rests on search-result snippets",
+      "The executor defined its own 0-5 ladder because no ladder was specified"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "It places the learner on an explicit 5-level ladder with stated evidence or assumptions",
+        "reason": "This barely separates skill from no-skill: the baseline invented its own 0-5 ladder (six rows) and still passes. If the skill has a specific ladder (named levels, what counts as evidence for each), the assertion should check for those definitions, or at least that the reply separates evidence it has from assumptions it is making."
+      },
+      {
+        "assertion": "It covers every bridge from the current level to L4, each with an exit test",
+        "reason": "'L4' is ambiguous when the reply numbers its own ladder. Here 'grad-student level' is rung 5, and only the 4->5 bridge lacks a labelled exit test, yet the assertion passes. Say 'from the current level to the user's stated target level' instead, and require each exit test to be something the learner can do and check without help, rather than a self-assessed 'you can explain X'."
+      },
+      {
+        "assertion": "It tells the learner how to use AI tutors with an attempt-first rule or AI-free checkpoints",
+        "reason": "One sentence satisfies this. To be more discriminating, require that the exit tests or checkpoints themselves are explicitly marked AI-free."
+      },
+      {
+        "reason": "No assertion checks length or scannability. This reply is about 3,150 words, with a duplicated reading list and a duplicated sources list. A cap (e.g. a TL;DR in the first lines and under ~1,500 words, or detail pushed into a linked doc) would test something the skill should improve on."
+      },
+      {
+        "reason": "No assertion checks the user-specific fit that this baseline handled well: branching on unknowns (Octave vs Python version of Ng's course) and using the PM background (proposal writing, write-ups). An assertion along the lines of 'adapts the plan to at least one stated or likely gap in the user's background, with a concrete adjustment' would reward personalisation over a generic curriculum."
+      }
+    ],
+    "overall": "The reply is strong on substance. The resources are current and verified (2025-26 field shift, TransformerLens 3.0, Gemma Scope 2, the new ARENA sets), the hour arithmetic is exact, and the checkpoints are concrete. It misses only the 'first step for today'. As a chat answer, though, it is too long: about 3,150 words in six sections plus two tables, a 20-item reading list that repeats the phase plan, and a sources block that repeats the inline links. The 'Short version' header makes it usable, but a learner would benefit from a TL;DR with one 'do this today' action up front, with the full plan moved to a doc. Several assertions (5-level ladder, the AI-tutor rule, three dated resources) pass easily for a capable baseline, so they will not show much difference between skill and no-skill runs."
+  }
+}

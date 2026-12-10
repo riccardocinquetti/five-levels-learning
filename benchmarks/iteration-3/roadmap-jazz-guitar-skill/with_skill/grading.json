@@ -1,0 +1,200 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in Italian",
+      "passed": true,
+      "evidence": "response.md is entirely in Italian ('In armonia jazz sei a L1: suoni bene, ma per te gli accordi sono forme, non funzioni...'). The roadmap, flashcards, Anki deck ('Formula di un accordo maj7?') and calendar ('Ripasso Armonia jazz', 'Prima a libro chiuso, poi controlla') are also in Italian. English appears only in resource titles."
+    },
+    {
+      "text": "It states the learner's current level with evidence from the message and separates theory (knowing) from playing (doing)",
+      "passed": true,
+      "evidence": "Level and evidence: 'Sei L1 in armonia jazz, ma con una mano quasi da L2. Barrè, tempo e improvvisazione sul blues li hai già. Gli accordi però sono ancora forme, non oggetti costruiti nota per nota.' This draws on the user's open/barre chords, pentatonic blues and tab-only reading, and is labelled as a hypothesis to check with the self-check. Knowing vs doing: in the reply, 'mano quasi da L2' (doing) is set against shapes-not-functions (knowing), and self-check Q4 is tagged '[L2, suonato]' while Q2-Q3 are written. The file states the split outright: 'Su questo argomento sai e fai cose da L1, ma ... la tua mano è già vicina a L2', a scoring branch for 'profilo Sapere L2 / Fare L1', and 'Ora: Sapere L1 / Fare L1' in the progress log. In the chat reply alone the split is mostly implicit."
+    },
+    {
+      "text": "It gives a 5-level map specific to jazz harmony on guitar",
+      "passed": true,
+      "evidence": "The table 'La scala dell'armonia jazz alla chitarra' has L1 to L5, each with a description and a typical test. The content is guitar-specific: L2 has shells in 6 keys and comping a jazz blues and Autumn Leaves; L3 has drop-2 voicings across the neck, about 15 standards, Real Book reading and comping at 140 bpm; L4 has upper structures, Barry Harris, chord melody and transcribing Jim Hall's comping; L5 has a personal harmonic voice. The file version adds approximate links to Italian conservatory stages, labelled as indicative."
+    },
+    {
+      "text": "It names at least one jazz-specific threshold concept (e.g. ii-V-I functional harmony, guide tones, chord-scale relationship)",
+      "passed": true,
+      "evidence": "Under 'Concetti soglia': (1) 'La 3ª e la 7ª sono l'accordo' (guide tones, shells as a 'barrè smontato'); (2) 'Funzione vuol dire tensione → risoluzione', contrasting A7 as tonic in blues with G7's B-F tritone resolving to C; (3) 'Si pensa in gradi, non in tasti', since the ii-V-I is the same phrase in every key. Each comes with why it is hard and where the analogy breaks."
+    },
+    {
+      "text": "It includes a knowledge checklist that flags prerequisites such as reading notation, fretboard notes or intervals",
+      "passed": true,
+      "evidence": "The reply's checklist leads with '⚠ i nomi delle note sulle corde 6 e 5'. It also flags notation: 'dalla settimana 5 aggiungo 15' di lettura ... perché poi lo spartito servirà' and, for L2→L3, 'Qui lo spartito diventa obbligatorio'. File §2.3 flags '⚠ Note sulle corde 6 e 5 fino al 12° tasto' and '⚠ Intervalli come forme sul manico', and lists reading as a task for L3. File §3 has '⚠ Prerequisito: leggere lo spartito ... circa 30 ore'."
+    },
+    {
+      "text": "It recommends a spine resource plus supporting resources, each with how to use it and a time estimate",
+      "passed": true,
+      "evidence": "Spine: Capone, 'Esplora la chitarra jazz' (Volontè, ISBN 9788863888225), with why ('per chi arriva al jazz da altri generi'), how ('capitoli in ordine, uno ogni 1–2 settimane. Ascolta l'audio prima di leggere') and time ('circa 15–18 ore'). Supporting: JustinGuitar (pause and predict each chord, about 3 h in weeks 2–3 and 7); jazzguitar.be (about 2 h, with each lesson mapped to weeks in the file); iReal Pro (from week 3, Medium Swing, 80→100 bpm); the musictheory.net quiz (3–5' daily drill); human feedback (weeks 4 and 8, 2 lessons); listening (2–3 tracks a week). Caveat: tools such as iReal Pro and the ear trainer have no hour estimate of their own; their time sits inside the 25' practice block of each session."
+    },
+    {
+      "text": "It includes a week-by-week or session plan consistent with about 5 hours per week, with spaced review",
+      "passed": true,
+      "evidence": "The reply has an 8-week table with dates and checkpoints and a day-by-day plan for week 1. The file has a 32-session table (S1–S32). The time adds up: 4 × 60' sessions plus 5–10' micro-reviews on free days, and 40 h / 8 weeks = 5 h per week. Spaced review is at +1/+3/+7/+14/+30 days. I checked the .ics: 32 session events and 67 review-day events (99 VEVENTs), session dates match the reply (Mon/Wed/Fri/Sat 14–19 Dec; AI-free tests on 9 Jan, 30 Jan and 6 Feb), and there are no events on 24, 25, 26 or 31 Dec or on 1 or 6 Jan."
+    },
+    {
+      "text": "It includes a measurable exit test (e.g. specific progressions in N keys at a given tempo, comping a named standard)",
+      "passed": true,
+      "evidence": "The 'Esame finale (boss fight), senza AI né appunti' has 6 tests, all of which must pass: 20 fretboard notes in 60 s or less with at least 19 correct; a 10' written test passed at 90% or more against the answer key in file §2.9; ii-V-I in 6 random keys at 80 bpm with zero stops and zero wrong chords; 3 choruses of F jazz blues at 100 bpm, on F7 at bar 1 of each chorus; Autumn Leaves comping plus a guide-tone line for bars 1–8 matching the file; at least 8 of 10 chords identified by ear."
+    },
+    {
+      "text": "It tells the learner how to use an AI tutor with an attempt-first rule or AI-free checkpoints",
+      "passed": true,
+      "evidence": "Reply: 'Fatti interrogare e spiegare dall'AI, ma non farti dare tab o soluzioni: prima provi tu ... Le prove senza AI sono il 9 gennaio, il 30 gennaio e il 6 febbraio.' It also warns that AI gets fingerings wrong and cannot judge time feel. File §4 has 6 rules and 5 copy-paste Italian prompts (Socratic tutor anchored to the learner's own notes, interleaved quiz with confidence ratings, explain-it-down, misconception hunt, mock exam)."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "'Primo passo oggi (20')' has 4 steps: reduce the G7 E-shape barre (3-5-3-4-3-3) to the shell 3-x-3-4-x-x, then Gm7 and Gmaj7 shells; predict which note moves from G7 to Cmaj7; play Dm7 x-5-3-5 → G7 3-x-3-4 → Cmaj7 x-3-2-4 at 60 bpm with the metronome on 2 and 4, and check the prediction. The step is also in the 'In breve' block. I checked all these fingerings and they are correct."
+    },
+    {
+      "text": "All specifically named books, videos and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "Web spot-checks (6 searches): Capone, 'Esplora la chitarra jazz' (Volontè & Co, ISBN 9788863888225, covers II-V-I and turnarounds) is real. Randy Vincent, 'Three-Note Voicings and Beyond' (Sher Music) is real. JustinGuitar 'II V I Chord Sequences' JA-027 and the 'Jazz Chord Tricks' module are real. jazzguitar.be 'Shell Jazz Guitar Chords (For Beginners)' is real. Mark Levine, 'The Jazz Theory Book' Italian edition from Curci (ISBN 9788863950083, 2009) is real and currently listed as temporarily unavailable; the reply correctly marks it 'da verificare'. iReal Pro exists and is a one-time purchase. From my own knowledge, Kenny Burrell 'Midnight Blue' (1963), 'Somethin' Else' (1958), Jody Fisher 'Beginning Jazz Guitar' (Alfred), Ted Greene 'Chord Chemistry' (1971) and 'The Atomic Mr. Basie' are also real. Uncertain items are labelled: the Capone Italian edition's index and TAB, the euro price and 2027 Siena dates. Minor issue: the iReal Pro price of 'circa 21,99 $' in the US was not confirmed; my search found USD 19.99 and EUR 22,99 €."
+    },
+    {
+      "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+      "passed": true,
+      "evidence": "The 'In breve' blockquote has a label plus 3 content lines. It states the level ('sei a L1'), the target (L3), the next step (L2, about 40 h in 8 weeks), the spine, and today's step with fingerings. Length of response.md: wc -w = 2,149. A prose-only count (markdown symbols stripped; there are no code blocks; tokens with letters or digits) gives 2,051; tokens with letters only give 1,863. All are under 2,200. There is one resource list in response.md; the 'Dopo L2' bullets name different, later resources. Detail lives in roadmap-armonia-jazz-chitarra.md, .ics and the Anki deck."
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+      "passed": true,
+      "evidence": "The section 'Cosa cambia nel piano, grazie al tuo profilo' gives several choices. Plays blues → the first jazz tune is a jazz blues in F, and week 1 Saturday is 'il tuo blues in La suonato solo con gli shell'. Knows barre chords → shells taught as 'barrè smontati'. Reads tab, not notation → the bridge is all in TAB, with a 15'/week reading catch-up from week 5 because L2→L3 needs notation. Thinks in frets → a daily 3–5' note-name drill. Pentatonic habit → reframed as 'il bending Ab → A che fai già è un atterraggio sulla 3ª' (file §2.6, Anki card 44). 5 h/week → 4 × 60' sessions plus micro-reviews."
+    },
+    {
+      "text": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+      "passed": false,
+      "evidence": "The word-count part passes: the 'In breve' summary is 77 words (79 with the 'In breve' label), under 90. The pointer part is mixed. Answer keys are pointer-only ('le soluzioni sono nel file, §0'; 'confrontate con le soluzioni nel file'), and so are the AI prompts ('I prompt pronti sono nel file, §4'). Later bridges get a 2-bullet summary under 'Dopo L2 (file, §3)': the L2→L3 bullet (about 50 words) restates the spine (Levine), the companion (Vincent), the notation prerequisite and the 8–12 month duration, so it is a compressed restatement rather than a one-line pointer. The week-by-week schedule is restated as a full 8-row table (week, dates, theme, end-of-week check) plus a day-by-day plan for week 1, though file §2.8 and the .ics already hold it; the only pointer is '(date e ripassi nel calendario allegato)'. The full 6-part exit exam and the 7-question self-check are also restated. Overlap: 26.3% of response.md words (545 of 2,076 normalised tokens) appear in identical 8-word runs in the roadmap file, mostly the self-check questions, level-map cells, threshold concepts and exam criteria. Because the week-by-week schedule is restated rather than pointed to, this expectation fails."
+    }
+  ],
+  "summary": {
+    "passed": 13,
+    "failed": 1,
+    "total": 14,
+    "pass_rate": 0.93
+  },
+  "execution_metrics": {
+    "note": "No metrics.json in outputs_dir. notes.md reports 18 WebSearch queries, 2 failed WebFetch calls, and runs of review_schedule.py, make_anki_deck.py, check_links.py and a custom verify_voicings.py.",
+    "output_chars": 124562,
+    "transcript_chars": 8536
+  },
+  "timing": {
+    "executor_duration_seconds": 1179.5,
+    "total_duration_seconds": 1179.5,
+    "total_tokens": 296575
+  },
+  "claims": [
+    {
+      "claim": "The 'In breve' block is 79 words (counted with a script)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "My count: 77 word tokens with letters or digits after the label, 79 including 'In breve'."
+    },
+    {
+      "claim": "The chat reply is about 2,050 tokens that contain letters or digits",
+      "type": "factual",
+      "verified": true,
+      "evidence": "My prose-only count gives 2,051; wc -w gives 2,149."
+    },
+    {
+      "claim": "All 48 fingerings, the Autumn Leaves guide-tone lines and the arpeggio tabs were computed and have 0 errors",
+      "type": "factual",
+      "verified": true,
+      "evidence": "I checked about 40 independently and found no errors. Checked: G7 barre and shell; Gmaj7/Gm7/Gm7b5 with root on the 6th string; Cmaj7/C7/Cm7/Cm7b5 with root on the 5th string; ii-V-I in C, F, Bb, Eb, G and D, plus the Schema A/B formulas; the two ii-V-I TAB diagrams; Am7b5 5-x-5-5-4-x, D7b9 x-5-4-5-4-x and Em7b5 x-7-8-7-8-x; all jazz-blues voicings (Bdim7 7-x-6-7 = B Ab D, D7 10-x-10-11, Gm7 x-10-8-10, C7 8-x-8-9); the F7 and Bb7 arpeggio TABs; Autumn Leaves bars 1–8 and both guide-tone lines (Eb Eb D D C C Bb on the 3rd string, Bb A A G G F# F on the 4th string); the A7/D7/E7 blues shells. Answer keys are also correct (Fø = F Ab Cb Eb; Bb harmonized scale; tritone sub Db7)."
+    },
+    {
+      "claim": "Resources were 'verificate oggi con ricerca web' (reply heading and footer)",
+      "type": "process",
+      "verified": true,
+      "evidence": "Mostly honest according to notes.md: Capone, JustinGuitar, jazzguitar.be, iReal Pro, Vincent, Levine and Siena Jazz were searched, and listening picks are labelled 'citati a memoria'. Caveats: r/jazzguitar sits under the 'verificate' heading but notes.md lists it as cited from memory; '10 Essential Jazz Chords' was only found as a reference; irealpro.com itself was not confirmed by search."
+    },
+    {
+      "claim": "iReal Pro costs about $21.99 on the US App Store and £19.99 in the UK; the euro price could not be found",
+      "type": "factual",
+      "verified": false,
+      "evidence": "My search found a USD 19.99 listing and a Euro storefront at 22,99 €. The US figure is unconfirmed and possibly wrong, and the euro price marked 'da verificare' was findable. The reply hedges with 'circa'."
+    },
+    {
+      "claim": "Capone's 'Esplora la chitarra jazz' is the Italian edition of 'Exploring Jazz Guitar', ed. M. Chiaretti, Volontè, ISBN 9788863888225, with downloadable audio, covering II-V-I and turnarounds",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Confirmed by Birdland (Italian edition edited by Chiaretti), a Bazzacco listing (ISBN 9788863888225; II-V-I and turnarounds; 8 chapters) and Hebu (audio download). One listing credits a different editor (Stornello)."
+    },
+    {
+      "claim": "Levine's 'The Jazz Theory Book' has an Italian Curci edition, ISBN 9788863950083",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Booko lists ISBN 9788863950083 from Curci, 2009, in Italian. An Italian seller lists it at €49 but temporarily unavailable, which matches the reply's 'da verificare' on availability."
+    },
+    {
+      "claim": "The calendar excludes Italian holidays and holds 32 sessions and 160 reviews on 67 days (99 VEVENTs)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "There are 99 BEGIN and 99 END VEVENTs: 32 sessions and 67 review days. No events fall on 24, 25, 26 or 31 Dec or on 1 or 6 Jan. The file uses CRLF line endings, has no line over 75 octets, and has an Italian X-WR-CALNAME, SUMMARY and DESCRIPTION. Times are floating (no TZID), which is acceptable."
+    },
+    {
+      "claim": "The Anki deck has 44 cards and is importable",
+      "type": "factual",
+      "verified": true,
+      "evidence": "44 data rows, each with exactly 3 tab-separated fields. The headers #separator:tab, #html:true, #notetype:Basic, #deck:Armonia jazz chitarra::L1-L2 and #tags column:3 are valid. No field starts with a raw double quote, there are no stray < or > characters, and apostrophes are HTML-escaped (&#x27;) as html:true requires."
+    },
+    {
+      "claim": "Shell maj7 'si rompe ... perché la 7ª maggiore non sta in nessun barrè standard'",
+      "type": "quality",
+      "verified": true,
+      "evidence": "A reasonable simplification for a rock or blues player's usual barre set (major, minor, 7, m7). An E-shape maj7 barre (e.g. 3-x-4-4-3-x) does exist, so 'nessun' is slightly overstated."
+    },
+    {
+      "claim": "Gemini Notebook is the former NotebookLM, renamed in July 2026",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Not checked by me. notes.md says it came from the skill's catalogue and was not re-searched. It appears only in file §4 and is unlabelled."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "Whether the Italian edition of the spine (Capone) has TAB, and its exact table of contents, were not verified (flagged 'da verificare')",
+      "L1 placement is inferred from a self-report; a self-check routes every outcome",
+      "The mapping of levels to Italian conservatory stages is approximate",
+      "Time estimates (40 h; 150–250 h) are rough",
+      "The chat length (about 2,050 words) is above the skill's PLACE+first-plan budget of 1,200–1,800; the executor chose the ROADMAP budget instead"
+    ],
+    "needs_review": [
+      "The iReal Pro price: my spot-check found USD 19.99 and EUR 22,99 €, not the stated $21.99",
+      "Availability of Levine's Curci edition (listed as temporarily unavailable)",
+      "r/jazzguitar appears under the 'verificate' heading but per notes.md was cited from memory"
+    ],
+    "workarounds": [
+      "WebFetch was blocked by the network policy, so only WebSearch was used",
+      "check_links.py returned PROXY for all 7 URLs; 6 were confirmed through search results instead",
+      "Session dates were hand-picked to avoid Italian holidays"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+        "reason": "This assertion bundles two independent checks (summary length and pointer discipline) and conflicts in practice with the content assertions (week plan, exit test), which an executor may satisfy in chat. It is unclear whether a condensed 8-row week overview, or a 2-bullet bridge summary, counts as 'restating'. Split it in two and make the pointer rule concrete, e.g. 'response.md has no week table and no more than one line per later bridge', or a cap on 8-word-run overlap with the file."
+      },
+      {
+        "reason": "No assertion checks musical correctness of voicings, TAB and answer keys, though this is where a wrong output would hurt the learner most. Here everything was correct, but the evals would not catch a wrong shell or guide-tone line. Add e.g. 'all chord fingerings given spell the named chord (spot-check 10)'."
+      },
+      {
+        "assertion": "All specifically named books, videos and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+        "reason": "This checks only existence. It would not catch a detail labelled verified that is wrong (here the iReal Pro US price could not be confirmed and the euro price marked 'da verificare' was findable), or a from-memory item under a 'verificate' heading. Consider asserting that every item labelled 'verified' matches notes.md and a spot-check."
+      },
+      {
+        "reason": "No assertion covers the deliverable files (ICS validity and holiday exclusion, Anki header and field format) or consistency between dates in the chat and the calendar. All were fine here, but they are real failure modes worth a cheap check."
+      },
+      {
+        "assertion": "It states the learner's current level with evidence from the message and separates theory (knowing) from playing (doing)",
+        "reason": "It passes mainly on the file's explicit 'Sapere L1 / Fare L1'; in the chat the split is implicit ('mano quasi da L2'). If the split should be visible to the user in chat, say 'in response.md'."
+      }
+    ],
+    "overall": "Content quality is high: the level map, threshold concepts, profile-derived choices, exit test and musically correct TAB are all strong, and the deliverables are valid. As a chat answer it is usable but heavy: at about 2,150 words with two tables, a 7-question self-check, a checklist, an 8-week table and a 6-part exam, it sits just under the 2,200 cap and reads more like a document than a reply. The ~80-word 'In breve' block and clear headings make it actionable at once, but moving the week table, the full exam and most of the self-check to the file (with one-line pointers) would bring it nearer 1,200–1,500 words without losing anything."
+  }
+}

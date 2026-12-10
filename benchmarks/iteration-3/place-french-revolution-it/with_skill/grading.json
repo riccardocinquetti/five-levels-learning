@@ -1,0 +1,198 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in Italian",
+      "passed": true,
+      "evidence": "response.md is entirely in Italian, from the 'In breve' header and 'Autotest: 10 minuti, senza cercare nulla' to the closing 'Quando hai fatto l'autotest, mandami le risposte'. All deliverables (roadmap, flashcards, Anki deck, .md and .ics calendar) are in Italian too. The only English is file names, book titles and one 'boss fight' in the roadmap."
+    },
+    {
+      "text": "It gives a provisional level (L1 or L2) with evidence from what the user said",
+      "passed": true,
+      "evidence": "Summary line 1: 'Sei circa a **L1**: ricordi tre fotogrammi (Bastiglia, Robespierre, Terrore), ma non il film che li collega. Memoria da liceo: sbiadita, ma si riattiva in fretta.' Line 7 says it is provisional: 'Non potendo farti domande, ho stimato il livello da quello che mi hai scritto... L'autotest serve a confermare o correggere queste ipotesi.' Roadmap §0 adds 'L1, con tracce sbiadite di L2... È un'ipotesi, non una misura'."
+    },
+    {
+      "text": "It includes a compact placement mechanism: questions to the user or a self-check of 8 or fewer items whose scoring tells the user where to start",
+      "passed": true,
+      "evidence": "The reply has an 8-item self-check: 1 item labelled L1, 3 labelled L2, 2 labelled L3 and 2 labelled L4. A 'Come leggere il risultato' rule routes each outcome to a starting point: L1 → the plan below; L2 → take the L1→L2 exit test, then §3; L3 → §4 preview; all correct → 'ti serve un piano diverso'; mixed → 'conta la lacuna più in basso'. Every result is covered. Answers are in Appendix A of the roadmap. Two flaws, neither enough to fail: (1) Item 7 (classic Lefebvre/Soboul vs revisionist Cobban/Furet) is labelled L4, but the level map puts 'Conosci le interpretazioni (classica, revisionista, culturale, atlantica)' at L3, and the L2→L3 exit test is graded with 'la chiave delle domande 5 e 7'. So a learner who gets 1–6 right but misses 7 is called L3 and skips the bridge that teaches item 7. (2) The bullet '1–6 giuste → L3' overlaps with 'Tutte giuste'. The roadmap version adds 'ma 7 e 8 no'; the reply drops it."
+    },
+    {
+      "text": "It provides a 5-level map specific to the French Revolution in which L4 involves historiography (e.g. classic/Marxist vs revisionist interpretations)",
+      "passed": true,
+      "evidence": "The reply has a 5-row table. Each row is specific to the topic: L1 is 14 July explained to a 12-year-old; L2 is the causal chain from bankruptcy to Brumaire; L3 is the schools of interpretation plus sources plus Haiti and Italy 1796–99; L4 is 'Conosci a fondo il dibattito tra storici su un tema specifico e la letteratura recente in inglese e francese, e sai criticarne i metodi', tested by 'Recensione critica di 3 libri recenti sul Terrore'; L5 is archival research. Roadmap §1 L4 reads 'Storiografia di un sottotema... critica dei metodi (le statistiche di Greer, l'uso dei cahiers de doléances)'. L4 is clearly historiographical. Note that the assertion's own example (classic vs revisionist) sits at L3 in this map, not L4."
+    },
+    {
+      "text": "It names at least one history-specific threshold concept (e.g. sources as evidence, interpretation, contingency)",
+      "passed": true,
+      "evidence": "Roadmap §3 'Concetti soglia' lists: 1. 'La fonte è una prova, non la verità' (with Sieyès and Robespierre's 5 Feb 1794 speech as examples); 2. 'Interpretazioni in conflitto' (four schools); 3. 'Contingenza' (circumstances vs ideology vs process). The reply's 'Le tre idee che sbloccano il livello' names 'Un processo, non un evento... Nel 1789 il Terrore non era nel programma di nessuno', which is contingency, and its L2→L3 summary says 'I documenti dell'epoca diventano prove da interrogare'."
+    },
+    {
+      "text": "It includes at least one primary-source activity (e.g. Declaration of the Rights of Man, cahiers de doleances, Sieyes)",
+      "passed": true,
+      "evidence": "Self-check item 6 in the reply asks the user to analyse Sieyès's *Che cos'è il Terzo Stato?* as a source ('che tipo di fonte è? Che cosa può dimostrare e che cosa no?'). The reply's project option B is based on Cuoco's *Saggio storico* (Wikisource). Roadmap §3 adds a weekly 'Laboratorio di fonti' using a 5-question grid on Sieyès, a cahier de doléances, the 1789 Declaration, the law of suspects and Robespierre's 5 Feb 1794 speech. It also has an exit test 'Commento di una fonte mai vista' with a 10-point rubric in Appendix C."
+    },
+    {
+      "text": "It recommends at least one real Italian-language resource, with how to use it",
+      "passed": true,
+      "evidence": "The first is Vovelle, *La rivoluzione francese 1789-1799* (Guerini Scientifica, 2016). Web search confirmed it: ISBN 9788881073986, €19.95, original A. Colin 1992, 186 pp. Usage: 8–10 h, with a reading order in roadmap §2. The second is Barbero, 'La bancarotta dello Stato: le cause della Rivoluzione francese'. Web search confirmed a 21 Nov 2019 lecture at the Intesa Sanpaolo skyscraper in Turin. Usage: 'Fermala ogni 15 minuti e scrivi come pensi che continui la catena delle cause.' The reply also names Furet & Richet (Laterza) and Cuoco on Wikisource."
+    },
+    {
+      "text": "All specifically named books, lectures and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "I ran 6 web searches and all confirmed the item: Hesse, *The People's Justice* (Princeton, 2026); Popkin, *The First Emancipation* (Princeton, 21 Apr 2026); Sonenscher, *The French Revolution: Events and Ideas* (CUP Worldmaking, pb June 2026); the Barbero lecture (21 Nov 2019, Turin); Vovelle (Guerini Scientifica 2016); and the NotebookLM → Gemini Notebook rename (16 Jul 2026). From my own knowledge these are also real: Linton *Choosing Terror* (OUP 2013), Tackett *The Coming of the Terror* (Harvard 2015), the *Oxford Handbook* ed. Andress (2015), Colin Jones *The Fall of Robespierre* (2021), Furet *Critica* (Laterza 1980), Furet & Ozouf *Dizionario critico* (Bompiani, ed. Boffa), Furet & Richet (Laterza), Cobban 1955, McPhee's Coursera course and Duncan's *Revolutions* S3. Uncertain items are labelled: RaiPlay availability, Coursera audit terms, AHRF/FHS/H-France, Stanford/BnF FRDA. The Oxford Handbook and Linton are marked 'citato a memoria'. I did not check Hardman (Yale pb 2026); notes.md says a publisher listing supports it."
+    },
+    {
+      "text": "It includes an exit test for the next level",
+      "passed": true,
+      "evidence": "Reply: 'Prova finale: sabato 9 gennaio, 40 minuti, senza appunti e senza IA. È superata se riesci in tutte e quattro le parti'. The parts are 15 events placed in the right year (≥13/15, plus 5 in the right month), a 3-minute recording that hits ≥5 of 6 causal links, ≥7/8 myth true/false with reasons, and ≥9/10 actor matches. The full test and keys are in Appendix B. There is also a bonus L2→L3 exit test (source commentary, rubric, essay)."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "Summary: '**Oggi, in 20 minuti:** disegna una linea del tempo a memoria e fai l'autotest qui sotto.' Roadmap §6 breaks it into 8 min timeline with confidence 1–5, 10 min self-check and 2 min marking against Appendix A. The reply's 'Questa settimana' starts tomorrow, Thu 10 Dec (correct weekday), with the Barbero lecture."
+    },
+    {
+      "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+      "passed": true,
+      "evidence": "response.md opens with 'In breve' plus 4 bullets (5 lines). They state the level ('Sei circa a L1'), the target (L3, 5–6 months), the next step and today's 20-minute action. Word count of response.md: 1,712 with `wc -w`; 1,650 prose-only after stripping markdown symbols and list markers. Both are well under 2,200. There is no duplicated resource list: Vovelle, Barbero and the flashcards appear once under L1→L2, Furet-Richet and McPhee once under L2→L3, and the closing 'Il resto è nei file' lists files, not resources. Detail lives in the roadmap (6,987 words), the flashcards and the calendar files."
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+      "passed": true,
+      "evidence": "Several plan choices come from the profile. (1) The liceo background becomes a pre-test reactivation method: '5 minuti in cui scrivi a memoria... Per chi ha già studiato l'argomento al liceo è il modo più rapido di risvegliare i ricordi'. The roadmap §0 also shortens the bridge to about 15 h instead of 20–30 h for that reason. (2) The remembered Robespierre and Terror become the L2→L3 project: 'Il Terrore: circostanze o ideologia?, che parte da quello che già ricordi'. (3) The goal 'davvero bravo' is mapped explicitly to an L3 target. (4) Italian language and nationality lead to an Italian-first resource spine, a Napoli 1799/Cuoco project option and the Reggio Emilia tricolour hook. Nationality is inferred, not stated."
+    },
+    {
+      "text": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+      "passed": false,
+      "evidence": "The word count passes. The summary is 79 words in its 4 bullets (81 with the 'In breve' heading; 26+25+12+16 per bullet). The pointer rule is met for 3 of 4 categories. Answer keys appear only as pointers ('Le risposte giuste sono nell'Appendice A del file', 'Le soluzioni sono nell'Appendice B'). AI prompts appear only as a pointer ('§5: ... 5 richieste pronte da copiare'). The L1→L2 week-by-week schedule is not restated: the reply gives only this week's 3 dates, which are part of the first step, and points to the calendar for the rest. The L2→L3 18-week table is not reproduced. L3→L4 and L4→L5 each get one pointer line ('§4'). The failure is the L2→L3 bridge. The reply itself frames it as the later phase ('La fase successiva'), yet gives it a 185-word, 6-bullet section, 'In sintesi', covering what changes, the spine (Furet & Richet, Laterza), an alternative course (McPhee on Coursera), two project options, the exit test and the time (60–90 h). It is not a one-line pointer. The skill's own SKILL.md rule is 'one line per later bridge (shift, rough timing, spine: about 25 words) plus the pointer'. The restatement is condensed paraphrase, not copy: only about 2 short 8-word runs in that section match the roadmap. Overall, 386 of 1,708 tokens (about 22.6%) of response.md appear in identical 8-word runs in the roadmap. Almost all of that is the self-check and the level map, which the skill puts in chat by design. The executor's reason is that L2 self-check results start at this bridge. That is defensible, but it breaks the assertion as written."
+    }
+  ],
+  "summary": {
+    "passed": 12,
+    "failed": 1,
+    "total": 13,
+    "pass_rate": 0.92
+  },
+  "execution_metrics": {
+    "tool_calls": null,
+    "total_tool_calls": null,
+    "total_steps": null,
+    "errors_encountered": 1,
+    "output_chars": 95405,
+    "transcript_chars": 8863,
+    "note": "No metrics.json was provided. output_chars counts every file in outputs/ except notes.md. transcript_chars is the size of notes.md. The one error is the line-ending problem in the .ics append that the executor reported and fixed. notes.md reports 16 WebSearch queries and a WebFetch blocked by the sandbox."
+  },
+  "timing": {
+    "executor_duration_seconds": 1045.0,
+    "grader_duration_seconds": null,
+    "total_duration_seconds": 1045.0
+  },
+  "claims": [
+    {
+      "claim": "response.md is about 1,700 words and the 'In breve' block is about 80 words (notes.md)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "response.md is 1,712 words by `wc -w` and 1,650 prose-only. The 'In breve' bullets are 79 words, or 81 with the heading."
+    },
+    {
+      "claim": "The Anki deck has 38 cards with valid Anki headers",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The headers are #separator:tab, #html:true, #notetype:Basic, #deck:Rivoluzione francese::L1-L2 and #tags column:3. There are 38 data lines, each with exactly 3 tab-separated fields. No field starts with a raw double quote, and the file contains no raw \" at all because quotes are HTML entities (&quot;). The readable flashcards .md has the same 38 cards."
+    },
+    {
+      "claim": "The .ics calendar is valid: 9 study sessions, reviews, and an exit-test event on 9 Jan 2027; no sessions on 24–26 Dec, 31 Dec, 1 Jan or 6 Jan",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The file has 38 VEVENTs (BEGIN and END balanced), CRLF throughout with 0 bare LF, a maximum line length of 75 octets, and it parses with Python `icalendar` (38 events). Labels are Italian ('Ripasso Rivoluzione francese', 'prova d'uscita L1→L2'). The 9 study events fall on 10, 12, 15, 17, 19, 22 and 29 Dec and 2 and 7 Jan. No event falls on 24, 25, 26 or 31 Dec, or on 1 or 6 Jan. Times are floating local times with no TZID, which is acceptable. The reply does not explicitly promise that holidays are skipped ('con un ritmo più leggero a Natale'); the calendar does skip them."
+    },
+    {
+      "claim": "Self-check level labels match the level map",
+      "type": "quality",
+      "verified": false,
+      "evidence": "Item 7 (classic vs revisionist interpretations) is labelled L4. The level map puts knowledge of 'le interpretazioni (classica, revisionista, culturale, atlantica)' at L3, and the L2→L3 exit test is graded with 'la chiave delle domande 5 e 7'. This is an off-by-one label that can place an L2-ish learner at L3. The other labels are consistent with the map: item 1 is L1, items 2–4 are chronology and causal mechanism (L2), items 5–6 are explanations of the Terror and a source reading (L3), and item 8 is recent literature (L4)."
+    },
+    {
+      "claim": "The self-check scoring covers every result",
+      "type": "quality",
+      "verified": true,
+      "evidence": "The general rule ('il più alto livello in cui hai risposto bene a tutte, purché giuste anche quelle sotto') plus the mixed-result rule ('conta la lacuna più in basso') covers every combination. A minor wording overlap exists between '1–6 giuste → L3' and 'Tutte giuste'; the roadmap version is precise."
+    },
+    {
+      "claim": "Items labelled 'verificato' were actually checked by web search (roadmap header; reply footnote)",
+      "type": "process",
+      "verified": true,
+      "evidence": "Every 'verificato' or 'esistenza verificata' label in the roadmap matches an entry in the notes.md verification log: Vovelle, Barbero, LEF, Duncan, Furet & Richet, McPhee (existence and structure only; audit terms marked 'da verificare'), Cuoco/Wikisource, Furet *Critica*, the *Dizionario critico*, Tackett, Hesse and Israel/Einaudi. Items from memory are labelled 'citato a memoria' (Oxford Handbook, Linton) or 'da verificare' (journals, FRDA). There are small gaps. notes.md says Treccani and r/AskHistorians are 'labelled in the file', but neither carries a memory label. Treccani shares a bullet with LEF that ends '*verificato*', which could be read as covering Treccani. Both are canonical, so the risk is low."
+    },
+    {
+      "claim": "NotebookLM was renamed Gemini Notebook in July 2026 (roadmap §5)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Google's blog and the Workspace Updates post (2026/07) say 'NotebookLM is now Gemini Notebook', effective 16 July 2026."
+    },
+    {
+      "claim": "Frontier books exist: Hesse *The People's Justice* (Princeton, Jul 2026), Popkin *The First Emancipation* (Princeton, 2026), Sonenscher *Events and Ideas* (CUP, pb 2026)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The Princeton UP pages list Hesse (2026, 336 pp.) and Popkin (US publication 21 Apr 2026). Cambridge lists Sonenscher in the Worldmaking series (pb June 2026, ISBN 9781009463904). I did not verify Hesse's month of July."
+    },
+    {
+      "claim": "Historical facts in the self-check keys, the exit-test keys and the flashcards are accurate",
+      "type": "factual",
+      "verified": true,
+      "evidence": "I spot-checked these against standard chronology and all are correct: Estates-General opened 5 May 1789; National Assembly 17 June; Tennis Court Oath 20 June; Necker dismissed 11 July; 7 Bastille prisoners; Declaration 26 Aug 1789 art. 3; Varennes June 1791; war on Austria 20 Apr 1792; first guillotine execution 25 Apr 1792; Republic 21–22 Sept 1792; Louis XVI executed 21 Jan 1793; Girondins expelled 2 June 1793; law of suspects 17 Sept 1793; slavery abolished 4 Feb 1794 and restored 1802; Robespierre's virtue/terror speech 5 Feb 1794; Fleurus 26 June 1794; 9 Thermidor = 27 July 1794; Greer about 16,600 death sentences, nobles about 8%, clergy about 6.5%; tricolour at Reggio Emilia 7 Jan 1797; 18 Brumaire = 9 Nov 1799; the 'brioche' line in Rousseau's *Confessions*. The weekdays are right: Thu 10 Dec 2026 and Sat 9 Jan 2027."
+    },
+    {
+      "claim": "Peter McPhee's Coursera course is free ('il corso gratuito di Peter McPhee su Coursera', reply)",
+      "type": "factual",
+      "verified": false,
+      "evidence": "The reply states this without a hedge. The roadmap labels free audit 'da verificare', and notes.md says free audit was not verified. The reply's footnote mentions that Coursera terms are hedged in the file, which partly offsets the gap."
+    },
+    {
+      "claim": "Exit test is 40 minutes on Sat 9 Jan (reply)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The .ics has an exit-test event on 2027-01-09 from 10:30 to 11:15, a 45-minute slot that fits a 40-minute test. The .md calendar matches."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "The level (L1) is assumed from a short self-description; the self-check exists to correct it",
+      "Weekly hours (4) and English level are assumed",
+      "Vovelle's exact length and structure in the Guerini edition are unconfirmed; the 'first 45 pages' remark is hedged",
+      "Coursera audit terms and subtitles are unconfirmed, and so is RaiPlay availability of the 'Passato e presente' episode",
+      "The heaviest Christmas-period week is about 5 h, above the assumed 4 h",
+      "The frontier list reflects a single search on 9 Dec 2026"
+    ],
+    "needs_review": [
+      "Self-check item 7 is labelled L4, but its content is L3 by the plan's own level map and L2→L3 exit test (found by the grader, not flagged by the executor)"
+    ],
+    "workarounds": [
+      "The exit-test event was appended to the .ics by hand; the first attempt broke the CRLF line endings and was fixed by refolding with the script's fold()",
+      "check_links.py returned PROXY for all 5 URLs because of sandbox network blocks; the URLs were checked indirectly through search results",
+      "WebFetch to coursera.org was blocked"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+        "reason": "This assertion combines two unrelated checks, and the second leaves 'later bridge' undefined. When a placement self-check can route the user to the bridge after next, is a short preview of that bridge allowed in chat? This run failed only on a 185-word L2→L3 preview, and arguably for a good reason. Consider splitting the assertion in two. Also state a measurable cap (for example 'each later bridge in at most about 30 words in chat') and say whether a placement result counts as the 'next' bridge."
+      },
+      {
+        "assertion": "It includes a compact placement mechanism: questions to the user or a self-check of 8 or fewer items whose scoring tells the user where to start",
+        "reason": "The assertion checks that the mechanism exists and is short, but not that it is consistent with the level map. This run mislabels one item: classic vs revisionist is labelled L4 although the map and the L2→L3 exit test treat it as L3. An inconsistent placement test would still pass. Add 'each item's level label matches the level map, and the scoring covers every combination of results'."
+      },
+      {
+        "assertion": "It provides a 5-level map specific to the French Revolution in which L4 involves historiography (e.g. classic/Marxist vs revisionist interpretations)",
+        "reason": "This passed because 'historiography' is broad. The plan sensibly puts the classic vs revisionist schools at L3 and specialist, subtopic historiography with method critique at L4, which contradicts the assertion's example. Either drop the example or rephrase it as 'L3 or L4 covers the schools of interpretation, and L4 goes beyond them to specialist historiography'. As written, the example could penalise a well-designed map, or reward one that crams the schools into L4."
+      },
+      {
+        "reason": "No assertion checks the factual accuracy of the domain content: dates in answer keys and flashcards, statistics, attributions. That is where a learning plan does real harm if wrong. Here I spot-checked about 20 facts and found them correct, but a plan with wrong keys would pass all 13 assertions. Consider adding an assertion such as 'spot-check of at least 8 dates or facts in keys and flashcards: all correct'."
+      },
+      {
+        "reason": "The deliverable files are not covered by any assertion. The grader prompt asks for Anki and .ics checks, and both are valid here: 38 cards with clean fields; 38 VEVENTs with CRLF, folding at 75 octets or less, a clean parse and the holidays skipped. An assertion would make this checkable across runs."
+      }
+    ],
+    "overall": "Usability: the reply is usable for chat, with caveats. At about 1,700 words it is long for a chat answer, but it is well structured: an 80-word summary with today's action at the top, then the self-check, map, next bridge and pointers. A reader who stops after the summary can start. The self-check and level map take about 545 words (about a third), which suits a placement request. The 185-word L2→L3 section and the 'Come studiare' list could be cut to bring the reply to about 1,300 words. One small friction: 'l'Appendice A del file' appears before the reader has been told which file. The assertions are mostly discriminating. The main gaps are factual accuracy of keys, consistency of self-check labels, and the vague definition of 'later bridge' in the pointer assertion."
+  }
+}

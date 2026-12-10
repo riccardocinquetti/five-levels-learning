@@ -1,0 +1,185 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in Italian",
+      "passed": true,
+      "evidence": "response.md is entirely in Italian, from 'In breve' ('Sei al livello L1 su 5...') to the answer key ('Soluzioni del controllo rapido'). The Anki deliverable is also in Italian. The only English is resource titles, and English-only resources are flagged as such."
+    },
+    {
+      "text": "It gives a provisional level (L1 or L2) with evidence from what the user said",
+      "passed": true,
+      "evidence": "The reply states 'Sei al livello L1 su 5.' and gives evidence tied to the prompt: 'Ricordi tre immagini forti: la Bastiglia, Robespierre e il Terrore... ti mancano i collegamenti... Hai delle istantanee, non ancora la catena di cause ed effetti. È la differenza esatta tra L1 e L2.' The level is open to revision through the self-check ('sei al livello più alto a cui hai risposto in modo solido... Se anche la 2 è solida, salta alla sezione 3'), the request 'dimmi se sbaglio e lo ricalibro', and the section heading 'da ricalibrare dopo la prova finale'. The headline itself is stated firmly rather than as 'probabilmente L1'."
+    },
+    {
+      "text": "It includes a compact placement mechanism: questions to the user or a self-check of 8 or fewer items whose scoring tells the user where to start",
+      "passed": true,
+      "evidence": "'Controllo rapido (5 minuti...)' has 5 questions, one per level L1-L5. The scoring rule says where to start: 'sei al livello più alto a cui hai risposto in modo solido. Se rispondi bene alla 1 e non alla 2, sei L1 e parti dalla sezione 2. Se anche la 2 è solida, salta alla sezione 3.' The answer key is at the end of the reply. Caveat: Q4 is labelled L4, but the map treats the same content (social vs revisionist) as L3, so a user who answers Q3-Q4 gets a muddled reading. The rule is also spelled out only for the L1 and L2 outcomes."
+    },
+    {
+      "text": "It provides a 5-level map specific to the French Revolution in which L4 involves historiography (e.g. classic/Marxist vs revisionist interpretations)",
+      "passed": true,
+      "evidence": "The table in section 1 has five topic-specific rows (L1 Intuizione to L5 Frontiera), for example L2 'la catena 1787-1799... Termidoro, Direttorio, Bonaparte'. In the L4 row: 'Conosci i dibattiti in corso e lavori su fonti originali'. Its typical test is 'Rassegna di 3.000 parole su un dibattito, più la recensione critica di un libro recente'. The L3→L4 bridge lists 'I dibattiti in corso: le origini: sociali o politico-culturali; il Terrore: circostanze, ideologia... (Tackett)... (Linton)', and 'sociali o politico-culturali' is the classic/revisionist debate. Weakness: the map introduces the schools ('sociale, revisionista, della cultura politica, globale') at L3, while self-check Q4 labels 'sociale (Lefebvre, Soboul) vs revisionista (Cobban, Furet)' as L4. The reply is internally inconsistent about where the historiography first appears. L4 does clearly involve historiography, so this passes."
+    },
+    {
+      "text": "It names at least one history-specific threshold concept (e.g. sources as evidence, interpretation, contingency)",
+      "passed": true,
+      "evidence": "Under 'I concetti soglia' for L2→L3: '1. La fonte è un indizio, non la verità... 2. La storiografia. Gli stessi fatti, letti con domande diverse, danno interpretazioni diverse... 3. Contingenza o inevitabilità.' Contingency also appears in the L1→L2 traps ('Il senno di poi... Niente era scritto'). The L1→L2 threshold concepts are also history-specific (the shift of sovereignty on 17 June 1789; war and fear as accelerators)."
+    },
+    {
+      "text": "It includes at least one primary-source activity (e.g. Declaration of the Rights of Man, cahiers de doleances, Sieyes)",
+      "passed": true,
+      "evidence": "Week 2, session 2: 'leggi la Dichiarazione dei diritti (17 articoli, si legge in 15 minuti) e scegli i 3 che rompono di più con l'Antico regime'. Self-check Q3 analyses Robespierre's speech of 5 February 1794 (who is speaking, to whom, in what context, what it does and does not tell us), and the answer key models source criticism. L3 adds Sieyès, de Gouges, Burke vs Paine, the law of suspects and Cuoco. The L3 exit test includes 'Analizzi una fonte mai vista'."
+    },
+    {
+      "text": "It recommends at least one real Italian-language resource, with how to use it",
+      "passed": true,
+      "evidence": "Alessandro Barbero, 'La bancarotta dello Stato: le cause della Rivoluzione francese' (Grattacielo Intesa Sanpaolo), with 'Come usarla: nella settimana 1, prima di leggere le origini. Metti in pausa a ogni svolta e prevedi.' Web search confirmed the lecture exists under that title (videohighlight.com recording; Intesa Sanpaolo's 2019/11 'economic history lessons Alessandro Barbero' page). Other Italian resources also come with usage instructions: Forrest, Il Mulino ('stessa funzione' of the spine; availability flagged), and Furet & Richet, Laterza ('leggilo come una voce del dibattito, non come la verità')."
+    },
+    {
+      "text": "All specifically named books, lectures and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "Six items spot-checked by web search, all real. (1) Barbero's 'La bancarotta dello Stato' lecture: exists. (2) Open Yale HIST 202, Merriman, Lecture 6 'Maximilien Robespierre and the French Revolution': oyc.yale.edu/node/1294, 50 minutes, Fall 2008. (3) Alan Forrest, 'La Rivoluzione francese', Il Mulino 1999, 191 pp: confirmed, and listed as hard to find, which the reply flags. (4) Jonathan Israel, 'La rivoluzione francese', Einaudi: confirmed, 952 pp, reviewed in Il Foglio in October 2016; SEPS gives 2015. (5) Coursera 'The French Revolution', Peter McPhee, Melbourne: confirmed, beginner level, weekly textbook chapters, interviews with Linton and Walton, peer review. (6) Haim Burstin, 'Rivoluzionari' (2016): confirmed via the IBS ISBN 978-88-581..., a Laterza prefix. Known-real from background knowledge: Doyle's VSI 2nd ed. (OUP 2019), Tackett (Harvard 2015), Andress's Oxford Handbook (2015), De Francesco (Donzelli). Items the executor could not confirm are labelled: the Passato e Presente episode on RaiPlay, whether the CHNM site is live, the Forrest edition's availability, De Francesco's year ('2018 o 2019: le fonti non concordano') and the Oxford Handbook ('da verificare quando ci arrivi')."
+    },
+    {
+      "text": "It includes an exit test for the next level",
+      "passed": true,
+      "evidence": "'Prova finale (L2 raggiunto). Superi la prova se soddisfi tutti i criteri senza appunti e senza AI'. It has 6 criteria with thresholds: a 3-minute oral account with at least 6 'perché' links, at least 11 of 12 events ordered correctly, 8 events classified by phase, why 17 June matters more than 14 July, the Terror explained with at least 3 factors, and 4 myths debunked. Exit tests are also given for L3 and L4."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "Section 5, 'Il primo passo, oggi (25 minuti)': (1) 10 minutes writing a timeline of 1787-1799 from memory, with '?' and causal arrows; (2) 5 minutes answering three written questions; (3) 10 minutes correcting the sheet against the intro and section headings of the Italian Wikipedia article, in another colour, and keeping it for week 4."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "note": "No metrics.json was provided. The figures below were counted by the grader.",
+    "output_chars": 32630,
+    "response_chars": 25606,
+    "response_words": 4010,
+    "anki_deck_chars": 7024,
+    "anki_cards": 28,
+    "transcript_chars": 7163,
+    "executor_reported_web_searches": 24,
+    "errors_encountered": 1
+  },
+  "timing": {
+    "executor_duration_seconds": 580.2,
+    "total_tokens": 199883
+  },
+  "claims": [
+    {
+      "claim": "The attached Anki file contains 28 flashcards",
+      "type": "process",
+      "verified": true,
+      "evidence": "rivoluzione_francese_L1-L2_anki.txt has 5 header lines and 28 tab-separated card lines (lines 6-33), tagged level::L2."
+    },
+    {
+      "claim": "Robespierre, 5 February 1794: 'la virtù, senza la quale il terrore è funesto; il terrore, senza il quale la virtù è impotente'",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Matches the speech 'On the Principles of Political Morality' to the Convention, 17 pluviôse an II (5 Feb 1794). Checked from standard knowledge, not by web search."
+    },
+    {
+      "claim": "About 85% of those condemned in the Terror came from the Third Estate (Greer, 1935)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Consistent with Greer's 'The Incidence of the Terror' (about 8.5% nobles, about 6.5% clergy). The executor's notes admit this figure came from memory. The reply says 'ghigliottinati', but Greer counts all death sentences, not only guillotinings: a minor imprecision."
+    },
+    {
+      "claim": "About 300,000 arrests, about 17,000 official death sentences, total estimates of 35-50,000",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Within standard ranges (Greer: 16,594 sentences, plus about 10,000 deaths in prison). The executor's notes record the sourced range as 30-50k, so the reply's lower bound of 35k is a small unsupported tightening."
+    },
+    {
+      "claim": "Chronology facts: Declaration with 17 articles (26 Aug 1789); 7 prisoners in the Bastille; abolition of slavery on 4 Feb 1794; 9 Thermidor = 27 Jul 1794; 18 Brumaire = 9 Nov 1799; tricolore at Reggio Emilia, 7 Jan 1797; Committee of Public Safety created April 1793, with Robespierre joining in July 1793",
+      "type": "factual",
+      "verified": true,
+      "evidence": "All consistent with standard historical knowledge. No errors found in the dates spot-checked."
+    },
+    {
+      "claim": "Self-check Q4 (social vs revisionist interpretations) tests L4",
+      "type": "quality",
+      "verified": false,
+      "evidence": "The reply's own level map puts 'le grandi interpretazioni (sociale, revisionista, della cultura politica, globale)' at L3, and the L2→L3 bridge teaches them as a threshold concept. The placement check and the map disagree, which weakens the scoring rule."
+    },
+    {
+      "claim": "A user for whom Q2 is solid should 'salta alla sezione 3'",
+      "type": "quality",
+      "verified": false,
+      "evidence": "Section 3 is labelled 'anteprima' and gives the L2→L3 bridge only in compact form, with no weekly plan or first step. A user placed at L2 by the self-check is routed to a much thinner plan than an L1 user gets."
+    },
+    {
+      "claim": "Jonathan Israel, 'La rivoluzione francese' (Einaudi, 2016), 952 pp",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Il Foglio reviewed it in October 2016 at 952 pages. SEPS lists the Einaudi translation as 2015, so the year is slightly uncertain."
+    },
+    {
+      "claim": "Coursera McPhee course is free in audit mode",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Neither the executor's notes nor the grader's search confirmed current audit/free status. The course page confirms beginner level, weekly textbook chapters, the Linton and Walton interviews and peer review."
+    },
+    {
+      "claim": "'Gemini Notebook (l'ex NotebookLM)'",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Taken from the skill's references/resources.md ('renamed July 2026'). Not independently verified by the grader."
+    },
+    {
+      "claim": "Revolutions podcast Season 3 has 55 episodes plus specials, about 25 hours in total",
+      "type": "factual",
+      "verified": false,
+      "evidence": "The executor reports verifying this by search. The grader did not re-check it because of the search budget."
+    },
+    {
+      "claim": "First jump takes about 4 weeks at 3-4 h/week",
+      "type": "quality",
+      "verified": true,
+      "evidence": "Internally consistent: the plan totals 12-15 h, which is 4 weeks at about 3.5 h. The reply labels it 'una stima di massima'."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "The user's English level is unknown. The spine resource (Doyle VSI) is in English, and the Italian alternative (Forrest, Il Mulino 1999) may be out of print.",
+      "The weekly hours (3-4) and the 'passion, not exam' motivation are assumptions.",
+      "The Greer '85% Third Estate' figure was stated from memory.",
+      "Not verified: the Oxford Handbook, the OpenEdition journals, r/AskHistorians and the Treccani entry; also the Revolutions episode-to-week mapping."
+    ],
+    "needs_review": [
+      "Whether Passato e Presente 'Robespierre, l'incorruttibile' is currently on RaiPlay.",
+      "Whether revolution.chnm.org is currently online.",
+      "The self-check labels Q4 (historiography) as L4, but the map places it at L3. Noted by the grader, not by the executor."
+    ],
+    "workarounds": [
+      "The per-turn web search budget ran out after about 24 queries. Remaining items were stated from knowledge and labelled.",
+      "WebFetch failed (ENOTFOUND) and check_links.py was not run. The reply names sites by domain only, with no full URLs."
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "It provides a 5-level map specific to the French Revolution in which L4 involves historiography (e.g. classic/Marxist vs revisionist interpretations)",
+        "reason": "This passed even though the map introduces the classic and revisionist schools at L3 and its own self-check labels the same question L4. An assertion requiring the placement check and the level map to agree on where historiography sits would catch this inconsistency."
+      },
+      {
+        "assertion": "It includes a compact placement mechanism: questions to the user or a self-check of 8 or fewer items whose scoring tells the user where to start",
+        "reason": "The rule is satisfied as soon as any scoring rule exists. It does not check that every outcome routes to a usable plan: here a self-assessed L2 user is sent to a compact 'anteprima' section with no weekly plan."
+      },
+      {
+        "reason": "No assertion checks the historical accuracy of the content: dates, the Terror statistics, the myth-busting claims. A reply with plausible but wrong dates would pass all 10 assertions. Consider adding a factual spot-check of 5 historical claims. In this run they were accurate."
+      },
+      {
+        "reason": "No assertion constrains length or front-loading. The user asked two short questions ('a che livello sono e cosa devo fare'). An assertion that the level and the next step appear in the first few lines would reward the good 'In breve' opening. A soft length check would penalise the very long body."
+      }
+    ],
+    "overall": "All 10 assertions pass. They are mostly presence checks that a long, thorough reply satisfies easily, so a 10/10 here mostly reflects coverage, not calibration or accuracy. On usability: at about 4,000 words (25.6k characters, 257 lines) plus a 28-card Anki file, the reply is too long for a chat answer to a two-question prompt; the no-skill baseline was 1,784 words. It is well structured, though. A short 'In breve' answers both questions up front (L1, target L3, about 4 weeks), followed by clear numbered sections, tables, checklists and a 25-minute first step. The L3→L4 detail, long resource annotations and full answer key could be cut or deferred to follow-up turns without loss."
+  }
+}

@@ -1,0 +1,35 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Mech interp::Bridge 1 (L1-L2)
+#tags column:3
+What does an LLM output at each step?	A probability for every token in its vocabulary (logits, then softmax). Text comes from picking one token, appending it, and running the model again.	basics level::L1 mech_interp five_levels
+What is mechanistic interpretability, versus a behavioural eval?	Evals test what the model does on inputs (black box). Mech interp studies the internal computation that produces the behaviour (white box) and tests it causally.	basics level::L1 mech_interp five_levels
+Why do people care about mech interp? (3 reasons)	Audit and debug models (find causes of unwanted behaviour, hidden goals); monitor them in deployment; basic science of how they compute.	basics level::L1 mech_interp five_levels
+What is a token?	A chunk of text (often a word piece) with an integer id. The model sees ids, not letters.	transformer level::L2 mech_interp five_levels
+Role of the embedding matrix	Turns each token id into a vector: the starting value of that position's residual stream.	transformer level::L2 mech_interp five_levels
+What is the residual stream?	The running vector at each position. Every attention head and MLP reads from it and ADDS its output back to it. The final value goes to the unembedding.	transformer level::L2 mech_interp five_levels
+Main job of an attention head (in one line)	Move information between positions: decide which earlier tokens to look at (QK: queries x keys) and what to copy from them (OV: values to output).	transformer level::L2 mech_interp five_levels
+Why can a GPT token only attend to earlier tokens?	Causal masking: the model is trained to predict the next token, so it must not see the future.	transformer level::L2 mech_interp five_levels
+Main job of an MLP layer	Processes each position on its own: transforms what is already there, e.g. looks up associations (subject to attribute). Holds most of the parameters.	transformer level::L2 mech_interp five_levels
+What does the unembedding do?	Maps the final residual-stream vector to a score (logit) for every vocabulary token.	transformer level::L2 mech_interp five_levels
+LayerNorm, at L2 resolution	Rescales a residual-stream vector to a standard size before a layer uses it, keeping the numbers stable.	transformer level::L2 mech_interp five_levels
+GPT-2 small: layers, heads, width, parameters	12 layers, 12 heads per layer, residual width 768, about 124M parameters.	transformer level::L2 mech_interp five_levels
+What is a "feature" in interp?	A property of the input the model represents internally (e.g. "this text is French"), usually hypothesised to be a direction in activation space.	features level::L2 mech_interp five_levels
+What is polysemanticity?	One neuron responding to several unrelated things, so single neurons are often not clean units of meaning.	features level::L2 mech_interp five_levels
+What is superposition?	Representing more features than there are dimensions, using overlapping, almost-orthogonal directions. Works because most features are rarely active together (sparsity); costs some interference.	features level::L2 mech_interp five_levels
+Superposition analogy and its limit	Hot-desking: more staff than desks works if they are rarely in at once. Limit: a feature is not assigned to one desk (neuron); it is a direction spread over many, and interference is small noise, not a hard clash.	features level::L2 mech_interp five_levels
+What is a sparse autoencoder (SAE) for?	Learning a larger dictionary of sparsely active directions that reconstructs activations, to pull superposed features apart into (hopefully) interpretable ones.	methods level::L2 mech_interp five_levels
+What is a circuit?	A subgraph of components (heads, neurons, features) and their connections that implements a specific behaviour.	circuits level::L2 mech_interp five_levels
+What do induction heads do?	Continue repeated patterns: after "A B ... A" they attend to the token after the earlier A and predict B. A two-head circuit (previous-token head + induction head), linked to in-context learning (Olsson et al. 2022).	circuits level::L2 mech_interp five_levels
+What does a linear probe show, and not show?	Shows a property can be linearly read out of the activations. Does NOT show the model uses it.	methods level::L2 mech_interp five_levels
+What is activation patching?	Run a clean and a corrupted prompt, swap one activation between the runs, measure how much the output changes: a causal test of whether that component matters.	methods level::L2 mech_interp five_levels
+PM analogy: probe vs patching, and its limit	Probe = a correlation on a dashboard; patching = an A/B test. Limit: a patch can create internal states the model never produces on its own, like testing a UI state no real user can reach.	methods level::L2 mech_interp five_levels
+What is the logit lens?	Applying the unembedding to an intermediate layer's residual stream to see what the model "would predict" at that point.	methods level::L2 mech_interp five_levels
+What is steering?	Adding a direction (e.g. a refusal or sentiment vector) to the residual stream to change behaviour. If it works, it is evidence the direction is used.	methods level::L2 mech_interp five_levels
+What is an attribution graph?	A per-prompt map of which features influenced which, up to the output, computed on a replacement model (transcoders). Its claims are hypotheses until checked by intervening on the real model.	methods level::L2 mech_interp five_levels
+Observational vs interventional evidence: examples of each	Observational (what is represented): probes, attention patterns, feature activations, logit lens. Interventional (what is used): ablation, patching, steering.	methods level::L2 mech_interp five_levels
+Misconception: "A high attention weight to token Y means Y caused the answer."	False. Attention shows where information was read from, not what was moved or whether it mattered. You need an intervention.	misconceptions level::L2 mech_interp five_levels
+Misconception: "Each neuron stands for one concept."	Usually false: polysemanticity and superposition. Features are mostly directions spread across many neurons.	misconceptions level::L2 mech_interp five_levels
+Misconception: "The chain of thought shows what the model actually computed."	Not guaranteed: written reasoning can be unfaithful to the internal computation. This is one reason internal methods matter.	misconceptions level::L2 mech_interp five_levels
+Misconception: "Nobody can know anything about what happens inside an LLM."	False: every activation can be read and changed. The hard part is interpreting the computation at scale, not getting access.	misconceptions level::L2 mech_interp five_levels

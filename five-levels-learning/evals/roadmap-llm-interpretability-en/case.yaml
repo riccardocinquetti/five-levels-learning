@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: roadmap-llm-interpretability-en
+expected_outcome: |
+  An English roadmap that places the learner (likely L2-ish for transformers/interpretability, with stated assumptions), maps the 5 levels for mechanistic interpretability, details the next bridge and the following ones up to L4 with prerequisites (linear algebra, PyTorch, transformers), threshold concepts, real and recent (2024-2026) resources verified or clearly labelled, hands-on replication projects, exit tests per bridge, a realistic timeline for 6 h/week, AI-tutor guidance with AI-free checkpoints, and a first step today.

@@ -1,0 +1,263 @@
+{
+  "metadata": {
+    "skill_name": "five-levels-learning",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-10T07:44:41Z",
+    "evals_run": [
+      "roadmap-jazz-guitar-skill"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": "roadmap-jazz-guitar-skill",
+      "eval_name": "roadmap-jazz-guitar-skill",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 1013.2,
+        "tokens": 258843,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in Italian",
+          "passed": true,
+          "evidence": "response.md is entirely in Italian (headings such as 'A che livello sei', 'Il tuo prossimo ponte', 'Primo passo, oggi'). The roadmap, Anki deck, calendar .md and .ics labels are also in Italian. English appears only in resource titles and chord symbols."
+        },
+        {
+          "text": "It states the learner's current level with evidence from the message and separates theory (knowing) from playing (doing)",
+          "passed": true,
+          "evidence": "response.md, 'A che livello sei': '**Sapere L1 / Fare L1\u2192L2.** Tre anni di barr\u00e8 e di blues con la pentatonica vogliono dire che la mano sinistra \u00e8 pronta. Per\u00f2 non citi accordi di settima, intervalli o funzioni, quindi parto da L1'. Knowing and doing are graded separately, and the placement uses the user's own facts (3 years, barre chords, pentatonic blues, no theory mentioned). An 8-item self-check tagged by level and axis lets the user correct the assumption."
+        },
+        {
+          "text": "It gives a 5-level map specific to jazz harmony on guitar",
+          "passed": true,
+          "evidence": "response.md has a table 'La scala dell'armonia jazz alla chitarra' with L1 to L5. Each level has guitar-specific content: L1 barre chords and blues as 'forme'; L2 shell voicings, ii\u2013V\u2013I, Autumn Leaves; L3 drop 2/drop 3, tritone substitution, 15\u201320 Real Book standards; L4 transcribing Jim Hall or Wes Montgomery comping; L5 a personal harmonic voice. A typical test is given for each level. The roadmap \u00a71 has the fuller version."
+        },
+        {
+          "text": "It names at least one jazz-specific threshold concept (e.g. ii-V-I functional harmony, guide tones, chord-scale relationship)",
+          "passed": true,
+          "evidence": "response.md, 'I tre concetti chiave': (1) 'Le note che contano sono la 3\u00aa e la 7\u00aa' (guide tones, shell voicings); (2) 'Tensione \u2192 risoluzione', the G7 tritone B/F resolving to C/E inside the ii\u2013V\u2013I; (3) 'Suonare i cambi, non la tonalit\u00e0' (chord-by-chord material vs one pentatonic). Roadmap \u00a72 explains why each is hard and when it clicks."
+        },
+        {
+          "text": "It includes a knowledge checklist that flags prerequisites such as reading notation, fretboard notes or intervals",
+          "passed": true,
+          "evidence": "response.md: '\u26a0 **Prerequisito:** le note sulla 6\u00aa e 5\u00aa corda (~3 h, 5' a sessione) e gli intervalli sulla tastiera', plus 'Lo spartito non serve per L2 ... Servir\u00e0 per L3, quindi dalla settimana 6 inizi con 10' due volte a settimana; il grosso (~20\u201325 h) va nel ponte successivo'. Roadmap \u00a72 'Lista delle conoscenze' is a 14-item checkbox list with \u26a0 on fretboard notes and intervals, and notation is flagged as the L3 prerequisite with a catch-up plan in \u00a73."
+        },
+        {
+          "text": "It recommends a spine resource plus supporting resources, each with how to use it and a time estimate",
+          "passed": true,
+          "evidence": "Spine: Joseph Alexander, The First 100 Jazz Chords for Guitar. 'Uso: in ordine, circa un'unit\u00e0 a settimana, suonando insieme all'audio; ~20 h'. Supporting resources in roadmap \u00a72: Jens Larsen videos ('pausa e prevedi; max 15' a sessione', ~3 h); jazzguitar.be shell lesson (weeks 1\u20133, ~1 h); teoria.com seventh-chord ear training ('5\u201310' due volte a settimana'); WIRED video (~15'); active listening (2\u00d7/week, 15'); a teacher every 2\u20133 weeks. Minor gaps: musictheory.net and iReal Pro have no explicit time of their own. Their use is still clear (fretboard quiz, backing tracks), and their time is covered by the checklist (~3 h for fretboard notes) and the session template."
+        },
+        {
+          "text": "It includes a week-by-week or session plan consistent with about 5 hours per week, with spaced review",
+          "passed": true,
+          "evidence": "response.md has a week-1 table (Mon/Tue/Thu/Fri/Sat \u00d7 60' = 5 h) with the session template '10' ripasso a memoria \u2192 15' concetto nuovo \u2192 25' mani \u2192 10' applicazione'. Roadmap \u00a72 has a 10-week table with dates 14/12/2026\u201320/2/2027. The calendar files schedule spaced reviews at +1, +3, +7, +14 and +28 days (checked in calendario_armonia_jazz.md: 46 events), plus daily Anki and AI-free mini-tests on 9/1 and 6/2. One inconsistency: the files say 24\u201326/12, 31/12 and 1/1 are kept free, but the week 2\u20133 tables still schedule Thu/Fri/Sat sessions on exactly those days. The plan only says 'se salti delle sessioni ... sposta in avanti'."
+        },
+        {
+          "text": "It includes a measurable exit test (e.g. specific progressions in N keys at a given tempo, comping a named standard)",
+          "passed": true,
+          "evidence": "response.md lists 6 exam tasks for Sat 20/2/2027, done without AI or notes, e.g. 'il ii\u2013V\u2013I in 6 tonalit\u00e0 estratte a 100 bpm senza fermarti', '3 giri di jazz blues con la base a 120 bpm', 'una linea di note guida su Autumn Leaves', '8 accordi su 10 riconosciuti a orecchio'. Roadmap \u00a72 gives a pass criterion for each task (\u22657/8 spellings, 4/4 ii\u2013V, zero stops, \u22642 slips, \u22658/10) and the answer keys. I checked the keys and they are musically correct."
+        },
+        {
+          "text": "It tells the learner how to use an AI tutor with an attempt-first rule or AI-free checkpoints",
+          "passed": true,
+          "evidence": "The chat has AI-free checkpoints: the self-check ('senza internet n\u00e9 IA'), the exam ('senza IA e senza appunti') and a trap about AI-generated tab. It points to roadmap \u00a74. \u00a74 has the rules ('1. Prima provi tu ... Poi chiedi'; 'Gli esami si fanno senza IA'), AI-free mini-tests on 9/1 and 6/2, and 5 copy-paste prompts: a Socratic tutor ('Prima di spiegare, chiedimi di provare'), a recall quiz with confidence ratings, an analysis coach that does not analyse for the user, a Feynman check and an error hunter. The chat itself gives only a one-line pointer for the AI part."
+        },
+        {
+          "text": "It gives a concrete first step for today",
+          "passed": true,
+          "evidence": "response.md, 'Primo passo, oggi (25')': 5' write the notes of C7 and Cmaj7 from memory; 12' ii\u2013V\u2013I in F with the given TAB (Gm7\u2013C7\u2013Fmaj7 shells, metronome 60, 4 beats per chord), then sing the moving guide tone on the D and G strings; 5' record one minute as the 'before'; 3' journal line. I checked the TAB and it is correct."
+        },
+        {
+          "text": "All specifically named books, videos and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+          "passed": true,
+          "evidence": "6 web searches. Confirmed: (1) The First 100 Jazz Chords for Guitar, Joseph Alexander / Fundamental Changes; the publisher page exists, with 'four essential chord types' and audio. (2) jazzguitar.be 'Shell Jazz Guitar Chords (For Beginners)', at exactly the URL given. (3) Levine, The Jazz Theory Book, Italian Curci edition, ISBN 9788863950083, 2009 (one retailer lists it as unavailable, which matches the 'disponibilit\u00e0 DV' label). (4) Phil Capone, Esplora la chitarra jazz, Volont\u00e8 & Co., 2021, Italian edition of Exploring Jazz Guitar. (5) iReal Pro is a one-time purchase, and a tracker lists it at $21.99 (other storefronts differ; EUR is labelled DV). (6) Jens Larsen beginner easy-jazz-chords video: a matching Larsen lesson exists, but my search did not confirm the exact title. From knowledge: Midnight Blue (1963), Somethin' Else (1958), Leavitt, Ted Greene's Chord Chemistry (1971), Real Book and the WIRED Collier/Hancock 5 Levels video (2018) are real. The WIRED title given is a paraphrase of the official 'Musician Explains One Concept in 5 Levels of Difficulty ft. Jacob Collier & Herbie Hancock'. Uncertain details (tab in the spine book, prices) are labelled [DV]; memory items are labelled [M]."
+        },
+        {
+          "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+          "passed": true,
+          "evidence": "The opening 'In breve' block is 5 lines: level L1 with knowing/doing, next target L2 in ~10 weeks, the bridge and spine book, 'Oggi (25'): ii\u2013V\u2013I in Fa a 3 note ... e un minuto di registrazione', and a file pointer. Length of response.md: `wc -w` = 2,166; prose-only (code/TAB blocks, inline code and markdown symbols stripped) = 2,037. Both are under 2,200, though at the top of the budget. Resources appear once in the chat (one 'Risorse' list). Later mentions (Levine in 'passi successivi', Larsen/WIRED in the week-1 table) are plan references, not a second list."
+        },
+        {
+          "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+          "passed": true,
+          "evidence": "Several choices come from the profile. (a) Because he knows blues, the first jazz tune is jazz blues in F, and week 1 has 'Il tuo blues in La con accordi a 3 note' (A7 5x56xx, D7 x545xx, E7 x767xx). The project is 'il tuo blues diventa jazz'. (b) From his pentatonic: 'la tua pentatonica di La minore contiene gi\u00e0 l'arpeggio di Am7', used as the entry to arpeggios in week 5. (c) He reads tab only: notation is deferred for L2 (sigle/diagrammi/tab only), with a catch-up of ~20\u201325 h starting with 10' twice a week from week 6. (d) Self-taught: a teacher every 2\u20133 weeks and Saturday recordings as feedback. (e) 5 h/week becomes 5 \u00d7 60' sessions."
+        },
+        {
+          "text": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+          "passed": true,
+          "evidence": "The summary is 74 words by `wc -w` on the 5 '>' lines (69 without the 'In breve' header and the file-pointer line). notes.md claims 79, slightly off. Pointers in the chat: weeks 2\u201310 \u2192 'Le settimane 2\u201310 ... sono nel file, \u00a72' (only week 1 is shown). Self-check answers \u2192 'soluzioni nel file, \u00a70' (not restated). Exam \u2192 6 one-line task names plus 'Criteri e soluzioni sono nel file' (no criteria or keys in the chat; 8 lines, a bit longer than a 2\u20133 line summary). AI prompts \u2192 one line, 'nel file, \u00a74, trovi i prompt da copiare'. Later bridges \u2192 'I passi successivi (in breve; dettagli nel file, \u00a73)', 2 compact bullets (~40 and ~20 words) with 9% 8-gram overlap with the file. Overall, 712 of 2,091 response tokens (34%) sit in identical 8-word runs from the roadmap. Most of the overlap is in the self-check block (54%: the 8 questions and the scoring guide are repeated verbatim) and the bridge section (32%). None of the four named categories is restated, so the assertion passes. The repeated self-check is the main source of duplication."
+        }
+      ],
+      "notes": [
+        "Whether The First 100 Jazz Chords for Guitar uses tab; its price and year",
+        "Current availability of the Italian Curci edition of Levine",
+        "Tab in Capone's Italian edition",
+        "iReal Pro EUR and Android pricing",
+        "Conservatory-level mapping (propedeutico/triennio/biennio) is approximate",
+        "Time estimates rough (L1\u2192L2 ~50 h; L2\u2192L3 150\u2013300 h)",
+        "18:30 calendar time arbitrary",
+        "The week 2\u20133 session tables conflict with the stated holiday free days (24\u201326/12, 31/12, 1/1)",
+        "The WIRED video title is paraphrased, not the official title",
+        "WebFetch blocked for fundamental-changes.com and musictheory.net; relied on search results",
+        "check_links.py returned PROXY for all 5 URLs (unchecked by HTTP)",
+        "Post-processing script added mini-tests and the boss fight to the calendar; CRLF endings were broken once and fixed"
+      ]
+    },
+    {
+      "eval_id": "roadmap-jazz-guitar-skill",
+      "eval_name": "roadmap-jazz-guitar-skill",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.6429,
+        "passed": 9,
+        "failed": 5,
+        "total": 14,
+        "time_seconds": 545.3,
+        "tokens": 139443,
+        "tool_calls": null,
+        "errors": 2
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in Italian",
+          "passed": true,
+          "evidence": "The whole of response.md is in Italian, from 'In breve: come chitarrista sei un intermedio solido...' to the closing line. English appears only in terms of art (shell voicing, drop 2, lead sheet, voice leading), which are glossed in Italian, and in resource titles."
+        },
+        {
+          "text": "It states the learner's current level with evidence from the message and separates theory (knowing) from playing (doing)",
+          "passed": false,
+          "evidence": "Level stated with evidence: yes. The level table marks Level 2 ('Barr\u00e8, pentatonica in pi\u00f9 posizioni, improvvisi sul blues a 12 battute, leggi le TAB') as '\u2190 sei qui', and 'Cosa ti porti dietro' cites the barre chords, the 12-bar blues and playing by ear from the user's message. The knowing/doing separation is missing. The only hint is one sentence: 'La tecnica ce l'hai gi\u00e0, ti manca il vocabolario armonico'. The 5-level table gives one mixed level. The 'Cosa ti manca' list mixes theory (functional harmony, note names, reading) with playing (swing, comping 'in 4') and has no labels. Nowhere is there a separate theory level and playing level. The evidence for separation is too thin to pass."
+        },
+        {
+          "text": "It gives a 5-level map specific to jazz harmony on guitar",
+          "passed": true,
+          "evidence": "Section 1 has a 5-row table built 'per chi arriva al jazz dalla chitarra rock/blues'. Level 3: seventh chords, shell voicings, ii-V-I major/minor, lead sheets. Level 4: drop 2/drop 3, extensions/alterations, chord melody, bebop language, 20-30 standards. Level 5: reharmonization, melodic minor/symmetric scales, quartal voicings. Caveat: levels 1-2 (open chords; barre/pentatonic/TAB) are generic rock guitar and contain no jazz harmony. In practice the jazz-harmony part of the map has 3 rungs. The reply says the rubric is its own ('\u00c8 una mia griglia di lavoro')."
+        },
+        {
+          "text": "It names at least one jazz-specific threshold concept (e.g. ii-V-I functional harmony, guide tones, chord-scale relationship)",
+          "passed": true,
+          "evidence": "Named and taught: functional harmony ('il I \u00e8 casa... il V crea una tensione'), 'la progressione ii\u2013V\u2013I, che regge la maggior parte degli standard', guide tones ('Le note guida sono la terza e la settima di ogni accordo'), and voice leading ('Questa \u00e8 la condotta delle voci (voice leading), il cuore dell'armonia jazz'). It also explicitly warns against a scale-first approach ('non dalla scala giusta per ogni accordo')."
+        },
+        {
+          "text": "It includes a knowledge checklist that flags prerequisites such as reading notation, fretboard notes or intervals",
+          "passed": true,
+          "evidence": "'Mini auto-test (2 minuti)' has 4 yes/no items that route the learner to a start week. Item 1 is fretboard notes ('Trovi in meno di 2 secondi Fa, Si\u266d e Do# sulla 6\u00aa e sulla 5\u00aa corda?'). Items 2-3 are chord-tone and interval knowledge. Item 4 is swing feel. 'Cosa ti manca' flags 'i nomi delle note su tutta la tastiera' and 'la lettura di un lead sheet'. Section 7 ('Lo spartito: serve?') addresses reading notation directly. Each block ends with a checkbox checkpoint."
+        },
+        {
+          "text": "It recommends a spine resource plus supporting resources, each with how to use it and a time estimate",
+          "passed": false,
+          "evidence": "No single spine is clearly named. Jody Fisher is called 'il libro di metodo di riferimento', but it is also framed as 'secondo insegnante' with 'Non devi finirlo'. iReal Pro is 'il tuo strumento numero 1'. In practice the reply's own plan is the spine. Time estimates are mostly missing. Fisher, the Real Book, Levine, Jens Larsen, jazzguitar.be, jazzguitarlessons.net, Learn Jazz Standards and Jazzitalia have no hours or minutes. Some have a placement instead ('Perfetto per le settimane 1\u20134', 'primi capitoli... blocchi 1\u20132', 'dal blocco 2'), which is not a time estimate. Several entries have no usage instructions: jazzguitarlessons.net ('Lezioni sulle shell voicing e un e-book gratuito') and Jazzitalia. Only ear training has a time figure ('5 minuti al giorno'). The 'each with how to use it and a time estimate' requirement is not met."
+        },
+        {
+          "text": "It includes a week-by-week or session plan consistent with about 5 hours per week, with spaced review",
+          "passed": false,
+          "evidence": "Session plan: yes, 5\u00d760 min with a fixed 10/20/15/15 template (fallback 4\u00d775), across four 4-week blocks. Only block 1 is broken down week by week, and only for theory. The 5-hour fit is mostly consistent, but listening (20\u201330 min/day) is put explicitly 'fuori dalle 5 ore', and daily ear training (5 min) is not placed. Spaced review is the failing part. The session template has no review slot. Review appears only as 'Settimana 4. Ripasso' and in Block 4's 'Ripasso a rotazione dei 5 brani' (weeks 13\u201316). Block 1\u20132 material such as the F blues is not scheduled for revisits during weeks 5\u201312; any reuse there is implicit. This is massed, end-loaded consolidation, not spaced review. Borderline, but the burden of proof is on the expectation."
+        },
+        {
+          "text": "It includes a measurable exit test (e.g. specific progressions in N keys at a given tempo, comping a named standard)",
+          "passed": true,
+          "evidence": "'Test finale (settimana 16)': (1) iReal Pro at 120 bpm, one of 5 named tunes drawn at random, melody + 2 choruses of comping + 1 chorus of solo without stopping; (3) sight-comp a new lead sheet (Satin Doll) with shells at 80 bpm; (4) Roman-numeral analysis of a new tune in 10 minutes. Item 2 is subjective ('si capisce dove cambiano gli accordi?'), but the others are measurable. Block checkpoints add 'ii\u2013V\u2013I in 12 tonalit\u00e0 con le shell (a 60)' and '3 giri di blues jazz in Fa... a 100 bpm'."
+        },
+        {
+          "text": "It tells the learner how to use an AI tutor with an attempt-first rule or AI-free checkpoints",
+          "passed": false,
+          "evidence": "There is no mention of AI, ChatGPT, Claude or any AI tutor anywhere in response.md (grep for AI/IA/intelligenza/tutor found nothing). Self-checks rely on recording, iReal Pro and an optional human teacher."
+        },
+        {
+          "text": "It gives a concrete first step for today",
+          "passed": true,
+          "evidence": "Closing line: 'Fai l'auto-test della sezione 1, scegli da quale settimana partire e comincia dal blues in Fa'. The self-test is a defined 2-minute, 4-question action that routes to week 1, a faster week 1\u20132, or week 3, so it can be done right away. Weak pass: it is not framed as 'oggi', and 'comincia dal blues in Fa' gives no exercise, tempo or duration for a first session."
+        },
+        {
+          "text": "All specifically named books, videos and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+          "passed": true,
+          "evidence": "Six web spot-checks all confirmed: (1) Jody Fisher, Complete Jazz Guitar Method: Beginning Jazz Guitar (Alfred) is 96 pp, with a Standard Notation & TAB edition 00-14114 and a notation-only edition 00-40641, so the TAB warning is accurate. (2) Levine, The Jazz Theory Book has an Italian Curci edition (ISBN 9788863950083, catalog record). (3) JustinGuitar 'Jazz Introduction & Basics' module exists at the stated URL, as do the lessons 'How To Learn A Jazz Standard' (JA-007) and 'Jazz Up Your Blues' (JA-010+). (4) Randy Vincent, Three-Note Voicings and Beyond has an Italian edition (Volont\u00e8 & Co., VOL MB339). (5) jazzguitar.be JGO+ is a paid download pass on top of free lessons, matching the reply. (6) Jens Larsen teaches at the Royal Conservatory in The Hague and runs the YouTube channel. Also real from general knowledge: the Hal Leonard Real Book Vol. 1, iReal Pro, Ted Greene's Chord Chemistry, Joe Pass Guitar Style, Garrison Fewell's Berklee book, Leavitt's Modern Method, and all listed albums. No fabrications found. No items carry a 'to verify' label, but none appeared to need one."
+        },
+        {
+          "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+          "passed": false,
+          "evidence": "There is an 'In breve' block at the top (level, ~16 weeks/80 h, goal), but response.md has 3,740 words, well over ~2,200. There are 9 sections, a listening list, gear and mistakes sections, and a level-4 preview. The first step is not in the opening block. [Graded by the orchestrator on the reused iteration-1 baseline output; the earlier assertions are carried over from the iteration-1 grading of the identical output.]"
+        },
+        {
+          "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+          "passed": true,
+          "evidence": "'Cosa ti porti dietro': the left hand is already strong from barre chords, and since they know the 12-bar blues form, 'il blues jazz \u00e8 il ponte perfetto'. The plan routes through jazz blues because of the stated blues background, and tells them to keep TAB while learning to read. These are profile-driven choices. [Graded by the orchestrator on the reused iteration-1 baseline output; the earlier assertions are carried over from the iteration-1 grading of the identical output.]"
+        },
+        {
+          "text": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+          "passed": true,
+          "evidence": "The 'In breve' block is about 72 words and states the level, the 16-week horizon and the goal. No roadmap file is attached, so the pointer clause does not apply. [Graded by the orchestrator on the reused iteration-1 baseline output.]"
+        }
+      ],
+      "notes": [
+        "The 5-level scale is the executor's own rubric (the reply discloses this).",
+        "16-week estimate is a judgment.",
+        "Fisher edition stocked in Italy and iReal Pro price in Italy/Android may differ.",
+        "Autumn Leaves key varies across fake books.",
+        "No Italian YouTube channel confirmed, so the video resources are mostly in English.",
+        "Fisher book content described only generally (no chapter mapping), so the 'how to use it' guidance for the main book is thin.",
+        "WebFetch to alfred.com and jazzitalia.net failed (blocked hosts), so the executor relied on search snippets.",
+        "Single-turn, so it could not ask questions; a self-test was used instead."
+      ]
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 1013.2,
+        "stddev": 0.0,
+        "min": 1013.2,
+        "max": 1013.2
+      },
+      "tokens": {
+        "mean": 258843.0,
+        "stddev": 0.0,
+        "min": 258843,
+        "max": 258843
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.6429,
+        "stddev": 0.0,
+        "min": 0.6429,
+        "max": 0.6429
+      },
+      "time_seconds": {
+        "mean": 545.3,
+        "stddev": 0.0,
+        "min": 545.3,
+        "max": 545.3
+      },
+      "tokens": {
+        "mean": 139443.0,
+        "stddev": 0.0,
+        "min": 139443,
+        "max": 139443
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.36",
+      "time_seconds": "+467.9",
+      "tokens": "+119400"
+    }
+  },
+  "notes": []
+}

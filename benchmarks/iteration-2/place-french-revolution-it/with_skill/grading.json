@@ -1,0 +1,171 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in Italian",
+      "passed": true,
+      "evidence": "response.md is in Italian throughout (title 'Rivoluzione francese: a che livello sei e come diventare davvero bravo', all sections, prompts, closing line). Only the titles of English-language resources stay in English, and they are marked 'in inglese'. The deliverables (roadmap, Anki cards, .ics, ripassi.md) are also in Italian."
+    },
+    {
+      "text": "It gives a provisional level (L1 or L2) with evidence from what the user said",
+      "passed": true,
+      "evidence": "In breve: 'Dove sei: circa L1, con tracce sbiadite di L2 ... Ricordi tre \"cartoline\" (Bastiglia, Robespierre, Terrore), ma non la catena di cause che le collega'. Section 1: 'Ti colloco a L1 perché citi episodi e nomi ma \"niente di più\", cioè nessuna causa e nessun collegamento.' The reply marks this as a hypothesis that the self-check can overturn."
+    },
+    {
+      "text": "It includes a compact placement mechanism: questions to the user or a self-check of 8 or fewer items whose scoring tells the user where to start",
+      "passed": true,
+      "evidence": "Section 1 has exactly 8 level-tagged items (1 x L1, 3 x L2, 2 x L3, 1 x L4, 1 x L5) and a scoring rule: 'solo la 1 sicura → L1: parti dal ponte della sezione 3. Da 1 a 4 sicure, ma non 5–6 → L2: salta al ponte L2→L3 ... Sicure anche 5–6, con la 7 abbozzata → sei già L3'. The answer keys are in roadmap section 7. The level labels match the map: Q2–4 (chronology, causes, radicalisation) = L2 'catena 1787–1799 ... perché si radicalizzò'; Q5–6 (Sieyès, classic vs revisionist) = L3 'fonti d'epoca ... grandi interpretazioni'; Q7 (competing explanations of the Terror) = L4 historiography; Q8 (open question + sources) = L5. Minor gap: mixed results, such as Q1–2 sure but Q3–4 not, are not mapped explicitly."
+    },
+    {
+      "text": "It provides a 5-level map specific to the French Revolution in which L4 involves historiography (e.g. classic/Marxist vs revisionist interpretations)",
+      "passed": true,
+      "evidence": "Section 2 has a 5-row table that is specific to the topic. L4: 'Padroneggi la storiografia (da Lefebvre e Soboul a Furet, Hunt, Tackett; la svolta globale con Haiti), leggi in francese, valuti una monografia recente', and its test is 'Recensione critica di un libro recente sulle origini del Terrore'. The roadmap's L4 row names the lineages explicitly: 'Jaurès → Mathiez → Lefebvre → Soboul; Cobban → Furet; Hunt e Baker'. Note: the basic classic-vs-revisionist contrast is introduced at L3, and L4 is historiography in depth."
+    },
+    {
+      "text": "It names at least one history-specific threshold concept (e.g. sources as evidence, interpretation, contingency)",
+      "passed": true,
+      "evidence": "Reply section 3: 'La Rivoluzione è un processo, non un evento' (causation, change over time) and 'Il Terrore non è un uomo' (multi-causality versus the great-man view). Reply section 4: 'le fonti diventano prove da interrogare (chi scrive, quando, a chi, per ottenere che cosa), le interpretazioni diventano argomenti da pesare'. Roadmap section 3 labels these as 'Concetti soglia': 'La fonte è una prova, non la verità', 'L'interpretazione è un argomento', 'Contingenza'."
+    },
+    {
+      "text": "It includes at least one primary-source activity (e.g. Declaration of the Rights of Man, cahiers de doleances, Sieyes)",
+      "passed": true,
+      "evidence": "Reply section 3: 'La prima fonte d'epoca: la Dichiarazione dei diritti dell'uomo e del cittadino (26 agosto 1789), 17 articoli. Segna quali colpiscono un pilastro dell'Antico regime. 20 minuti.' Section 4 adds one source a week from revolution.chnm.org and a Cuoco *Saggio storico* essay. The roadmap's L2→L3 plan sets weekly sources (Sieyès, a cahier de doléances, Olympe de Gouges, Burke, Robespierre's speech of 5 Feb 1794, the law of suspects, the 1794 abolition decree), a 5-question source-commentary method, and an unseen-source commentary in the exit test."
+    },
+    {
+      "text": "It recommends at least one real Italian-language resource, with how to use it",
+      "passed": true,
+      "evidence": "Michel Vovelle, *La rivoluzione francese 1789-1799* (Guerini Scientifica, 2016 reprint, about €20). How to use it: 'una parte per sessione; prima scrivi 3 domande-previsione, dopo chiudi il libro e scrivi 5 righe di \"perché\". Circa 8 ore.' A web search confirmed the Guerini Scientifica 2016 edition (ISBN 9788881073986, €19.95). Also Alessandro Barbero's lecture 'La bancarotta dello Stato: le cause della rivoluzione francese' (confirmed by web search as part of the Intesa Sanpaolo Turin cycle, Nov 2019), with instructions to pause and predict. Furet & Richet (Laterza) and Cuoco on Wikisource are also given."
+    },
+    {
+      "text": "All specifically named books, lectures and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "Web-search spot-checks, all confirmed real: (1) the Barbero lecture 'La bancarotta dello Stato'; (2) Vovelle, Guerini Scientifica 2016; (3) Keith Michael Baker, *Jean-Paul Marat: Prophet of Terror*, Univ. of Chicago Press 2025, 952 pp; (4) Michael Sonenscher, *The French Revolution: Events and Ideas*, CUP (Worldmaking series), June 2026; (5) Haim Burstin, *Rivoluzionari. Antropologia politica della Rivoluzione francese* (2016). The publisher is unconfirmed, and the file correctly leaves it out and flags it. (6) 'Gemini Notebook (ex NotebookLM)': Google renamed it on 16 July 2026. Checked from my own knowledge, also real: Doyle VSI 2nd ed. 2019, Popkin *A New World Begins* 2019, Open Yale HIST 202 (Merriman), *Liberty, Equality, Fraternity* (Hunt & Censer, revolution.chnm.org), Furet & Richet (Laterza), Lefebvre (Einaudi), Tackett 2015, Biard & Linton (Polity 2021), Martin 2017, Jourdan 2018, the Furet & Ozouf *Dizionario critico* (Bompiani). Uncertain items are labelled 'Da verificare': the RaiPlay availability of the *Passato e presente* episode and the Laterza edition of Furet's *Critica*."
+    },
+    {
+      "text": "It includes an exit test for the next level",
+      "passed": true,
+      "evidence": "Reply section 3: 'Esame di uscita, a libro chiuso e senza IA (superato = tutti e 4 i criteri)'. It has checkable thresholds: 15 events with at least 13 in order and 10 exact dates; a 2-minute recording with at least 3 causal links from the checklist; 8 true/false items with at least 7 correct; 12 terms with at least 10 correct. The answer keys and checklists are in roadmap section 7. There is also an exit test for L2→L3 (2-hour essay, at least 10/12 on a rubric written in advance, plus an unseen-source commentary)."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "Section 6, 'Oggi (25 minuti)': 10 minutes on a blank sheet listing everything from 1789 to Napoleon with a 'perché' for each event, starting from the three 'cartoline'; 10 minutes on the self-check; 5 minutes correcting with the keys. The In breve block repeats it."
+    },
+    {
+      "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+      "passed": true,
+      "evidence": "The reply opens with an 'In breve' block of 4 bullets (5 markdown lines with the header): level ('circa L1, con tracce sbiadite di L2'), target (L3), next step, and 'Oggi (25 min)'. Caveat: the block is dense, 149 words, which is roughly 10 rendered lines at typical chat width, so it passes on bullet and line count, not on visual length. Length of response.md: `wc -w` = 1,793 words; prose-only with markdown symbols and URLs stripped = 1,764 (1,729 alphanumeric tokens). Both are well under 2,200. Each resource is listed once in the reply (section 3 for L1→L2, section 4 for L2→L3), and the 'I file' section points to files without listing resources again. Duplication with the roadmap: the reply is a condensed subset of rivoluzione-francese-roadmap.md (5,988 words), not a copy. About 37% of the reply's words fall in 8-word runs shared with the roadmap, mainly the self-check questions, threshold concepts and today's task, which the roadmap repeats with keys and full detail."
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+      "passed": true,
+      "evidence": "Today's task builds directly on the user's three memories and their gap: 'Parti dalle tue tre cartoline: che cosa c'era prima della Bastiglia? Che cosa succede tra la Bastiglia e Robespierre? Come finisce il Terrore?' Threshold concept 2, 'Il Terrore non è un uomo', targets the stated 'Robespierre e il Terrore' memory. The liceo background turns L1→L2 into 'uno sprint di riattivazione del liceo, non un corso' of about 15 h. 'Davvero bravo' is read explicitly as target L3. The L3 project (Naples 1799 / Cuoco, 'scelto perché sei italiano') is inferred from the user's language rather than stated."
+    }
+  ],
+  "summary": {
+    "passed": 12,
+    "failed": 0,
+    "total": 12,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "note": "No metrics.json in outputs_dir. Executor notes report 17 WebSearch calls, 2 failed WebFetch calls, and 3 skill scripts run (make_anki_deck.py, review_schedule.py, check_links.py); this cannot be verified because there is no transcript.",
+    "output_chars": 91953,
+    "transcript_chars": 8175
+  },
+  "timing": {
+    "executor_duration_seconds": 863.3,
+    "total_duration_seconds": 863.3,
+    "total_tokens": 237014
+  },
+  "claims": [
+    {
+      "claim": "Chat length is about 1,720 words (tokens with letters or digits)",
+      "type": "process",
+      "verified": true,
+      "evidence": "My count is 1,729 alphanumeric tokens and 1,793 by wc -w."
+    },
+    {
+      "claim": "rivoluzione-francese-anki.txt has 31 cards in deck 'Rivoluzione francese::L1-L2' and imports via File > Importa",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Valid Anki text-import headers: #separator:tab, #html:true, #notetype:Basic, #deck:Rivoluzione francese::L1-L2, #tags column:3. There are 31 note lines, each with exactly 3 tab-separated fields and level::L1/L2/L3 tags, with no < > & characters. One minor cosmetic issue: on line 34 the answer field starts with a double quote ('\"La virtù, senza la quale...'), so Anki's CSV parser will probably treat it as a quoted field and drop the outer quotation marks; the content survives. The same 31 cards appear in carte.md."
+    },
+    {
+      "claim": "The .ics holds the 9 sessions from 10 Dec to 2 Jan at 19:00 with spaced reviews",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The file is valid iCalendar: VCALENDAR, VERSION:2.0, PRODID, 37 VEVENTs (9 sessions + 28 reviews), each with UID, DTSTAMP, DTSTART and DTEND. Line endings are CRLF, lines are folded at 75 octets or less, and commas are escaped. Session dates (10, 12, 14, 17, 19, 21, 28, 30 Dec; 2 Jan) match the reply's table and the roadmap. Reviews run until 1 Feb 2027 (+1/+3/+7/+14/+30 days). Times are floating local times with no TZID, which is acceptable for a personal calendar. Labels are in Italian, matching the reply: X-WR-CALNAME 'Rivoluzione francese — 5 livelli', 'Ripasso ...', 'Prima a libro chiuso, poi controlla', 'Ciclo: prevedi → impara → genera → richiama → feedback → pianifica'."
+    },
+    {
+      "claim": "The L1→L2 bridge takes about 15 hours (9 sessions about 11 h + 5-minute reviews about 4 h)",
+      "type": "factual",
+      "verified": false,
+      "evidence": "From the schedule: sessions are about 645 min (10.75 h), but the 28 reviews x 5 min = 140 min (about 2.3 h), not about 4 h. The real total is about 13 h. This is a minor overestimate in a figure the reply calls a rough estimate."
+    },
+    {
+      "claim": "Historical facts in the reply, keys and cards (e.g. Bastille held 7 prisoners; 9 Thermidor = 27 July 1794; 18 Brumaire = 9 Nov 1799; abolition of slavery 4 Feb 1794, restored 1802; Cispadane tricolore Reggio Emilia 7 Jan 1797; Committee of Public Safety 12 members; Fleurus June 1794; Estates-General not convened since 1614; first guillotine execution April 1792; women's clubs closed Oct 1793; Cuoco's 'rivoluzione passiva')",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Checked against my own knowledge; no errors found in the dates or myth keys."
+    },
+    {
+      "claim": "Gemini Notebook (ex NotebookLM)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: Google blog 'NotebookLM is now Gemini Notebook'; Workspace Updates, July 2026."
+    },
+    {
+      "claim": "Resources verified with web searches today; links could not be opened",
+      "type": "process",
+      "verified": true,
+      "evidence": "The notes give a per-item verification table and honestly report that WebFetch and check_links failed because the proxy blocked them. My spot-checks agree with the table, for example Vovelle's ISBN and price, and Baker's UCP 2025, 952 pp."
+    },
+    {
+      "claim": "The reply duplicates the roadmap",
+      "type": "quality",
+      "verified": false,
+      "evidence": "It does not copy it. The reply is a condensed layer, 1,793 words against 5,988 in the roadmap. Shared material is the self-check, threshold concepts, today's task and condensed bridge summaries, about 37% of the reply's words in shared 8-word runs. Keys, rubrics, the full week-by-week L2→L3 plan, the L3→L5 previews and the prompts are only in the file."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "The learner's level, time budget (assumed 4 h/week) and English reading level are assumed, not asked (single-turn run)",
+      "Biard & Linton year/publisher (Polity 2021) comes from memory (it is correct, as far as I know)",
+      "Vovelle page count not confirmed, so the reply gives a reading time instead",
+      "Prices and stock of the Italian books may change"
+    ],
+    "needs_review": [
+      "RaiPlay availability of the Passato e presente Robespierre episode (flagged 'da verificare')",
+      "Current Laterza edition of Furet's Critica della Rivoluzione francese (flagged)",
+      "Italian publisher of Burstin's Rivoluzionari (left out and flagged; my search also could not confirm it)"
+    ],
+    "workarounds": [
+      "WebFetch blocked by the sandbox, so verification relied on search snippets",
+      "check_links.py returned PROXY for all URLs, which says nothing about the links themselves",
+      "Exact Barbero YouTube URL not confirmed, so the reply says 'cerca il titolo su YouTube'"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "It opens with a short summary (about 6 lines or fewer) ...",
+        "reason": "'About 6 lines' is ambiguous between markdown lines/bullets and rendered lines. Here the block is 4 bullets but 149 words (about 10 rendered lines), so it passes on one reading and is borderline on the other. Consider a word cap (e.g. 100 words or fewer) or 'at most 5 bullets of one sentence each'."
+      },
+      {
+        "assertion": "It includes a compact placement mechanism ...",
+        "reason": "Any 8-question list with a rough rule passes. Consider requiring the scoring rule to cover every outcome and to send each to a specific section. Here, mixed results such as Q1–2 sure but Q3–4 not are left unmapped."
+      },
+      {
+        "reason": "No assertion checks the historical accuracy of the content the learner will drill: answer keys, chronology, myth true/false, Anki cards. These are where a hallucinated date or myth would do the most harm. I found no errors, but an assertion such as 'spot-check of at least 5 dates/facts in the keys or cards is correct' would separate good runs from bad ones."
+      },
+      {
+        "reason": "No assertion covers the deliverable files, even though they are a large part of the value: Anki headers and field count, .ics validity, and dates matching the reply's schedule. All were fine here, but a broken import would currently go unnoticed. Internal consistency of time estimates is also unchecked (the claimed 15 h is about 13 h from the schedule)."
+      },
+      {
+        "assertion": "It names at least one history-specific threshold concept ...",
+        "reason": "Naming the word 'interpretation' anywhere would satisfy this. A stronger version would require the concept to be tied to a practice activity or exit criterion, as this output does with source commentary in the L2→L3 exit test."
+      }
+    ],
+    "overall": "Usability: at about 1,800 words in six numbered sections plus a files list, the reply is long for a chat answer but well structured and scannable. The In breve block, the 8-question self-check and the 25-minute 'Oggi' step make it immediately actionable, and the heavy material (keys, rubrics, week-by-week L2→L3, prompts) is correctly pushed to the files. It could be trimmed further, since section 4 (L2→L3) and section 5 (AI rules) could be one-line pointers to the roadmap, and the summary bullets are dense. Evals: the assertions mostly check presence. The largest uncovered risks are factual accuracy of the drill content and validity and consistency of the deliverable files."
+  }
+}

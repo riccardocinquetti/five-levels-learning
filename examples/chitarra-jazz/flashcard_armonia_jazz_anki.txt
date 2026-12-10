@@ -1,0 +1,50 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Armonia jazz chitarra::L1-L2
+#tags column:3
+Lettere delle sigle ↔ nomi italiani: C D E F G A B	Do Re Mi Fa Sol La Si	sigle level::L1 armonia-jazz five_levels
+Quali di queste sono accordi di settima a 4 note: A7, Dsus4, Cmaj7, Em, Bm7♭5, G5?	A7, Cmaj7, Bm7♭5	sigle level::L1 armonia-jazz five_levels
+Formula di un accordo maj7	1 – 3 – 5 – 7 (3ª maggiore, 7ª maggiore)	formule level::L2 armonia-jazz five_levels
+Formula di un accordo m7	1 – ♭3 – 5 – ♭7	formule level::L2 armonia-jazz five_levels
+Formula di un accordo di dominante (7)	1 – 3 – 5 – ♭7	formule level::L2 armonia-jazz five_levels
+Formula di un accordo m7♭5 (semidiminuito, ø)	1 – ♭3 – ♭5 – ♭7	formule level::L2 armonia-jazz five_levels
+Formula di un accordo dim7 (°7)	1 – ♭3 – ♭5 – 𝄫7 (la 𝄫7 suona come una 6ª)	formule level::L2 armonia-jazz five_levels
+Cosa significano le sigle CΔ, C–7, Cø, C°7?	Cmaj7, Cm7, Cm7♭5, Cdim7	sigle level::L2 armonia-jazz five_levels
+Note di Cmaj7	Do – Mi – Sol – Si (C E G B)	spelling level::L2 armonia-jazz five_levels
+Note di C7	Do – Mi – Sol – Si♭ (C E G B♭)	spelling level::L2 armonia-jazz five_levels
+Note di Cm7	Do – Mi♭ – Sol – Si♭	spelling level::L2 armonia-jazz five_levels
+Note di Cm7♭5	Do – Mi♭ – Sol♭ – Si♭	spelling level::L2 armonia-jazz five_levels
+Note di G7	Sol – Si – Re – Fa (G B D F)	spelling level::L2 armonia-jazz five_levels
+Note di Fmaj7	Fa – La – Do – Mi	spelling level::L2 armonia-jazz five_levels
+Note di B♭7	Si♭ – Re – Fa – La♭	spelling level::L2 armonia-jazz five_levels
+Note di Dm7	Re – Fa – La – Do	spelling level::L2 armonia-jazz five_levels
+Note di Em7♭5	Mi – Sol – Si♭ – Re	spelling level::L2 armonia-jazz five_levels
+Note di A7	La – Do♯ – Mi – Sol	spelling level::L2 armonia-jazz five_levels
+Qualità degli accordi della scala maggiore armonizzata (I–VII)	Imaj7 – ii m7 – iii m7 – IVmaj7 – V7 – vi m7 – vii m7♭5	scala-armonizzata level::L2 armonia-jazz five_levels
+Scala di Do maggiore armonizzata a quadriadi	Cmaj7 – Dm7 – Em7 – Fmaj7 – G7 – Am7 – Bm7♭5	scala-armonizzata level::L2 armonia-jazz five_levels
+Scala di Fa maggiore armonizzata a quadriadi	Fmaj7 – Gm7 – Am7 – B♭maj7 – C7 – Dm7 – Em7♭5	scala-armonizzata level::L2 armonia-jazz five_levels
+ii–V–I in Do	Dm7 – G7 – Cmaj7	ii-v-i level::L2 armonia-jazz five_levels
+ii–V–I in Fa	Gm7 – C7 – Fmaj7	ii-v-i level::L2 armonia-jazz five_levels
+ii–V–I in Si♭	Cm7 – F7 – B♭maj7	ii-v-i level::L2 armonia-jazz five_levels
+ii–V–I in Mi♭	Fm7 – B♭7 – E♭maj7	ii-v-i level::L2 armonia-jazz five_levels
+ii–V–I in Sol	Am7 – D7 – Gmaj7	ii-v-i level::L2 armonia-jazz five_levels
+ii–V–i in Re minore	Em7♭5 – A7(♭9) – Dm6 o Dm7	ii-v-i-minore level::L2 armonia-jazz five_levels
+ii–V–i in Sol minore	Am7♭5 – D7(♭9) – Gm6 o Gm7	ii-v-i-minore level::L2 armonia-jazz five_levels
+ii–V–i in Do minore	Dm7♭5 – G7(♭9) – Cm6 o Cm7	ii-v-i-minore level::L2 armonia-jazz five_levels
+Perché G7 &quot;vuole&quot; andare a Do?	Si e Fa formano un tritono instabile: Si sale a Do, Fa scende a Mi	funzioni level::L2 armonia-jazz five_levels
+Cosa sono le note guida?	3ª e 7ª: definiscono la qualità dell&#x27;accordo; nel ii–V–I si muovono di un semitono o restano ferme	note-guida level::L2 armonia-jazz five_levels
+Che cos&#x27;è uno shell voicing?	Accordo a 3 note: fondamentale + 3ª + 7ª, senza la 5ª	voicing level::L2 armonia-jazz five_levels
+Shell di Gm7 con fondamentale sulla 6ª corda (tab, dal Mi basso)	3x33xx	voicing level::L2 armonia-jazz five_levels
+Shell di C7 con fondamentale sulla 5ª corda (tab)	x323xx	voicing level::L2 armonia-jazz five_levels
+Shell di Fmaj7 con fondamentale sulla 6ª corda (tab)	1x22xx	voicing level::L2 armonia-jazz five_levels
+Nota sulla 6ª corda ai tasti 1, 3, 5, 6, 8, 10	Fa, Sol, La, Si♭, Do, Re	tastiera level::L2 armonia-jazz five_levels
+Nota sulla 5ª corda ai tasti 1, 3, 5, 7, 8, 10	Si♭, Do, Re, Mi, Fa, Sol	tastiera level::L2 armonia-jazz five_levels
+Cosa c&#x27;è in comune tra la pentatonica di La minore e Am7?	La pentatonica (La-Do-Re-Mi-Sol) contiene tutto Am7 (La-Do-Mi-Sol) più il Re	arpeggi level::L2 armonia-jazz five_levels
+Jazz blues in Fa: accordi delle battute 1–4	F7 – B♭7 – F7 – Cm7 F7	repertorio level::L2 armonia-jazz five_levels
+Jazz blues in Fa: accordi delle battute 5–8	B♭7 – B°7 – F7 – D7	repertorio level::L2 armonia-jazz five_levels
+Jazz blues in Fa: accordi delle battute 9–12	Gm7 – C7 – F7 D7 – Gm7 C7	repertorio level::L2 armonia-jazz five_levels
+Autumn Leaves (in Sol minore), sezione A	Cm7 – F7 – B♭maj7 – E♭maj7 – Am7♭5 – D7 – Gm7	repertorio level::L2 armonia-jazz five_levels
+Su cosa cade l&#x27;accento nello swing a semiminime?	Sul 2 e sul 4 (il metronomo va lì)	ritmo level::L2 armonia-jazz five_levels
+Che funzione ha A7 in Cmaj7 – A7 – Dm7 – G7?	Dominante secondaria: V7 del ii (V/ii), porta a Dm7	funzioni level::L3 armonia-jazz five_levels
+Sostituto di tritono di G7	D♭7 (le due condividono il tritono Si/Do♭ – Fa)	funzioni level::L3 armonia-jazz five_levels

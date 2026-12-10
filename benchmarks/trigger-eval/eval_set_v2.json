@@ -1,0 +1,106 @@
+[
+ {
+  "query": "spiegami la blockchain come nei video di wired, dal bambino all'esperto",
+  "should_trigger": true
+ },
+ {
+  "query": "voglio imparare a fare il pane con lievito madre sul serio, ora faccio quello col lievito di birra un paio di volte al mese. da dove parto e cosa leggo/guardo?",
+  "should_trigger": true
+ },
+ {
+  "query": "I'm a nurse and want to learn statistics properly so I can actually read clinical papers. I know mean and median and that's about it. where am I and what's the path?",
+  "should_trigger": true
+ },
+ {
+  "query": "quiz me on the Krebs cycle, I have an exam friday and I keep forgetting the steps",
+  "should_trigger": true
+ },
+ {
+  "query": "mi fai un piano di studio di 3 mesi per arrivare al B2 di tedesco? adesso sono A2 e ho 4 ore a settimana",
+  "should_trigger": true
+ },
+ {
+  "query": "explain quantum entanglement at five levels of difficulty - my kid is 10 and I'm a software engineer, we want to read it together",
+  "should_trigger": true
+ },
+ {
+  "query": "come passo dal livello intermedio all'avanzato negli scacchi? ho 1400 su lichess e gioco da un anno",
+  "should_trigger": true
+ },
+ {
+  "query": "test me to see if I really understand derivatives at a college level, be strict",
+  "should_trigger": true
+ },
+ {
+  "query": "what should I read and watch to go from knowing nothing about Byzantine history to being able to follow academic debates on it?",
+  "should_trigger": true
+ },
+ {
+  "query": "ho fatto un corso base di python, come arrivo a capire davvero il machine learning? libri, corsi, progetti, tutto",
+  "should_trigger": true
+ },
+ {
+  "query": "riassumi questo articolo sulla crisi energetica in 5 punti: [testo incollato sull'aumento del prezzo del gas in europa nel 2026]",
+  "should_trigger": false
+ },
+ {
+  "query": "write a python function that computes fibonacci numbers with memoization and add type hints",
+  "should_trigger": false
+ },
+ {
+  "query": "traduci in inglese: 'domani porto i ragazzi al museo della scienza, ci vediamo alle 10'",
+  "should_trigger": false
+ },
+ {
+  "query": "design a 5-level difficulty system for the enemies in my roguelike game, with stats per level",
+  "should_trigger": false
+ },
+ {
+  "query": "fix the bug in my React component: the state doesn't update after the fetch resolves",
+  "should_trigger": false
+ },
+ {
+  "query": "find me the latest Wired article about Apple's new headset",
+  "should_trigger": false
+ },
+ {
+  "query": "make me a weekly gym plan for 5 hours a week, I want to lose 6 kg before summer",
+  "should_trigger": false
+ },
+ {
+  "query": "scrivi una mail al mio capo per chiedere un giorno di ferie venerdì prossimo, tono cordiale",
+  "should_trigger": false
+ },
+ {
+  "query": "rank these 5 onboarding docs by reading difficulty for new hires and tell me which to cut",
+  "should_trigger": false
+ },
+ {
+  "query": "what's the capital of Australia and when did it become the capital?",
+  "should_trigger": false
+ },
+ {
+  "query": "interrogami sulla seconda guerra mondiale, domani ho l'orale di storia e ho paura di fare scena muta",
+  "should_trigger": true
+ },
+ {
+  "query": "I just started learning Japanese, I know hiragana and a few phrases. how do I get to JLPT N4 by next autumn?",
+  "should_trigger": true
+ },
+ {
+  "query": "my 15-year-old wants to understand how vaccines work and I'm a biologist - can you explain it at a few different depths so we can compare notes?",
+  "should_trigger": true
+ },
+ {
+  "query": "sono junior developer da un anno in una web agency, come divento senior? cosa devo studiare e fare",
+  "should_trigger": true
+ },
+ {
+  "query": "give me 5 fun facts about octopuses for my instagram caption",
+  "should_trigger": false
+ },
+ {
+  "query": "correggi gli errori in questo paragrafo: 'ieri sono andato al mare e ho visto delle persone che giocavono a pallavolo sulla spiaggia'",
+  "should_trigger": false
+ }
+]

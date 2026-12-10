@@ -1,0 +1,16 @@
+{
+  "eval_name": "explain-public-key-crypto-it",
+  "prompt": "Spiegami la crittografia a chiave pubblica nei 5 livelli dei video di Wired. Sono un'insegnante di lettere al liceo, quindi usa esempi che capirei anche io, ma non trattarmi da bambina.",
+  "assertions": [
+    "The reply is written in Italian",
+    "The reply has five clearly labelled levels matching child, teen, college student, grad student and expert",
+    "Examples at L1-L2 are personalised to a literature teacher's world (letters, texts, school, literature) rather than generic",
+    "At least two analogies explicitly state where they break down or their limits",
+    "Every level includes a self-check question for the learner",
+    "At least four level transitions say explicitly what the next level adds",
+    "L3 contains formal content: a formula or a small worked numeric example (e.g. RSA or Diffie-Hellman with small numbers)",
+    "L5 is framed as a peer conversation about open problems and includes at least one dated fact (e.g. NIST post-quantum standards in 2024)",
+    "The reply contains no substantive cryptographic error (e.g. it does not describe encryption as done with the sender's private key)",
+    "The reply ends with a concrete next step or offer (placement, roadmap, quiz, or an activity)"
+  ]
+}

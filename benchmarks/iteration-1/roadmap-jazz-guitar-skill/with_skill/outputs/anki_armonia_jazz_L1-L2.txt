@@ -1,0 +1,58 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:Armonia jazz chitarra::L1-L2
+#tags column:3
+Formula di un accordo maj7?	1-3-5-7 (Cmaj7 = C E G B = Do Mi Sol Si)	accordi level::L2 armonia_jazz five_levels
+Formula di un accordo di 7 (dominante)?	1-3-5-b7 (C7 = C E G Bb = Do Mi Sol Sib)	accordi level::L2 armonia_jazz five_levels
+Formula di un accordo m7?	1-b3-5-b7 (Cm7 = C Eb G Bb = Do Mib Sol Sib)	accordi level::L2 armonia_jazz five_levels
+Formula di un accordo m7b5 (semidiminuito)?	1-b3-b5-b7 (Cm7b5 = C Eb Gb Bb)	accordi level::L2 armonia_jazz five_levels
+Formula di un accordo dim7?	1-b3-b5-bb7 (Cdim7 = C Eb Gb A)	accordi level::L2 armonia_jazz five_levels
+Che cosa cambia tra Cmaj7 e C7?	Solo la 7ª: Si (7ª maggiore) in Cmaj7, Sib (7ª minore) in C7	accordi contrasti level::L2 armonia_jazz five_levels
+Che cosa cambia tra C7 e Cm7?	Solo la 3ª: Mi in C7, Mib in Cm7	accordi contrasti level::L2 armonia_jazz five_levels
+Che cosa cambia tra Cm7 e Cm7b5?	Solo la 5ª: Sol in Cm7, Solb in Cm7b5	accordi contrasti level::L2 armonia_jazz five_levels
+CΔ, C7M e Cmaj7 indicano...?	Lo stesso accordo: Do settima maggiore	sigle level::L2 armonia_jazz five_levels
+C-7 indica...?	Cm7, Do minore settima	sigle level::L2 armonia_jazz five_levels
+Cø indica...?	Cm7b5, Do semidiminuito	sigle level::L2 armonia_jazz five_levels
+Nel gergo rock "La settima" è...?	A7, accordo di dominante (La Do# Mi Sol). Non è Amaj7 (La Do# Mi Sol#)	sigle equivoci level::L2 armonia_jazz five_levels
+Lettere anglosassoni A B C D E F G = ?	La Si Do Re Mi Fa Sol	sigle level::L1 armonia_jazz five_levels
+Quadriadi della scala maggiore per gradi?	Imaj7 IIm7 IIIm7 IVmaj7 V7 VIm7 VIIm7b5	funzioni level::L2 armonia_jazz five_levels
+Quadriadi di Do maggiore?	Cmaj7 Dm7 Em7 Fmaj7 G7 Am7 Bm7b5	funzioni level::L2 armonia_jazz five_levels
+Che cosa sono le note guida?	La 3ª e la 7ª: definiscono il tipo di accordo. Fondamentale e 5ª sono opzionali	note_guida level::L2 armonia_jazz five_levels
+Note guida di G7?	Si (3ª) e Fa (7ª): insieme formano un tritono	note_guida level::L2 armonia_jazz five_levels
+Perché G7 risolve su C?	Si sale di semitono a Do, Fa scende di semitono a Mi: il tritono si risolve nelle note di C	note_guida funzioni level::L2 armonia_jazz five_levels
+Note guida di Dm7?	Fa (3ª) e Do (7ª)	note_guida level::L2 armonia_jazz five_levels
+Note guida di Cmaj7?	Mi (3ª) e Si (7ª)	note_guida level::L2 armonia_jazz five_levels
+Nel II-V-I, dove va la 7ª di ogni accordo?	Scende di un semitono e diventa la 3ª dell'accordo successivo (Do→Si in Dm7→G7; Fa→Mi in G7→Cmaj7)	note_guida level::L2 armonia_jazz five_levels
+Perché nel blues F7 non "deve" risolvere?	Nel blues l'accordo di settima sul I è "casa": la 7ª è colore, non funzione di dominante. La funzione dipende dal contesto	funzioni contrasti level::L2 armonia_jazz five_levels
+Shell Fmaj7, fondamentale su 6ª corda (dalla 6ª alla 1ª)?	1-x-2-2-x-x (Fa, Mi, La)	shell tab level::L2 armonia_jazz five_levels
+Shell F7, fondamentale su 6ª corda?	1-x-1-2-x-x (Fa, Mib, La)	shell tab level::L2 armonia_jazz five_levels
+Shell Fm7, fondamentale su 6ª corda?	1-x-1-1-x-x (Fa, Mib, Lab)	shell tab level::L2 armonia_jazz five_levels
+Shell Cmaj7, fondamentale su 5ª corda?	x-3-2-4-x-x (Do, Mi, Si)	shell tab level::L2 armonia_jazz five_levels
+Shell C7, fondamentale su 5ª corda?	x-3-2-3-x-x (Do, Mi, Sib)	shell tab level::L2 armonia_jazz five_levels
+Shell Cm7, fondamentale su 5ª corda?	x-3-1-3-x-x (Do, Mib, Sib)	shell tab level::L2 armonia_jazz five_levels
+Bm7b5 a 4 note, fondamentale su 5ª corda?	x-2-3-2-3-x (Si, Fa, La, Re)	shell tab level::L2 armonia_jazz five_levels
+II-V-I in Do (C)?	Dm7 – G7 – Cmaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Fa (F)?	Gm7 – C7 – Fmaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Sib (Bb)?	Cm7 – F7 – Bbmaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Mib (Eb)?	Fm7 – Bb7 – Ebmaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Lab (Ab)?	Bbm7 – Eb7 – Abmaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Reb (Db)?	Ebm7 – Ab7 – Dbmaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Solb (Gb)?	Abm7 – Db7 – Gbmaj7 (enarmonico: G#m7 – C#7 – F#maj7)	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Si (B)?	C#m7 – F#7 – Bmaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Mi (E)?	F#m7 – B7 – Emaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in La (A)?	Bm7 – E7 – Amaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Re (D)?	Em7 – A7 – Dmaj7	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I in Sol (G)?	Am7 – D7 – Gmaj7	ii_v_i level::L2 armonia_jazz five_levels
+Ordine del circolo delle quarte?	C F Bb Eb Ab Db Gb B E A D G	ii_v_i level::L2 armonia_jazz five_levels
+II-V-I figura A in Fa (TAB)?	Gm7 3-x-3-3-x-x → C7 x-3-2-3-x-x → Fmaj7 1-x-2-2-x-x	shell tab ii_v_i level::L2 armonia_jazz five_levels
+II-V-I figura B in Do (TAB)?	Dm7 x-5-3-5-x-x → G7 3-x-3-4-x-x → Cmaj7 x-3-2-4-x-x	shell tab ii_v_i level::L2 armonia_jazz five_levels
+Forma del blues jazz in Fa (12 battute)?	F7 / Bb7 / F7 / Cm7 F7 / Bb7 / Bb7 (poi Bdim7) / F7 / D7 / Gm7 / C7 / F7 D7 / Gm7 C7	blues level::L2 armonia_jazz five_levels
+Dove sono i II-V nel blues jazz in Fa?	Battuta 4 (Cm7–F7 → Bb7); battute 9–10 (Gm7–C7 → F7, preparato da D7 alla 8); battuta 12 (Gm7–C7, turnaround)	blues funzioni level::L2 armonia_jazz five_levels
+Le terze di F7, Bb7 e C7?	La, Re, Mi: nessuna sta nella pentatonica di Fa minore (Fa Lab Sib Do Mib)	blues improvvisazione level::L2 armonia_jazz five_levels
+II-V-i minore in Sol minore?	Am7b5 – D7 – Gm6 (o Gm7)	minore level::L2 armonia_jazz five_levels
+Prime 4 battute di Autumn Leaves (Sol minore)?	Cm7 – F7 – Bbmaj7 – Ebmaj7 (II-V-I in Sib, poi IVmaj7)	minore repertorio level::L2 armonia_jazz five_levels
+Comping alla Freddie Green: come si fa?	4 colpi corti per battuta, accento leggero su 2 e 4, accordi a 3 note, volume basso	ritmo level::L2 armonia_jazz five_levels
+Metronomo "su 2 e 4": a quanti bpm lo metti per suonare a 120?	A 60: ogni clic cade sul 2 e sul 4 della battuta	ritmo level::L2 armonia_jazz five_levels
+Vero o falso: più note = più jazz	Falso: gli shell a 3 note sono la base del comping; in gruppo la fondamentale la suona il basso	equivoci level::L2 armonia_jazz five_levels
+Vero o falso: per improvvisare jazz serve una scala diversa per ogni accordo	Falso come regola: è uno degli approcci (accordo-scala). A L2 si parte da arpeggi e note guida	equivoci level::L2 armonia_jazz five_levels

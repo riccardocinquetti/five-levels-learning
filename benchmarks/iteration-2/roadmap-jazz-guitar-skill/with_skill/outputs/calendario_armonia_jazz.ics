@@ -1,0 +1,866 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Armonia jazz — 5 livelli
+BEGIN:VEVENT
+UID:e6393283cd5a0659eadf4767ef71b08dfa6e8e3b@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261214T190000
+DTEND:20261214T200000
+SUMMARY:📘 Armonia jazz: Concetto: intervalli e accordi di settima (maj7\
+ , 7\, m7)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:f185f360b7a57bc7bae3b74a27cc4a4816dd4046@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261221T190000
+DTEND:20261221T200000
+SUMMARY:📘 Armonia jazz: Concetto: m7b5\, scala armonizzata\, numeri roma
+ ni\, funzioni
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:430a4bae3021da234fe275d67d9513dfaba35113@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261228T190000
+DTEND:20261228T200000
+SUMMARY:📘 Armonia jazz: Concetto: tritono e note guida (perché il ii-V-
+ I funziona)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:c26c17a8b52fa05f658bfdfd99b1916a26e61c1e@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270104T190000
+DTEND:20270104T200000
+SUMMARY:📘 Armonia jazz: Concetto: analisi del blues jazz in Fa
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:b2196e9bab46ea78144b191b8dbd0aa6773f3e72@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270111T190000
+DTEND:20270111T200000
+SUMMARY:📘 Armonia jazz: Concetto: ritmo Charleston e anticipi
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:542cfc804a66ca0e076a386c6b0aa125774bdcf5@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270118T190000
+DTEND:20270118T200000
+SUMMARY:📘 Armonia jazz: Concetto: ii-V-i minore
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:3d22c5f81404b0b8975bad045e39bba4a6ae34fc@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270125T190000
+DTEND:20270125T200000
+SUMMARY:📘 Armonia jazz: Concetto: dalla shell all'accordo pieno (5ª e t
+ ensioni)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:8edfd41a0510395591d878e207f0c56acf8ad33f@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270201T190000
+DTEND:20270201T200000
+SUMMARY:📘 Armonia jazz: Concetto: dalla pentatonica agli arpeggi
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:3d0b88fd803ae06dd57cb851a48bc8796bfeb5e7@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270208T190000
+DTEND:20270208T200000
+SUMMARY:📘 Armonia jazz: Concetto: ripasso intercalato + blues in Sib
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:9f0d0769f50c96c9d879b56b34163ac7d71abbb3@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270215T190000
+DTEND:20270215T200000
+SUMMARY:📘 Armonia jazz: Concetto: lavoro mirato sui punti deboli
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:142ffaacc9986962a76e3d96f0dbc2f9f4c22c53@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261215T190000
+DTEND:20261215T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: intervalli e accordi di settim
+ a (maj7\, 7\, m7)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: intervalli e ac
+ cordi di settima (maj7\, 7\, m7) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f7696a92710c2be721cf29dd595534ec5a04f2@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261217T190000
+DTEND:20261217T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: intervalli e accordi di settim
+ a (maj7\, 7\, m7)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: intervalli e ac
+ cordi di settima (maj7\, 7\, m7) (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:2fe3c7bc147cb909ddb191edbb73761a719df7f2@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261221T185500
+DTEND:20261221T190000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: intervalli e accordi di settim
+ a (maj7\, 7\, m7)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: intervalli e ac
+ cordi di settima (maj7\, 7\, m7) (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261222T190000
+DTEND:20261222T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: m7b5\, scala armonizzata\, num
+ eri romani\, funzioni
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: m7b5\, scala ar
+ monizzata\, numeri romani\, funzioni (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:2582b381762602eb0b62b548757675203dcd5776@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261224T190000
+DTEND:20261224T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: m7b5\, scala armonizzata\, num
+ eri romani\, funzioni
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: m7b5\, scala ar
+ monizzata\, numeri romani\, funzioni (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:1c91efdc8f0d2d597bbfb2d2e563a3ec87d28380@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261228T185000
+DTEND:20261228T190000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: intervalli e accordi di settim
+ a (maj7\, 7\, m7)\, Concetto: m7b5\, scala armonizzata\, numeri romani\, f
+ unzioni
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: intervalli e ac
+ cordi di settima (maj7\, 7\, m7) (ripasso #4)\; Concetto: m7b5\, scala arm
+ onizzata\, numeri romani\, funzioni (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16f33b6d8abc5958f73fb5e63c650dc4f595e@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261229T190000
+DTEND:20261229T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: tritono e note guida (perché 
+ il ii-V-I funziona)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: tritono e note 
+ guida (perché il ii-V-I funziona) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:3244b2f3207720b44aecfd87011a4a5a54a77dcc@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261231T190000
+DTEND:20261231T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: tritono e note guida (perché 
+ il ii-V-I funziona)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: tritono e note 
+ guida (perché il ii-V-I funziona) (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:fda9a5280f636e24ad4f4978e8a6c7cbc9ca641b@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270104T185000
+DTEND:20270104T190000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: m7b5\, scala armonizzata\, num
+ eri romani\, funzioni\, Concetto: tritono e note guida (perché il ii-V-I 
+ funziona)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: m7b5\, scala ar
+ monizzata\, numeri romani\, funzioni (ripasso #4)\; Concetto: tritono e no
+ te guida (perché il ii-V-I funziona) (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1fdeca07a6aa2813bd2b0ca662604cd8ee740e@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270105T190000
+DTEND:20270105T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: analisi del blues jazz in Fa
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: analisi del blu
+ es jazz in Fa (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:38f5b1bb16befe33f9ed5648f43ac0dab5f4dc3e@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270107T190000
+DTEND:20270107T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: analisi del blues jazz in Fa
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: analisi del blu
+ es jazz in Fa (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:dd735a6b60a87f3cc661335dc4d1ce18d6a64d90@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270111T185000
+DTEND:20270111T190000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: tritono e note guida (perché 
+ il ii-V-I funziona)\, Concetto: analisi del blues jazz in Fa
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: tritono e note 
+ guida (perché il ii-V-I funziona) (ripasso #4)\; Concetto: analisi del bl
+ ues jazz in Fa (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:02c84982efabe2b61cd02b6c8795b0903f48c40f@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270112T190000
+DTEND:20270112T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ritmo Charleston e anticipi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ritmo Charlesto
+ n e anticipi (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:3ddd426529e2f9a8841375f671ce70c10c9d49ba@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270113T190000
+DTEND:20270113T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: intervalli e accordi di settim
+ a (maj7\, 7\, m7)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: intervalli e ac
+ cordi di settima (maj7\, 7\, m7) (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:c151a4e65ecbcea4e6fd4aa8272e0c200eea5507@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270114T190000
+DTEND:20270114T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ritmo Charleston e anticipi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ritmo Charlesto
+ n e anticipi (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270118T185000
+DTEND:20270118T190000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: analisi del blues jazz in Fa\,
+  Concetto: ritmo Charleston e anticipi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: analisi del blu
+ es jazz in Fa (ripasso #4)\; Concetto: ritmo Charleston e anticipi (ripass
+ o #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:fa309d5cc71458ae932b9a07084c899c3dfc7f79@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270119T190000
+DTEND:20270119T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ii-V-i minore
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ii-V-i minore (
+ ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:919f225874b4245bec090f0d9a729df1353ab45e@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270120T190000
+DTEND:20270120T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: m7b5\, scala armonizzata\, num
+ eri romani\, funzioni
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: m7b5\, scala ar
+ monizzata\, numeri romani\, funzioni (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:99c9d1ca2c9aaeb4fe0e626a09543f532b20d13e@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270121T190000
+DTEND:20270121T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ii-V-i minore
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ii-V-i minore (
+ ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:9dba175c7f3772ed584a12b56de69614675e23f4@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270125T185000
+DTEND:20270125T190000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ritmo Charleston e anticipi\, 
+ Concetto: ii-V-i minore
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ritmo Charlesto
+ n e anticipi (ripasso #4)\; Concetto: ii-V-i minore (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8ca42405258274da8a4540da6cfd359cbb9fa5@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270126T190000
+DTEND:20270126T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: dalla shell all'accordo pieno 
+ (5ª e tensioni)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: dalla shell all
+ 'accordo pieno (5ª e tensioni) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc82bc0bfcc0d40d9773ca420f8df35a71bca32@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270127T190000
+DTEND:20270127T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: tritono e note guida (perché 
+ il ii-V-I funziona)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: tritono e note 
+ guida (perché il ii-V-I funziona) (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7854a258c92260ba380e08312c250d5ca48144@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270128T190000
+DTEND:20270128T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: dalla shell all'accordo pieno 
+ (5ª e tensioni)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: dalla shell all
+ 'accordo pieno (5ª e tensioni) (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:4472781ccad397fafd8a2f86fab2b945ae67070a@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270201T185000
+DTEND:20270201T190000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ii-V-i minore\, Concetto: dall
+ a shell all'accordo pieno (5ª e tensioni)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ii-V-i minore (
+ ripasso #4)\; Concetto: dalla shell all'accordo pieno (5ª e tensioni) (ri
+ passo #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:82c83d6c7c62e0a21eb4155056fa93ef18e33236@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270202T190000
+DTEND:20270202T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: dalla pentatonica agli arpeggi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: dalla pentatoni
+ ca agli arpeggi (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:001e4de50c5dcfe3396a693e5b587e08f1f8c506@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270203T190000
+DTEND:20270203T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: analisi del blues jazz in Fa
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: analisi del blu
+ es jazz in Fa (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a191bc39b6475dae8207e21fbfa6e70d6d5fec2@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270204T190000
+DTEND:20270204T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: dalla pentatonica agli arpeggi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: dalla pentatoni
+ ca agli arpeggi (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c04acb2da3b6391b644b072f706644db273165f8@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270208T185000
+DTEND:20270208T190000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: dalla shell all'accordo pieno 
+ (5ª e tensioni)\, Concetto: dalla pentatonica agli arpeggi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: dalla shell all
+ 'accordo pieno (5ª e tensioni) (ripasso #4)\; Concetto: dalla pentatonica
+  agli arpeggi (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:19571d82becd2e1a9e5c26ffec241d88bbc17053@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270209T190000
+DTEND:20270209T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ripasso intercalato + blues in
+  Sib
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ripasso interca
+ lato + blues in Sib (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:dc963d1cac233808b731b158204a8daaf53cc713@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270210T190000
+DTEND:20270210T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ritmo Charleston e anticipi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ritmo Charlesto
+ n e anticipi (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:fdca364a83180ae461f04ebca2b49b7a62ec44bf@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270211T190000
+DTEND:20270211T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ripasso intercalato + blues in
+  Sib
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ripasso interca
+ lato + blues in Sib (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0319e0d4fa79f93d1532e6c10b722f417c9ee9@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270215T185000
+DTEND:20270215T190000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: dalla pentatonica agli arpeggi
+ \, Concetto: ripasso intercalato + blues in Sib
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: dalla pentatoni
+ ca agli arpeggi (ripasso #4)\; Concetto: ripasso intercalato + blues in Si
+ b (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ee3a78df69675128853909a7cfae47840d315a@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270216T190000
+DTEND:20270216T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: lavoro mirato sui punti deboli
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: lavoro mirato s
+ ui punti deboli (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f5b673028aac5c343c5954872148f686f88f0f36@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270217T190000
+DTEND:20270217T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ii-V-i minore
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ii-V-i minore (
+ ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:52ef41184a728e6fd808c83c8e8954ace8d99f17@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270218T190000
+DTEND:20270218T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: lavoro mirato sui punti deboli
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: lavoro mirato s
+ ui punti deboli (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:ae82b66b7959ecd4debb0058df39115c0839bdb2@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270222T190000
+DTEND:20270222T191000
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ripasso intercalato + blues in
+  Sib\, Concetto: lavoro mirato sui punti deboli
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ripasso interca
+ lato + blues in Sib (ripasso #4)\; Concetto: lavoro mirato sui punti debol
+ i (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:1b1cb433d47bb858fda9a7b42907518aa01d46cd@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270224T190000
+DTEND:20270224T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: dalla shell all'accordo pieno 
+ (5ª e tensioni)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: dalla shell all
+ 'accordo pieno (5ª e tensioni) (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:e1206a6c54166a9d62a9bc28a92ed904640aec65@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270301T190000
+DTEND:20270301T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: lavoro mirato sui punti deboli
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: lavoro mirato s
+ ui punti deboli (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:a02f85e9a140cbb5fd43515387c7912afbb8b2de@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270303T190000
+DTEND:20270303T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: dalla pentatonica agli arpeggi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: dalla pentatoni
+ ca agli arpeggi (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:701d8af46989ea6d2a94e4667647ca8c1688ff19@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270310T190000
+DTEND:20270310T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: ripasso intercalato + blues in
+  Sib
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: ripasso interca
+ lato + blues in Sib (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:c345bc7f442c4369d7f1b3db7121d792023a585b@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270317T190000
+DTEND:20270317T190500
+SUMMARY:🔁 Ripasso Armonia jazz: Concetto: lavoro mirato sui punti deboli
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Concetto: lavoro mirato s
+ ui punti deboli (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:985e12901c89c8be912a7465475d1ae12f64fc8f@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261216T191500
+DTEND:20261216T201500
+SUMMARY:📘 Armonia jazz: Mani: Shell maj7/7/m7 su 6ª e 5ª corda (C\, F)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:16c96cd5b1340924f052f37d116faaa22a26d4f6@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261218T191500
+DTEND:20261218T201500
+SUMMARY:📘 Armonia jazz: Repertorio: Il tuo blues in La con le shell
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:00c7fa751fc9582f63115c887cb3fd1eaa03bfb3@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261223T191500
+DTEND:20261223T201500
+SUMMARY:📘 Armonia jazz: Mani: I 7 accordi di Do in shell
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:854d779d2e6952639bbf89cf1f5eb13d93b1c5f2@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261225T191500
+DTEND:20261225T201500
+SUMMARY:📘 Armonia jazz: Repertorio: ii-V-I in C\, F\, Bb
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:c82335338ce536b840d860db98d6ce5905aa5ca5@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261230T191500
+DTEND:20261230T201500
+SUMMARY:📘 Armonia jazz: Mani: ii-V-I in 12 tonalità a 60 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:748760884743c81999155ce1ccec474d177c368d@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270101T191500
+DTEND:20270101T201500
+SUMMARY:📘 Armonia jazz: Repertorio: Blues jazz in Fa\, battute 1-6
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:df40e580b725d37b255dd6cee862da980b0bbe30@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270106T191500
+DTEND:20270106T201500
+SUMMARY:📘 Armonia jazz: Mani: Comping in 4 alla Freddie Green
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:59813c693ec329612fb690b908452588dfcebdc8@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270108T191500
+DTEND:20270108T201500
+SUMMARY:📘 Armonia jazz: Repertorio: Blues jazz in Fa completo\, 90 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:ab06e2413d7412093ad20f75e4acefe3dbf69890@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270113T191500
+DTEND:20270113T201500
+SUMMARY:📘 Armonia jazz: Mani: ii-V-I in 12 tonalità a 70 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:e6269204ccad645a7a5b63ede63756e22fe39a96@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270115T191500
+DTEND:20270115T201500
+SUMMARY:📘 Armonia jazz: Repertorio: Blues jazz con Charleston\, 100 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:66c4d3ac3c82f856e3ffdb8b7f8f944d838da4b6@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270120T191500
+DTEND:20270120T201500
+SUMMARY:📘 Armonia jazz: Mani: ii-V-i minore in 12 tonalità
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:3be92ac31ed72f8a8ae44afe7db0786b6c560737@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270122T191500
+DTEND:20270122T201500
+SUMMARY:📘 Armonia jazz: Repertorio: Analisi di Autumn Leaves
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:bda5904e43c9f9c3a3d99f74fb47f13ccca5bb42@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270127T191500
+DTEND:20270127T201500
+SUMMARY:📘 Armonia jazz: Mani: ii-V-I con accordi a 4 note
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:4a4385a627aaeb410b4818e2061e78e3433c201b@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270129T191500
+DTEND:20270129T201500
+SUMMARY:📘 Armonia jazz: Repertorio: Autumn Leaves 80-90 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:64dde710d380aea6f097828cd278491993ba5e17@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270203T191500
+DTEND:20270203T201500
+SUMMARY:📘 Armonia jazz: Mani: Arpeggi sul blues jazz in Fa (punta la 3ª
+ )
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:7cc78ff6a0082e5cafa43e49f233348b81071f04@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270205T191500
+DTEND:20270205T201500
+SUMMARY:📘 Armonia jazz: Repertorio: Chorus pentatonico vs arpeggi
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:3bfa748dbd64844a872e2a9d4ba3ec33ac33c336@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270210T191500
+DTEND:20270210T201500
+SUMMARY:📘 Armonia jazz: Mani: Tutto al tempo d'esame
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:2036ca952a317d4e334bf53a4c61ec6c2f2064dd@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270212T191500
+DTEND:20270212T201500
+SUMMARY:📘 Armonia jazz: Repertorio: Autumn Leaves 100 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:371f150afa3db3fe307184d637e6770a865a19ae@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270217T191500
+DTEND:20270217T201500
+SUMMARY:📘 Armonia jazz: Mani: Punti deboli
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:f11b3ad5253c0b9e323ba477ec5a0b0f6c2fc2c9@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270219T191500
+DTEND:20270219T201500
+SUMMARY:📘 Armonia jazz: Repertorio: Punti deboli
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8ad42510858226e6b320505d97ddae0a2d1b00@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261219T100000
+DTEND:20261219T111500
+SUMMARY:📘 Armonia jazz: Integrazione + registra 1 chorus di blues
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e8f47ca3f131c6a5c75eff6680c3d3d58aa71d@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261226T100000
+DTEND:20261226T111500
+SUMMARY:📘 Armonia jazz: Integrazione + quiz scale armonizzate
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:e140702f4f78ad40eec48d2a910dbed04d211ebe@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270102T100000
+DTEND:20270102T111500
+SUMMARY:📘 Armonia jazz: Integrazione + registra ii-V-I in 12 tonalità
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:013a3a51b62bfdcffa1d74ab10f8bc3caf64cb22@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270109T100000
+DTEND:20270109T111500
+SUMMARY:📘 Armonia jazz: Integrazione + ascolto Count Basie
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:80ca16720825296e700cd7f95ab3e716e3aa6b88@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270116T100000
+DTEND:20270116T111500
+SUMMARY:📘 Armonia jazz: CHECKPOINT senza AI + feedback #1
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:6d657ff4564d719c475added180a87835d0d5de1@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270123T100000
+DTEND:20270123T111500
+SUMMARY:📘 Armonia jazz: Comping Autumn Leaves 70 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:74389681eaa1f6aab463af0669a38cd812ff19d5@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270130T100000
+DTEND:20270130T111500
+SUMMARY:📘 Armonia jazz: Registra Autumn Leaves
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:97db415ad6a1f052e214e22cf0d30ebecb00f325@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270206T100000
+DTEND:20270206T111500
+SUMMARY:📘 Armonia jazz: Registra pentatonica vs arpeggi
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:92c027f401e68a2d8e79f37061d7da9dba06388d@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270213T100000
+DTEND:20270213T111500
+SUMMARY:📘 Armonia jazz: Demo completo + feedback #2
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:b386e1e2b68568b21ef00dab8e2affe792aae2cf@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270220T100000
+DTEND:20270220T111500
+SUMMARY:📘 Armonia jazz: ESAME FINALE (boss fight) senza AI
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:02d5b7c0720a96d3f4182b2fadd93d63cca89998@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261220T180000
+DTEND:20261220T183000
+SUMMARY:📘 Armonia jazz: Quiz a libro chiuso + Anki + diario
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:f652ba047f884fbbf10d4fab6c9d62f411204803@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20261227T180000
+DTEND:20261227T183000
+SUMMARY:📘 Armonia jazz: Quiz a libro chiuso + Anki + diario
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:1ed0b5d875f3a7630a5f62c02b2556bfe563769a@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270103T180000
+DTEND:20270103T183000
+SUMMARY:📘 Armonia jazz: Quiz a libro chiuso + Anki + diario
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:024905c6bf0f0abbeead22b20b85349fb0ccd9b3@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270110T180000
+DTEND:20270110T183000
+SUMMARY:📘 Armonia jazz: Quiz a libro chiuso + Anki + diario
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:c5493ed4cdab78442aa63b190c117af93c356076@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270117T180000
+DTEND:20270117T183000
+SUMMARY:📘 Armonia jazz: Quiz a libro chiuso + Anki + diario
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:4a6ab68fce75ff031460719cfc3d952bfc8ec54f@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270124T180000
+DTEND:20270124T183000
+SUMMARY:📘 Armonia jazz: Quiz a libro chiuso + Anki + diario
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:bf32addccb479055d5e0f597d4b55ccf4f287074@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270131T180000
+DTEND:20270131T183000
+SUMMARY:📘 Armonia jazz: Quiz a libro chiuso + Anki + diario
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:0b36aca10bd367306e2a068294a5ee9bb56a7f98@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270207T180000
+DTEND:20270207T183000
+SUMMARY:📘 Armonia jazz: Quiz a libro chiuso + Anki + diario
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:77e11eee759efdbd66235152141379c66e4bdb57@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270214T180000
+DTEND:20270214T183000
+SUMMARY:📘 Armonia jazz: Prova generale dell'esame + Anki
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:8abf08ceb8cab823cfa9128d5ec28861307b1ab1@five-levels
+DTSTAMP:20261209T184218Z
+DTSTART:20270221T180000
+DTEND:20270221T183000
+SUMMARY:📘 Armonia jazz: Ricalibrazione: autoverifica\, diario\, apri pon
+ te L2→L3
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+END:VCALENDAR

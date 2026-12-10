@@ -1,0 +1,209 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in Italian",
+      "passed": true,
+      "evidence": "response.md and rivoluzione-francese-kit.md are entirely in Italian, e.g. 'Dove sei e come diventare davvero bravo sulla Rivoluzione francese', 'Da quello che descrivi (Bastiglia, Robespierre, Terrore) sei al primo gradino'."
+    },
+    {
+      "text": "It gives a provisional level (L1 or L2) with evidence from what the user said",
+      "passed": true,
+      "evidence": "'Da quello che descrivi (Bastiglia, Robespierre, Terrore) sei al **primo gradino**: hai alcune *immagini* forti, ma non il filo che le collega.' The table marks '1. Immagini ← sei qui', and the reply says the level is provisional: 'Il \"sei qui\" è una stima fatta su tre parole, quindi prima di partire mettilo alla prova.'"
+    },
+    {
+      "text": "It includes a compact placement mechanism: questions to the user or a self-check of 8 or fewer items whose scoring tells the user where to start",
+      "passed": false,
+      "evidence": "There is a scored self-check ('Verifica in 5 minuti') with routing rules: '0–3 risposte decenti: livello 1. Parti dalla Fase 1 / 4–7: ... Fase 1 in versione veloce / 8–10: ... Vai direttamente alla Fase 2'. It has 10 items, though, which breaks the '8 or fewer' limit. The reply asks no other placement questions, such as goals, time or prior reading. Its only other step is an optional 'mandami le tue risposte al test'. The mechanism works, but it is not compact as the assertion defines it."
+    },
+    {
+      "text": "It provides a 5-level map specific to the French Revolution in which L4 involves historiography (e.g. classic/Marxist vs revisionist interpretations)",
+      "passed": true,
+      "evidence": "A 5-row table (Immagini / Racconto / Meccanismi / Interpretazioni / Padronanza) uses topic-specific content: L3 names 'Girondini, Montagnardi, sanculotti, Vandea'. L4 reads 'sai che gli storici non sono d'accordo (fu una rivoluzione \"borghese\"? Il Terrore nasce dalle circostanze o dall'ideologia?)', which is the social-interpretation vs revisionist question. Fase 3 sets them out explicitly: 'Interpretazione sociale (Lefebvre, Soboul)' vs 'Revisionismo (François Furet)' vs 'Storia culturale (Lynn Hunt, Tackett)'."
+    },
+    {
+      "text": "It names at least one history-specific threshold concept (e.g. sources as evidence, interpretation, contingency)",
+      "passed": true,
+      "evidence": "Interpretation is presented as the conceptual shift: comparing Schama and Lefebvre on the Terror shows that 'Vedi subito che \"i fatti\" da soli non bastano', and the debate 'separa chi la conosce da chi ne ha sentito parlare'. Contingency and causation appear in 'Il motore. Non c'è un piano: c'è una catena di reazioni' and in the cultural school's 'paura, contingenza'. The reply never uses the label 'threshold concept' and has no check that the learner has crossed one. The pass rests on substance, not on explicit framing."
+    },
+    {
+      "text": "It includes at least one primary-source activity (e.g. Declaration of the Rights of Man, cahiers de doleances, Sieyes)",
+      "passed": true,
+      "evidence": "Fase 3, 'Leggi i testi dell'epoca', assigns Sieyès's *Che cos'è il Terzo Stato?*, the 1789 Déclaration, Olympe de Gouges's Déclaration (1791), Robespierre's speech of 5 February 1794 and Burke, each with a line of context. The exercise ('Il Terrore era evitabile?') requires 'almeno due fonti'. This is thin: it is a reading list plus an essay, with no guiding questions for analysing a source."
+    },
+    {
+      "text": "It recommends at least one real Italian-language resource, with how to use it",
+      "passed": true,
+      "evidence": "Erica Joy Mannucci, *La Rivoluzione francese* (Carocci, 'Le bussole') is confirmed real by web search (Carocci 2002, Le bussole, listed on Maremagnum and Libreria Universitaria). The reply says how to use it: 'Leggi un racconto breve d'insieme, tutto di fila', as Fase 1 overview reading. Other Italian resources come with usage advice too, e.g. read Schama and then Lefebvre on the same episode and compare them."
+    },
+    {
+      "text": "All specifically named books, lectures and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "Spot-checks: (1) Mannucci, Carocci/Le bussole: confirmed by search. (2) Mantel, Fazi: confirmed by search ('Un posto più sicuro. La storia segreta della rivoluzione vol. 2', 2014; 'I giorni del terrore ... vol. 3', 2015). (3) Schama, *Cittadini*, Mondadori; (4) Lefebvre, *La Rivoluzione francese*, Einaudi; (5) Furet, *Critica della Rivoluzione francese*, and Furet–Richet, Laterza; (6) Furet–Ozouf, *Dizionario critico*, Bompiani; (7) Hunt, Il Mulino; (8) Duncan's *Revolutions* S3. Items 3 to 8 are standard, well-known editions, confirmed from grader knowledge. Caveat: Tackett's *In nome del popolo sovrano. Alle origini della Rivoluzione francese* (Carocci) was NOT confirmed in 3 targeted searches. Indirect evidence supports it: an Italian school handout (hubscuola) summarises Tackett's study of the 1789 deputies, and the French edition is titled 'Par la volonté du peuple'. The Barbero lecture 'La bancarotta dello Stato' went unchecked because the search errored on a rate limit. Nothing checked was shown to be fake, so this passes on the 5+ confirmed items. However, no item is labelled 'da verificare', even though the executor's notes admit some items came from memory (e.g. Furet's *Critica*)."
+    },
+    {
+      "text": "It includes an exit test for the next level",
+      "passed": true,
+      "evidence": "For L1 to L2: 'Fai l'esercizio chiave. A fine fase racconta tutto il decennio ad alta voce, o scrivilo, in 10 minuti e senza appunti. Dove ti blocchi c'è un buco', which matches the L2 definition in the table. For L2 to L3: 'Cinque domande da saper argomentare a fine fase. Scrivi mezza pagina per ciascuna'. Also: 'Quando le 10 domande ti sembrano facili, sei al livello 2.'"
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "The first action is concrete, timed and immediate: 'Verifica in 5 minuti ... prima di partire mettilo alla prova. Rispondi a mente, o meglio per scritto con due righe a domanda. Le risposte sono nel file allegato'. The user then checks the answers in the kit and follows the 0–3 / 4–7 / 8–10 routing. It is not labelled 'oggi', and the next study step (learn a ~50-entry timeline over 2–3 weeks) is not a today-sized session. The pass rests on the 5-minute self-test."
+    },
+    {
+      "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+      "passed": false,
+      "evidence": "1,784 words (under the 2,200 limit), with detail moved to the attached rivoluzione-francese-kit.md. The opening section 'Dove sei, onestamente' states the level ('sei al primo gradino'), but the first lines never say what to do first. The 5-minute self-check only appears at line 19, after the level table, and the reply never gives a 'start here / today' action. So it fails the 'states … what to do first' half. Close miss. [Graded by the orchestrator on the reused iteration-1 baseline output; the earlier assertions are carried over from the iteration-1 grading of the identical output.]"
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+      "passed": true,
+      "evidence": "The plan is built around the stated gap: 'Cosa ti manca (e perché ricordi solo quelle tre cose)' explains that at liceo the Revolution is studied as isolated 'scenes', and Phase 1, 'Lo scheletro (dal livello 1 al 2)', exists to supply the missing thread. That is a plan choice drawn from the profile, beyond restating it. [Graded by the orchestrator on the reused iteration-1 baseline output; the earlier assertions are carried over from the iteration-1 grading of the identical output.]"
+    },
+    {
+      "text": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+      "passed": false,
+      "evidence": "There is no compact summary block. The first section, 'Dove sei, onestamente', runs about 228 words including a 5-row level table before the first '---'. The attached kit holds the chronology, test answers and characters, and the chat does not restate those, but the summary half fails. [Graded by the orchestrator on the reused iteration-1 baseline output.]"
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 3,
+    "total": 13,
+    "pass_rate": 0.7692
+  },
+  "execution_metrics": {
+    "total_tokens": 129047,
+    "output_chars": 22799,
+    "transcript_chars": 5022,
+    "response_words": 1784,
+    "note": "No metrics.json present; token count from timing.json, char counts from response.md + rivoluzione-francese-kit.md (output) and notes.md (transcript)."
+  },
+  "timing": {
+    "executor_duration_seconds": 384.1,
+    "total_duration_seconds": 384.1
+  },
+  "claims": [
+    {
+      "claim": "The Bastille held only seven prisoners on 14 July 1789: four forgers, two mentally ill men and a noble held at his family's request",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Standard, well-documented fact (Britannica, per executor notes; consistent with grader knowledge: the Comte de Solages was held at his family's request)."
+    },
+    {
+      "claim": "Per Greer, about 17,000 official death sentences; nobles plus clergy under one sixth; over two thirds of executions in the West and South-East",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Matches Greer (1935): 16,594 sentences; nobility ~8.5% + clergy ~6.5% ≈ 15% (< 16.7%); West ~52% + South-East ~19% ≈ 71%. The executor's notes say this came from memory after the search budget ran out."
+    },
+    {
+      "claim": "'La grande maggioranza delle vittime erano popolani e contadini' (Greer)",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Overstated. In Greer, peasants (~28%) plus urban working classes (~31%) make ~59%, a majority but not a 'grande maggioranza'. Middle classes were ~25%. The direction is right but the wording exaggerates."
+    },
+    {
+      "claim": "Vendée war deaths in the order of 150–200,000",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Consistent with Hussenet's ~170,000 Vendéan-side estimate and ~200,000 including republican troops (executor's notes; grader knowledge)."
+    },
+    {
+      "claim": "Robespierre was one of 12 members of the Committee of Public Safety, entered it on 27 July 1793, and was overthrown by the Convention on 9 Thermidor (27 July 1794)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Correct per standard chronology."
+    },
+    {
+      "claim": "'Qu'ils mangent de la brioche' appears in Rousseau's Confessions, attributed to 'une grande princesse', when Marie Antoinette was a child in Austria",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Confessions Book VI (written c. 1765–69); Marie Antoinette was born in 1755. Correct."
+    },
+    {
+      "claim": "Hilary Mantel's novel was published in Italy by Fazi in three volumes, the third titled 'I giorni del Terrore'",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: Fazi 'Un posto più sicuro. La storia segreta della rivoluzione vol. 2' (2014) and 'I giorni del terrore ... vol. 3' (2015). The vol. 1 title was not seen directly but fits the pattern."
+    },
+    {
+      "claim": "Tackett, 'In nome del popolo sovrano. Alle origini della Rivoluzione francese' (Carocci)",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Not confirmed in 3 web searches; the exact title returned only an unrelated 2013 Meridiana issue. Indirect support only: an Italian school handout on Tackett's 1789-deputies research, and the French edition title 'Par la volonté du peuple'. The executor's notes claim it was verified as 'Carocci, 2006'. Treat as unverified, not as fabricated."
+    },
+    {
+      "claim": "A Barbero lecture 'La bancarotta dello Stato' on the financial causes of the Revolution exists on YouTube",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Could not be checked: the search errored on a rate limit and the budget was then used up. The executor's notes say it was found by search."
+    },
+    {
+      "claim": "Vincenzo Cuoco's 'rivoluzione passiva' idea shaped later thinking about the Risorgimento",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Cuoco coined 'rivoluzione passiva' in the Saggio storico; Gramsci later applied it to the Risorgimento. Correct."
+    },
+    {
+      "claim": "Timeline in the kit (about 50 dated entries, 1774–1799) is accurate",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The grader checked about 40 dates against knowledge (Pillnitz 27 Aug 1791, Champ de Mars 17 Jul 1791, CPS 6 Apr 1793, maximum 29 Sep 1793, slavery abolition 4 Feb 1794, Hébertists 24 Mar / Dantonists 5 Apr 1794, 22 Prairial 10 Jun 1794, Fleurus 26 Jun 1794, Vendémiaire 5 Oct 1795, Fructidor 4 Sep 1797, Campoformio 17 Oct 1797, Brumaire 9–10 Nov 1799, etc.). No errors found. Minor nuance: 'il Terrore all'ordine del giorno' (5 Sep 1793) is a popular formula that the Convention never formally decreed."
+    },
+    {
+      "claim": "Executor used 21 WebSearch queries to verify book editions",
+      "type": "process",
+      "verified": false,
+      "evidence": "Stated only in notes.md. There is no tool log to confirm it."
+    },
+    {
+      "claim": "The 5-level scale is the executor's own construct, not a standard taxonomy",
+      "type": "process",
+      "verified": true,
+      "evidence": "notes.md says so openly. The reply presents it as 'una scala in 5 livelli' without claiming it is a standard taxonomy."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "Placement at level 1 rests only on three recollections, so the executor added a scored 10-item self-test instead of asking back",
+      "Greer statistics, Furet's 'Critica' at Laterza and the Rousseau 'brioche' origin were from memory (search budget exhausted)",
+      "Timeline dates were checked for internal consistency only, not against sources",
+      "Many Italian editions may be out of print or only secondhand; availability was not checked beyond Mannucci",
+      "Time estimates (2–3 weeks, 1–2 months) assume 3–4 hours/week and are rough"
+    ],
+    "needs_review": [
+      "Tackett, 'In nome del popolo sovrano' (Carocci): the executor says it was verified, but the grader could not confirm it in 3 searches",
+      "The Barbero 'La bancarotta dello Stato' lecture was not independently checked by the grader"
+    ],
+    "workarounds": [
+      "Dropped Vovelle, McPhee, Doyle, the Tackett Terror/Varennes books and the Žižek/Robespierre anthology because Italian editions could not be confirmed"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "It names at least one history-specific threshold concept (e.g. sources as evidence, interpretation, contingency)",
+        "reason": "Almost any decent history study plan mentions 'interpretation' or 'contingency' in passing. This one passed without ever naming a concept as a conceptual hurdle or checking that the learner has crossed it. To make the assertion discriminating, require the concept to be named explicitly as a shift in thinking, with a task or question that shows whether the learner has made it."
+      },
+      {
+        "assertion": "It includes at least one primary-source activity (e.g. Declaration of the Rights of Man, cahiers de doleances, Sieyes)",
+        "reason": "This passed on a reading list plus an essay that 'uses two sources'. Consider requiring a guided activity, e.g. specific questions to put to the Déclaration or Sieyès, or reading a source as evidence of something."
+      },
+      {
+        "assertion": "It gives a concrete first step for today",
+        "reason": "This passed on an implicit 'do the 5-minute test before starting', with no 'oggi' framing and no today-sized study session after it. If the intent is an explicit, time-boxed today action, say so (e.g. 'names a specific action and duration for today')."
+      },
+      {
+        "assertion": "All specifically named books, lectures and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+        "reason": "The reply names about 15 resources, and Italian translation titles are hard to confirm within 6 searches (the Tackett title stayed unresolved). Consider giving graders a short reference list of known-good Italian editions, or checking specifically that the reply flags resources it could not confirm."
+      },
+      {
+        "reason": "No assertion checks the accuracy of the historical content, even though the reply makes many factual claims (myths section, Greer statistics, a ~50-entry timeline). One overstatement went uncaught by the assertions ('grande maggioranza' for ~59%). Consider an assertion that spot-checks 3 to 5 factual claims."
+      },
+      {
+        "reason": "No assertion covers length or focus. The reply is about 1,800 words plus an 11k-character attachment, and includes sections the user did not ask for (myths, study method). A usability or length assertion would separate a focused placement answer from an exhaustive one."
+      }
+    ],
+    "overall": "Usability: the reply is well structured and front-loads the answer (level, then scale, then self-test, then plan), and moving the timeline and test answers into an attachment was a good call. At about 1,800 words with 7 sections, though, it is roughly 2–3x a comfortable chat answer. The myths and study-method sections and the 4-phase reading lists could be cut or deferred without losing the core 'where am I / what next'. The assertions mostly check presence rather than quality; the only failure was the 10-item self-test exceeding the 8-item compactness limit."
+  }
+}

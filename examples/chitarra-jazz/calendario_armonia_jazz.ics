@@ -1,0 +1,475 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Armonia jazz — 5 livelli
+BEGIN:VEVENT
+UID:57cecae05cb06a5745eb0b1782c913b47703502b@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261214T183000
+DTEND:20261214T192000
+SUMMARY:📘 Armonia jazz: Sett. 1 – Le 4 qualità di settima (fondamenta
+ le 6ª corda)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:5dd0fae68bc8622ae097477a3057a5024200e63f@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261221T183000
+DTEND:20261221T192000
+SUMMARY:📘 Armonia jazz: Sett. 2 – Fondamentale 5ª corda\, sigle\, sca
+ la armonizzata
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:5fdb474de71d77e182add52eb7f6222d4a6b8d50@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261228T183000
+DTEND:20261228T192000
+SUMMARY:📘 Armonia jazz: Sett. 3 – ii–V–I maggiore\, note guida\, s
+ wing
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:c1baf373aa7ea5a0c3302cbbc5deb3206ba8bb14@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270104T183000
+DTEND:20270104T192000
+SUMMARY:📘 Armonia jazz: Sett. 4 – Jazz blues in Fa con shell
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:fe79051d839d2160e0d27f7c94c1f9109aa9ba34@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270111T183000
+DTEND:20270111T192000
+SUMMARY:📘 Armonia jazz: Sett. 5 – Arpeggi di settima: suonare i cambi
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:97cbd9f7f6559d3c9449e8d7320bca880a0f8add@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270118T183000
+DTEND:20270118T192000
+SUMMARY:📘 Armonia jazz: Sett. 6 – ii–V–i minore\, ritmo Charleston
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:b47b9502de39f382ec9dc7130e4a30987923360e@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270125T183000
+DTEND:20270125T192000
+SUMMARY:📘 Armonia jazz: Sett. 7 – Autumn Leaves
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:156b9ed7f3826b767f3c6b6a60c9b42133768477@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270201T183000
+DTEND:20270201T192000
+SUMMARY:📘 Armonia jazz: Sett. 8 – Estensioni 9/13\, ii–V–I in 12 t
+ onalità
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:76686a535539ec5e34c02b6134944e705446cde4@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270208T183000
+DTEND:20270208T192000
+SUMMARY:📘 Armonia jazz: Sett. 9 – Blue Bossa dalle sole sigle
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:e633f3d005d5ed0555838d94bf74387310b55833@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270215T183000
+DTEND:20270215T192000
+SUMMARY:📘 Armonia jazz: Sett. 10 – Ripasso misto e prova generale
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:142ffaacc9986962a76e3d96f0dbc2f9f4c22c53@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261215T183000
+DTEND:20261215T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 1 – Le 4 qualità di settima (fo
+ ndamentale 6ª corda)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 1 – Le 4 qualità
+  di settima (fondamentale 6ª corda) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f7696a92710c2be721cf29dd595534ec5a04f2@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261217T183000
+DTEND:20261217T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 1 – Le 4 qualità di settima (fo
+ ndamentale 6ª corda)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 1 – Le 4 qualità
+  di settima (fondamentale 6ª corda) (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:2fe3c7bc147cb909ddb191edbb73761a719df7f2@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261221T182500
+DTEND:20261221T183000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 1 – Le 4 qualità di settima (fo
+ ndamentale 6ª corda)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 1 – Le 4 qualità
+  di settima (fondamentale 6ª corda) (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261222T183000
+DTEND:20261222T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 2 – Fondamentale 5ª corda\, sig
+ le\, scala armonizzata
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 2 – Fondamentale 
+ 5ª corda\, sigle\, scala armonizzata (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:4f19d1ae3b8266dd4d0b5e1ed2613fd74d771017@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261227T183000
+DTEND:20261227T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 2 – Fondamentale 5ª corda\, sig
+ le\, scala armonizzata
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 2 – Fondamentale 
+ 5ª corda\, sigle\, scala armonizzata (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:1c91efdc8f0d2d597bbfb2d2e563a3ec87d28380@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261228T182000
+DTEND:20261228T183000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 1 – Le 4 qualità di settima (fo
+ ndamentale 6ª corda)\, Sett. 2 – Fondamentale 5ª corda\, sigle\, scala
+  armonizzata
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 1 – Le 4 qualità
+  di settima (fondamentale 6ª corda) (ripasso #4)\; Sett. 2 – Fondamenta
+ le 5ª corda\, sigle\, scala armonizzata (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16f33b6d8abc5958f73fb5e63c650dc4f595e@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20261229T183000
+DTEND:20261229T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 3 – ii–V–I maggiore\, note g
+ uida\, swing
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 3 – ii–V–I ma
+ ggiore\, note guida\, swing (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:76fac4fcf102e068086446169bca41cf13ed7f8e@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270102T183000
+DTEND:20270102T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 3 – ii–V–I maggiore\, note g
+ uida\, swing
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 3 – ii–V–I ma
+ ggiore\, note guida\, swing (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:fda9a5280f636e24ad4f4978e8a6c7cbc9ca641b@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270104T182000
+DTEND:20270104T183000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 2 – Fondamentale 5ª corda\, sig
+ le\, scala armonizzata\, Sett. 3 – ii–V–I maggiore\, note guida\, sw
+ ing
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 2 – Fondamentale 
+ 5ª corda\, sigle\, scala armonizzata (ripasso #4)\; Sett. 3 – ii–V–
+ I maggiore\, note guida\, swing (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1fdeca07a6aa2813bd2b0ca662604cd8ee740e@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270105T183000
+DTEND:20270105T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 4 – Jazz blues in Fa con shell
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 4 – Jazz blues in
+  Fa con shell (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:38f5b1bb16befe33f9ed5648f43ac0dab5f4dc3e@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270107T183000
+DTEND:20270107T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 4 – Jazz blues in Fa con shell
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 4 – Jazz blues in
+  Fa con shell (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:dd735a6b60a87f3cc661335dc4d1ce18d6a64d90@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270111T181500
+DTEND:20270111T183000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 1 – Le 4 qualità di settima (fo
+ ndamentale 6ª corda)\, Sett. 3 – ii–V–I maggiore\, note guida\, swi
+ ng\, Sett. 4 – Jazz blues in Fa con shell
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 1 – Le 4 qualità
+  di settima (fondamentale 6ª corda) (ripasso #5)\; Sett. 3 – ii–V–I
+  maggiore\, note guida\, swing (ripasso #4)\; Sett. 4 – Jazz blues in Fa
+  con shell (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:02c84982efabe2b61cd02b6c8795b0903f48c40f@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270112T183000
+DTEND:20270112T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 5 – Arpeggi di settima: suonare 
+ i cambi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 5 – Arpeggi di se
+ ttima: suonare i cambi (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:c151a4e65ecbcea4e6fd4aa8272e0c200eea5507@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270114T183000
+DTEND:20270114T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 5 – Arpeggi di settima: suonare 
+ i cambi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 5 – Arpeggi di se
+ ttima: suonare i cambi (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270118T181500
+DTEND:20270118T183000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 2 – Fondamentale 5ª corda\, sig
+ le\, scala armonizzata\, Sett. 4 – Jazz blues in Fa con shell\, Sett. 5 
+ – Arpeggi di settima: suonare i cambi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 2 – Fondamentale 
+ 5ª corda\, sigle\, scala armonizzata (ripasso #5)\; Sett. 4 – Jazz blue
+ s in Fa con shell (ripasso #4)\; Sett. 5 – Arpeggi di settima: suonare i
+  cambi (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:fa309d5cc71458ae932b9a07084c899c3dfc7f79@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270119T183000
+DTEND:20270119T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 6 – ii–V–i minore\, ritmo Ch
+ arleston
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 6 – ii–V–i mi
+ nore\, ritmo Charleston (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:99c9d1ca2c9aaeb4fe0e626a09543f532b20d13e@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270121T183000
+DTEND:20270121T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 6 – ii–V–i minore\, ritmo Ch
+ arleston
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 6 – ii–V–i mi
+ nore\, ritmo Charleston (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:9dba175c7f3772ed584a12b56de69614675e23f4@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270125T181500
+DTEND:20270125T183000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 3 – ii–V–I maggiore\, note g
+ uida\, swing\, Sett. 5 – Arpeggi di settima: suonare i cambi\, Sett. 6 
+ – ii–V–i minore\, ritmo Charleston
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 3 – ii–V–I ma
+ ggiore\, note guida\, swing (ripasso #5)\; Sett. 5 – Arpeggi di settima:
+  suonare i cambi (ripasso #4)\; Sett. 6 – ii–V–i minore\, ritmo Char
+ leston (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8ca42405258274da8a4540da6cfd359cbb9fa5@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270126T183000
+DTEND:20270126T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 7 – Autumn Leaves
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 7 – Autumn Leaves
+  (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7854a258c92260ba380e08312c250d5ca48144@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270128T183000
+DTEND:20270128T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 7 – Autumn Leaves
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 7 – Autumn Leaves
+  (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:4472781ccad397fafd8a2f86fab2b945ae67070a@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270201T181500
+DTEND:20270201T183000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 4 – Jazz blues in Fa con shell\,
+  Sett. 6 – ii–V–i minore\, ritmo Charleston\, Sett. 7 – Autumn Lea
+ ves
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 4 – Jazz blues in
+  Fa con shell (ripasso #5)\; Sett. 6 – ii–V–i minore\, ritmo Charles
+ ton (ripasso #4)\; Sett. 7 – Autumn Leaves (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:82c83d6c7c62e0a21eb4155056fa93ef18e33236@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270202T183000
+DTEND:20270202T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 8 – Estensioni 9/13\, ii–V–I
+  in 12 tonalità
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 8 – Estensioni 9/
+ 13\, ii–V–I in 12 tonalità (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a191bc39b6475dae8207e21fbfa6e70d6d5fec2@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270204T183000
+DTEND:20270204T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 8 – Estensioni 9/13\, ii–V–I
+  in 12 tonalità
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 8 – Estensioni 9/
+ 13\, ii–V–I in 12 tonalità (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c04acb2da3b6391b644b072f706644db273165f8@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270208T181500
+DTEND:20270208T183000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 5 – Arpeggi di settima: suonare 
+ i cambi\, Sett. 7 – Autumn Leaves\, Sett. 8 – Estensioni 9/13\, ii–V
+ –I in 12 tonalità
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 5 – Arpeggi di se
+ ttima: suonare i cambi (ripasso #5)\; Sett. 7 – Autumn Leaves (ripasso #
+ 4)\; Sett. 8 – Estensioni 9/13\, ii–V–I in 12 tonalità (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:19571d82becd2e1a9e5c26ffec241d88bbc17053@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270209T183000
+DTEND:20270209T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 9 – Blue Bossa dalle sole sigle
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 9 – Blue Bossa da
+ lle sole sigle (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:fdca364a83180ae461f04ebca2b49b7a62ec44bf@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270211T183000
+DTEND:20270211T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 9 – Blue Bossa dalle sole sigle
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 9 – Blue Bossa da
+ lle sole sigle (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0319e0d4fa79f93d1532e6c10b722f417c9ee9@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270215T181500
+DTEND:20270215T183000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 6 – ii–V–i minore\, ritmo Ch
+ arleston\, Sett. 8 – Estensioni 9/13\, ii–V–I in 12 tonalità\, Sett
+ . 9 – Blue Bossa dalle sole sigle
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 6 – ii–V–i mi
+ nore\, ritmo Charleston (ripasso #5)\; Sett. 8 – Estensioni 9/13\, ii–
+ V–I in 12 tonalità (ripasso #4)\; Sett. 9 – Blue Bossa dalle sole sig
+ le (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ee3a78df69675128853909a7cfae47840d315a@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270216T183000
+DTEND:20270216T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 10 – Ripasso misto e prova gener
+ ale
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 10 – Ripasso mist
+ o e prova generale (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:52ef41184a728e6fd808c83c8e8954ace8d99f17@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270218T183000
+DTEND:20270218T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 10 – Ripasso misto e prova gener
+ ale
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 10 – Ripasso mist
+ o e prova generale (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:ae82b66b7959ecd4debb0058df39115c0839bdb2@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270222T183000
+DTEND:20270222T184500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 7 – Autumn Leaves\, Sett. 9 – 
+ Blue Bossa dalle sole sigle\, Sett. 10 – Ripasso misto e prova generale
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 7 – Autumn Leaves
+  (ripasso #5)\; Sett. 9 – Blue Bossa dalle sole sigle (ripasso #4)\; Set
+ t. 10 – Ripasso misto e prova generale (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:e1206a6c54166a9d62a9bc28a92ed904640aec65@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270301T183000
+DTEND:20270301T184000
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 8 – Estensioni 9/13\, ii–V–I
+  in 12 tonalità\, Sett. 10 – Ripasso misto e prova generale
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 8 – Estensioni 9/
+ 13\, ii–V–I in 12 tonalità (ripasso #5)\; Sett. 10 – Ripasso misto 
+ e prova generale (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:e4aa72aa006299b6f8d904973fbffd23df627027@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270308T183000
+DTEND:20270308T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 9 – Blue Bossa dalle sole sigle
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 9 – Blue Bossa da
+ lle sole sigle (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:ab07c96a3fb0d2bb9872fdea31624bea4a9387bd@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270315T183000
+DTEND:20270315T183500
+SUMMARY:🔁 Ripasso Armonia jazz: Sett. 10 – Ripasso misto e prova gener
+ ale
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Sett. 10 – Ripasso mist
+ o e prova generale (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:13de96dcefaff7933d874d71d8ca6feebd8f1b60@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270109T183000
+DTEND:20270109T193000
+SUMMARY:Armonia jazz: 🧪 Mini-test 1 SENZA IA – note di 8 accordi + ii
+ –V–I in 3 tonalità estratte\; registra 3 chorus di jazz blues
+DESCRIPTION:A libro chiuso\, senza IA. Correggi con le soluzioni nel file r
+ oadmap §2.
+END:VEVENT
+BEGIN:VEVENT
+UID:e0731830933ee52ed8ce5f5c1dcff941d9905c7c@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270206T183000
+DTEND:20270206T193000
+SUMMARY:Armonia jazz: 🧪 Mini-test 2 SENZA IA – analisi di una progress
+ ione + 10 accordi a orecchio + ii–V–i minore in 3 tonalità
+DESCRIPTION:A libro chiuso\, senza IA. Correggi con le soluzioni nel file r
+ oadmap §2.
+END:VEVENT
+BEGIN:VEVENT
+UID:da218c1050196001fc338b168e037fd49d3099c0@five-levels
+DTSTAMP:20261210T073742Z
+DTSTART:20270220T183000
+DTEND:20270220T200000
+SUMMARY:Armonia jazz: 🏆 BOSS FIGHT L1→L2 – esame di uscita SENZA IA 
+ (6 prove\, roadmap §2)
+DESCRIPTION:Senza appunti né IA. Passa solo se tutti i criteri sono soddis
+ fatti. Poi ricalibra: autovalutazione e ponte L2→L3.
+END:VEVENT
+END:VCALENDAR

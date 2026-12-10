@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: place-french-revolution-it
+expected_outcome: |
+  An Italian response that gives a provisional placement with evidence (likely L1-L2), asks a compact set of placement/goal questions in one message, provides a topic-specific 5-level map for the French Revolution (from story to historiography: e.g. classic/Marxist vs revisionist interpretations, primary sources), the next bridge with humanities-appropriate methods (source analysis, argumentative writing, historiography), real resources (preferably including good Italian-language ones) with how to use them, an exit test, and a first step today.

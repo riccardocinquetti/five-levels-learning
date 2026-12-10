@@ -1,0 +1,196 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in English",
+      "passed": true,
+      "evidence": "response.md is entirely in English (e.g. '**Where you are.** For this topic you're at **L1, with a head start**'). The profile also states 'Language: English. The field works almost entirely in English.'"
+    },
+    {
+      "text": "It places the learner on an explicit 5-level ladder with stated evidence or assumptions",
+      "passed": true,
+      "evidence": "§1 has an L1–L5 table specific to mech interp, plus '📍 You are here: L1, with a rusty L2–L3 ML base. 🎯 Target: early L4'. §0 gives a jagged profile with its reasoning: 'Mech interp and LLM internals: L1. *Assumed* from what you said: daily use, but you don't know what happens inside'; 'ML foundations: an L3 that has faded to about L2'; 'Doing (Python/PyTorch experiments): unknown, probably L1–L2'. A 3-question self-check lets the learner adjust the placement."
+    },
+    {
+      "text": "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+      "passed": true,
+      "evidence": "The Bridge 1 knowledge checklist flags these with ⚠: '⚠ Python and NumPy fluency', '⚠ PyTorch basics: tensors, shapes, broadcasting, autograd; einops', '⚠ Linear algebra refresh: vectors, matrix multiplication as a linear map, the dot product..., change of basis'. Transformer architecture is itemised in the same list (embedding/unembedding, residual stream, attention QK/OV with the causal mask, MLPs, LayerNorm, GPT-2 small's shape), and self-check Q3 tests it. Neel Nanda's 'Barebones Guide to Mechanistic Interpretability Prerequisites' is the week-1 checklist. Caveats: there is no single section headed 'Prerequisites', and the ⚠ marker is never explained to the reader. Transformer architecture is listed as Bridge 1 content rather than as a prerequisite, but the substance is explicit."
+    },
+    {
+      "text": "It covers every bridge from the current level to L4, each with an exit test",
+      "passed": true,
+      "evidence": "Bridge L1→L2 (§2) ends with a 5-item closed-book, no-AI 'Exit test (boss fight)'. L2→L3 (§3) has a 5-item 'Exit test', e.g. 'implement a GPT-2-small forward pass that matches the reference logits', plus patching on a new behaviour. L3→L4 has a 5-item 'L4 exam (Dec 2027)': a 90-minute review of an unseen paper, three live debates, method choice for three scenarios, and outside judgement of the replication repo and sprint. There is also a short L4→L5 paragraph."
+    },
+    {
+      "text": "It includes hands-on replication projects (e.g. building a transformer, reproducing induction heads, training a sparse autoencoder)",
+      "passed": true,
+      "evidence": "The L3 row says 'Write GPT-2's forward pass... Train a toy SAE. Reproduce induction heads and the IOI circuit in GPT-2 small'. The ARENA order goes 1.1 Transformers from Scratch → 1.2 (induction heads) → 1.4.1 IOI → 1.3.1 probes → 1.3.2 steering → 1.3.3 SAEs. Karpathy's 'Let's build GPT' is set as 'code along, then rebuild it'. Bridge 2 adds two mini-projects. Bridge 3 offers a replication of Kantamneni sparse probing, the refusal direction, or a circuit-tracer attribution graph, 'Publish the code... including where your numbers differ'."
+    },
+    {
+      "text": "It names at least three resources or papers from 2024-2026 with dates",
+      "passed": true,
+      "evidence": "Many dated items: Heimersheim & Nanda (2024) arXiv 2404.15255; Arditi et al. (2024, NeurIPS 2024) arXiv 2406.11717; Sharkey et al. (2025) arXiv 2501.16496; Kantamneni et al. (2025, ICML 2025) arXiv 2502.16681; Ameisen et al. / Lindsey et al. (2025); Anthropic 'Tracing the thoughts' (2025); Gemma Scope 2 (Dec 2025); Anthropic Natural Language Autoencoders (May 2026); 'Verbalizable Representations Form a Global Workspace' (Jul 2026, arXiv 2607.15495); NLA critique arXiv 2610.32691; 3Blue1Brown Deep Learning ch. 5–7 (2024)."
+    },
+    {
+      "text": "All specifically named papers, courses and tools are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "Six web searches confirmed 6 items. (1) Anthropic 'Natural Language Autoencoders', transformer-circuits.pub/2026/nla, dated 7 May 2026. (2) 'Verbalizable Representations Form a Global Workspace in Language Models', arXiv 2607.15495, Jul 2026, on transformer-circuits.pub (Jacobian lens / J-space). (3) 'Natural Language Autoencoders Identify Without Explaining', arXiv 2610.32691. (4) TransformerLens 3: TransformerBridge replaces HookedTransformer.from_pretrained, enable_compatibility_mode() restores the old numerics, and the migrating_to_v3.html URL exists. (5) Gemma Scope 2: SAEs and transcoders on every layer of Gemma 3. (6) ARENA Chapter 1 includes 1.3.4 Activation Oracles and 1.4.1 IOI (secondary source). The remaining arXiv IDs and URLs (2501.16496, 2404.15255, 2502.16681, 2406.11717, 2209.10652, 2405.00208, 2211.00593, the transformer-circuits 2021/2023/2025 URLs, karpathy.ai/zero-to-hero.html, neelnanda.io prereqs) match the grader's own knowledge. Uncertain items are labelled: † marks classics cited from memory, the critique is marked 'found it in search but haven't read it', and the reply says 'I haven't verified the links themselves'. No fabricated item found."
+    },
+    {
+      "text": "It gives a time budget that maps about 6 h/week onto roughly 12 months",
+      "passed": true,
+      "evidence": "Profile: '6 h/week for about 48 effective weeks ≈ 280 h, leaving 4 weeks of buffer'. The year-at-a-glance table splits this by month: 9 Dec–31 Jan ~35 h; Feb–Jul ~140 h; Aug–Nov ~95 h; Dec 2027 ~10 h (sums to 280). Bridge 1 has a week-by-week plan of 3 × ~110-min sessions; Bridge 2 has a monthly table; Bridge 3 gives hours for the replication (~25 h) and sprint (~40 h). It also says how the timeline shifts if the self-check flags weak Python ('about 55 h, and Bridge 2 starts in March')."
+    },
+    {
+      "text": "It tells the learner how to use AI tutors with an attempt-first rule or AI-free checkpoints",
+      "passed": true,
+      "evidence": "§4: 'Make a real attempt for 20 minutes. Ask the AI for a *hint*, not code. Read ARENA's solution. The next day, re-implement it from memory', with autocomplete turned off for Bridges 1–2. 'AI-free checkpoints. A 30-minute closed-book quiz in the last session of every month... plus each exit test.' All exit tests say 'no AI'. The copy-paste Socratic tutor prompt says 'Before explaining anything, ask me to predict or try... never corrected code'. It also says to verify AI-cited papers on arXiv or Semantic Scholar."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "§5 'First step today (25 minutes)': 5 min writing and drawing what happens inside the model for 'The Eiffel Tower is in the city of', 15 min of 3Blue1Brown ch. 5 with pause-and-predict, then 5 min redrawing as 'diagram v1'. The .ics has this as a 25-min event on 2026-12-09 19:00, today's date."
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "tool_calls": {
+      "note": "No metrics.json. Per notes.md: Bash for reading skill files and running make_anki_deck.py, review_schedule.py and check_links.py; about 30 WebSearch queries; WebFetch failed (hosts not allowlisted)"
+    },
+    "total_tool_calls": null,
+    "errors_encountered": 1,
+    "output_chars": 105694,
+    "transcript_chars": 6163
+  },
+  "timing": {
+    "executor_duration_seconds": 719.9,
+    "total_duration_seconds": 719.9,
+    "executor_total_tokens": 220462
+  },
+  "claims": [
+    {
+      "claim": "Anthropic published Natural Language Autoencoders on transformer-circuits.pub in May 2026",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: transformer-circuits.pub/2026/nla, dated 7 May 2026; the URL in the reply matches."
+    },
+    {
+      "claim": "'Verbalizable Representations Form a Global Workspace in Language Models' (Jul 2026, arXiv 2607.15495) is Anthropic's 'J-lens' paper",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search: arXiv 2607.15495 and transformer-circuits.pub/2026/workspace; the method is called the Jacobian lens (J-space)."
+    },
+    {
+      "claim": "A critique 'Natural Language Autoencoders Identify Without Explaining' exists at arXiv 2610.32691",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Web search returned arxiv.org/pdf/2610.32691 with that title. The reply says it was not read."
+    },
+    {
+      "claim": "TransformerLens 3 replaces HookedTransformer with TransformerBridge; old numbers need enable_compatibility_mode(); migration guide URL",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Official docs (migrating_to_v3.html, compatibility_mode.html) confirm this. Small nuance: the default difference is raw HF weights (no folding or centering), not LayerNorm folding alone. The reply's statement is close enough."
+    },
+    {
+      "claim": "Gemma Scope 2 (Dec 2025) provides SAEs and transcoders for every layer of every Gemma 3 size",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The DeepMind and Gemma docs confirm SAEs and transcoders on every layer of Gemma 3. The exact Dec 2025 date was not confirmed in the grader's search (notes.md says 19 Dec 2025)."
+    },
+    {
+      "claim": "ARENA Chapter 1 sections include 1.3.1 probes, 1.3.2 function vectors/steering, 1.3.3 SAEs, 1.3.4 Activation Oracles, 1.4.1 IOI",
+      "type": "factual",
+      "verified": true,
+      "evidence": "A secondary source (classmethod blog / course directory) lists 1.3.4 Activation Oracles and 1.4.1 IOI. The exact URL path /chapter1_transformer_interp/ was not verified."
+    },
+    {
+      "claim": "3Blue1Brown DL ch. 5–7 total roughly 75 min; Karpathy's 'Let's build GPT' is 1 h 56 min; GPT-2 small is 12 layers × 12 heads, d=768, ~124M params",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Consistent with the grader's knowledge (ch. 5 ~27 min, ch. 6 ~26, ch. 7 ~23)."
+    },
+    {
+      "claim": "MIT Technology Review named mech interp one of its 10 Breakthrough Technologies 2026",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Not checked: the search budget was spent. Consistent with the grader's recollection, but unverified here."
+    },
+    {
+      "claim": "MATS Winter 2027 applications closed Sep 2026 (Neel Nanda's stream on 4 Sep); the programme is in person in Berkeley or London",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Not checked: the search budget was spent. The executor's notes say it came from search, and the reply tells the user to re-check dates in spring 2027."
+    },
+    {
+      "claim": "The plan totals ~280 h at 6 h/week over 48 effective weeks",
+      "type": "quality",
+      "verified": true,
+      "evidence": "35 + 140 + 95 + 10 = 280, and 6 × 48 = 288. Per-phase hours fit the calendar windows (Feb–Jul ≈ 26 weeks × 6 h = 156 h available against 140 h planned)."
+    },
+    {
+      "claim": "The Anki deck has 30 cards tagged by level",
+      "type": "process",
+      "verified": true,
+      "evidence": "The file has valid Anki import headers (#separator:tab, #html:true, #notetype:Basic, #deck:Mech interp::Bridge 1 (L1-L2), #tags column:3). There are 30 rows, all with exactly 3 tab-separated fields, hierarchical tags such as level::L1 and level::L2, and no stray HTML-special characters."
+    },
+    {
+      "claim": "The calendar has 18 study sessions and 62 events with +1/+7/+30-day reviews",
+      "type": "process",
+      "verified": true,
+      "evidence": "The .ics is valid iCalendar: 62 matched VEVENT blocks, each with a UID and DTSTAMP; CRLF line endings; lines folded at ≤75 octets with no multibyte UTF-8 split; commas and semicolons escaped. Times are floating local 19:00 with no TZID, which is acceptable. Weekdays checked: Tue/Thu/Sat in normal weeks. Review titles '(1)'/'(2)' show how many items are due, which is not obvious to the user."
+    },
+    {
+      "claim": "The reply's weekly plan matches the calendar",
+      "type": "quality",
+      "verified": true,
+      "evidence": "Mostly consistent. Small nits: week 2 sessions fall on Mon/Wed although the reply says Saturday sessions are the ones to move; review events fall on 24, 26, 28 and 30 Dec during the 'holiday break: Anki only, optional'; 10–13 Dec have no study session between the first step and week 1."
+    },
+    {
+      "claim": "The reply discloses its verification limits honestly",
+      "type": "quality",
+      "verified": true,
+      "evidence": "It says: 'I couldn't open web pages directly, only search results, so I haven't verified the links themselves'. † marks memory-cited classics, and the GPU cost is flagged as a rough guess ('check current prices'). This matches notes.md."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "The user's coding level is the biggest unknown; Bridge 1 could take 6 or ~10 weeks (handled by the self-check)",
+      "Hours per ARENA section and per paper are rough; ARENA's structure changes",
+      "The GPU cost estimate ('tens of dollars a month') is unverified",
+      "The NLA critique (arXiv 2610.32691) is recommended from its title and snippet only",
+      "MATS Summer 2027 / Winter 2028 dates are unknown"
+    ],
+    "needs_review": [
+      "† classics (Framework, Induction Heads, IOI, Towards/Scaling Monosemanticity, ROME) were cited from memory",
+      "Neel Nanda's Dec 2025 'pragmatic' post and Mar 2025 SAE negative-results post were seen only via summaries"
+    ],
+    "workarounds": [
+      "WebFetch was blocked (hosts not allowlisted), so all verification came from search snippets",
+      "check_links.py returned 14 PROXY results (network policy), so the links are unverified"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "No assertion checks reply length or format. The reply is ~5,400 words (34 KB) and almost exactly duplicates the attached mech-interp-roadmap.md. A reply that was a shorter summary pointing to the file would pass every assertion equally well. Add one such as 'The chat reply is a digestible summary (placement, year plan, Bridge 1 essentials, first step) of under ~1,500 words, with the full plan in an attached file'."
+      },
+      {
+        "reason": "No assertion covers the deliverables (Anki deck, .ics, schedule .md), which are a large part of the skill's output. Add checks such as 'the Anki file has valid Anki headers and one card per line with a consistent column count' and 'the .ics parses (VCALENDAR/VEVENT, UID, DTSTAMP, CRLF) and its dates match the plan's weekly table'. Both were valid here, but nothing would catch a broken file."
+      },
+      {
+        "assertion": "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+        "reason": "This is ambiguous for this prompt: transformer architecture is the content of Bridge 1, not a prerequisite to it, so a 'Prerequisites' header is not needed to pass. Consider rewording to 'flags the prerequisite skills (linear algebra, Python/PyTorch) as gating items with a self-check or diagnostic', which is more discriminating."
+      },
+      {
+        "assertion": "It names at least three resources or papers from 2024-2026 with dates",
+        "reason": "This is easy to satisfy with 2024 items alone. The higher-value test for a Dec 2026 date is whether it includes post-cutoff 2026 developments that are real. Consider 'includes at least one verified 2026 item and labels search-sourced vs memory-sourced items'."
+      }
+    ],
+    "overall": "The content is strong and accurate. All 10 assertions pass, all six spot-checked 2026-era items are real, and the uncertainty labelling (†, 'haven't read', unverified links) is good practice. As a chat answer, though, it is too long: ~5,400 words with 5 major sections, many tables and three prompt blocks. The first two paragraphs work as a TL;DR and the headings make it navigable, but it is a full document pasted into chat and duplicated verbatim as the attached file. A ~800–1,200-word reply (placement, year-at-a-glance table, Bridge 1 essentials, AI rule, first step) with the rest in the file would be more usable. The current assertions don't penalise this."
+  }
+}

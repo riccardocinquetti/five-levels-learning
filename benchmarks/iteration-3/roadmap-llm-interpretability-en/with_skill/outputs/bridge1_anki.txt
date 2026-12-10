@@ -1,0 +1,37 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#deck:LLM interpretability::Bridge 1 (L1-L2)
+#tags column:3
+What does an LLM output at each generation step?	A probability distribution over its whole vocabulary for the next token; one token is sampled, appended to the input, and the loop repeats.	basics level::L1 llm-interp five_levels
+Mechanistic interpretability, in one line	Reverse-engineering the internal computation (features and circuits) that produces a behaviour, and testing that account by intervening on the internals.	basics level::L1 llm-interp five_levels
+Non-example: is asking the model &quot;why did you answer X?&quot; mechanistic interpretability?	No. The self-explanation is just more output and can differ from the computation that produced X (Anthropic 2025: Claude described the school carry method for addition while using different internal paths).	non-example level::L2 llm-interp five_levels
+Non-example: is a benchmark score mechanistic interpretability?	No. Benchmarks and evals measure behaviour; interpretability asks which internal mechanism produces it.	non-example level::L2 llm-interp five_levels
+Token	A chunk of text (often a word piece) mapped to an integer ID; the model&#x27;s unit of input and output.	tokens level::L2 llm-interp five_levels
+Why do LLMs struggle to count the letters in &quot;strawberry&quot;?	They see token IDs, not letters; the spelling inside a token is not directly visible and must be inferred from learned associations.	tokens level::L2 llm-interp five_levels
+Embedding: its role in the mechanism	Looks up a learned vector for each token ID; that vector is the starting state of the residual stream at that position.	forward-pass level::L2 llm-interp five_levels
+Residual stream: its role	The running vector at each position; every attention and MLP block reads from it and adds its output back into it.	forward-pass level::L2 llm-interp five_levels
+Attention block: its role	Moves information between positions: each position&#x27;s query is compared with the keys of earlier positions, and it pulls in a weighted mix of their values.	attention level::L2 llm-interp five_levels
+Query, key, value: one line each	Query: what this position is looking for. Key: what each position offers to be found by. Value: the information actually copied if attended to.	attention level::L2 llm-interp five_levels
+Causal mask: what and why	Blocks attention to later positions, so the model can be trained to predict the next token at every position at once without seeing the answer.	attention level::L2 llm-interp five_levels
+MLP block: its role	Processes information within each position separately (no mixing across positions); holds most of the parameters and is thought to store many factual associations.	forward-pass level::L2 llm-interp five_levels
+Unembedding and softmax	The unembedding maps the final residual vector to one score (logit) per vocabulary token; softmax turns the logits into probabilities.	forward-pass level::L2 llm-interp five_levels
+What does temperature change, and what not?	It rescales the logits before sampling (low = sharper, high = flatter). It does not change the weights or the internal computation.	sampling level::L2 llm-interp five_levels
+Pretraining vs post-training	Pretraining: next-token prediction on huge text corpora gives a base model. Post-training (fine-tuning, RL from feedback) turns it into an assistant.	training level::L2 llm-interp five_levels
+Feature (interpretability sense)	A property of the input that the model represents internally (e.g. &quot;this text is French&quot;), usually modelled as a direction in activation space.	features level::L2 llm-interp five_levels
+Polysemantic neuron	A neuron that responds to several unrelated things, which makes reading single neurons misleading.	features level::L2 llm-interp five_levels
+Superposition	Representing more features than there are dimensions by using almost-orthogonal directions, at the cost of some interference; the leading explanation for polysemanticity.	features level::L2 llm-interp five_levels
+Circuit	A subgraph of components or features, and the connections between them, that implements a specific behaviour.	circuits level::L2 llm-interp five_levels
+The three claims of &quot;Zoom In&quot; (Olah et al. 2020)	Features are the fundamental units; features connect into circuits; similar features and circuits recur across models (universality).	circuits level::L2 llm-interp five_levels
+Induction head: behaviour	At a token A, it attends to the token that followed an earlier A and copies it: &quot;... A B ... A&quot; → predicts B.	induction level::L2 llm-interp five_levels
+Induction circuit: the two parts	A previous-token head writes &quot;the token before me was A&quot; into each position; the induction head uses that to find where A occurred before and copies the next token.	induction level::L2 llm-interp five_levels
+Why induction heads matter	They form fairly abruptly during training, at the same time as a jump in in-context learning ability (Olsson et al. 2022).	induction level::L2 llm-interp five_levels
+Sparse autoencoder (SAE), intuition	A separate network trained to rewrite a model&#x27;s activations as a sparse combination of many learned directions, to pull features out of superposition.	methods level::L2 llm-interp five_levels
+Steering	Adding or subtracting a feature direction in the residual stream during a forward pass to change behaviour (e.g. more or less refusal).	methods level::L2 llm-interp five_levels
+Attribution graph (Anthropic 2025)	A prompt-specific map of which interpretable features influenced which, from input to output, built on a replacement model; partial, and needs validation.	methods level::L2 llm-interp five_levels
+Planning example from Anthropic (2025)	When writing a rhyming line, Claude 3.5 Haiku represented the rhyme word (&quot;rabbit&quot;) before writing the line; suppressing it changed the ending (e.g. to &quot;habit&quot;).	findings level::L2 llm-interp five_levels
+Softmax of attention scores [2, 1, 0]	≈ [0.67, 0.24, 0.09] (e^2 ≈ 7.39, e^1 ≈ 2.72, e^0 = 1; sum ≈ 11.11).	maths level::L2 llm-interp five_levels
+Decodable vs used	A probe that can read a property from activations shows the information is there, not that the model uses it; interventions (ablation, patching, steering) test use.	methods level::L3 llm-interp five_levels
+Ablation	Removing or replacing a component&#x27;s output (zero, mean or resample) to see how behaviour changes.	methods level::L3 llm-interp five_levels
+Activation patching	Run a clean and a corrupted prompt; copy an activation from one run into the other to locate where the behaviour-relevant information is carried.	methods level::L3 llm-interp five_levels
+Logit lens	Apply the unembedding to the residual stream at an intermediate layer to see what the model would predict at that point.	methods level::L3 llm-interp five_levels

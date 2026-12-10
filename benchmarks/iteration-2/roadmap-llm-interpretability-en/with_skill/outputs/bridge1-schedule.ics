@@ -1,0 +1,520 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mech interp L1-L2 — 5 levels
+BEGIN:VEVENT
+UID:aebdbb67a46d1bc8b807f7a41e5fc69fd2b27571@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261210T190000
+DTEND:20261210T203000
+SUMMARY:📘 Mech interp L1-L2: B1-S1 3B1B 'But what is a GPT?' + draw the 
+ pipeline
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:914f60ec8ce712a6690dff40b18a5a97be3e33dc@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261212T190000
+DTEND:20261212T213000
+SUMMARY:📘 Mech interp L1-L2: B1-S2 3B1B Attention + Karpathy Deep Dive p
+ art 1
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:d732b5624488a83b443eaed9e33e6768e2462f8a@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261215T190000
+DTEND:20261215T203000
+SUMMARY:📘 Mech interp L1-L2: B1-S3 3B1B 'How might LLMs store facts' + A
+ nki
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:db4b67840f33b8c2452b4af7eb1063e6d0c487f2@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261217T190000
+DTEND:20261217T203000
+SUMMARY:📘 Mech interp L1-L2: B1-S4 Karpathy Deep Dive part 2 + product m
+ emo
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:0f877a92f8f0dfeae3a95fe33c2339b70df0cbab@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261219T190000
+DTEND:20261219T213000
+SUMMARY:📘 Mech interp L1-L2: B1-S5 Anthropic explainers + Neuronpedia ha
+ nds-on
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce8b8dbeea175b4b70b2b050e73023a24a460e7@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261222T190000
+DTEND:20261222T203000
+SUMMARY:📘 Mech interp L1-L2: B1-S6 Interp vocabulary + misconception qui
+ z
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:5c4e7714d333a3913a65ecea8724d71f3e846bce@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261223T190000
+DTEND:20261223T203000
+SUMMARY:📘 Mech interp L1-L2: B1-S7 Prerequisite diagnostic (Python\, lin
+ ear algebra)
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:9ab7533ad0a9d10d46e419a8778bb71364add42f@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261226T190000
+DTEND:20261226T213000
+SUMMARY:📘 Mech interp L1-L2: B1-S8 Fix prerequisite gaps
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:8d4b6861494db0676e9d74c1d8806d3705606544@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261229T190000
+DTEND:20261229T203000
+SUMMARY:📘 Mech interp L1-L2: B1-S9 Explain it to a colleague + fix gaps
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:23eb69c9b509863c2db03d4426ee76dffaa39d4e@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261230T190000
+DTEND:20261230T203000
+SUMMARY:📘 Mech interp L1-L2: B1-S10 micrograd part 1
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:a965880dc65baebd58dc78ce462c8b98620b7070@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270102T190000
+DTEND:20270102T213000
+SUMMARY:📘 Mech interp L1-L2: B1-S11 micrograd part 2 + mixed retrieval q
+ uiz
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:297eacb202b8ba53ca631bb356477abbfb5f9605@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270105T190000
+DTEND:20270105T203000
+SUMMARY:📘 Mech interp L1-L2: B1-S12 EXIT TEST (AI-free) + recalibrate
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:371c6ab7f6a9927dd0bba98997f3c829d621a20a@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261211T190000
+DTEND:20261211T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S1 3B1B 'But what is a GPT?' + dr
+ aw the pipeline
+DESCRIPTION:Closed-book first\, then check. B1-S1 3B1B 'But what is a GPT?'
+  + draw the pipeline (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:14c04a4a1d8136143e33189803c235d519a2fb2d@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261213T190000
+DTEND:20261213T191000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S1 3B1B 'But what is a GPT?' + dr
+ aw the pipeline\, B1-S2 3B1B Attention + Karpathy Deep Dive part 1
+DESCRIPTION:Closed-book first\, then check. B1-S1 3B1B 'But what is a GPT?'
+  + draw the pipeline (review #2)\; B1-S2 3B1B Attention + Karpathy Deep Di
+ ve part 1 (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:142ffaacc9986962a76e3d96f0dbc2f9f4c22c53@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261215T185500
+DTEND:20261215T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S2 3B1B Attention + Karpathy Deep
+  Dive part 1
+DESCRIPTION:Closed-book first\, then check. B1-S2 3B1B Attention + Karpathy
+  Deep Dive part 1 (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:3b895e13346e162d34681e6dac50775f527e58c5@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261216T190000
+DTEND:20261216T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S3 3B1B 'How might LLMs store fac
+ ts' + Anki
+DESCRIPTION:Closed-book first\, then check. B1-S3 3B1B 'How might LLMs stor
+ e facts' + Anki (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f7696a92710c2be721cf29dd595534ec5a04f2@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261217T185500
+DTEND:20261217T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S1 3B1B 'But what is a GPT?' + dr
+ aw the pipeline
+DESCRIPTION:Closed-book first\, then check. B1-S1 3B1B 'But what is a GPT?'
+  + draw the pipeline (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:aabe22794834e668bdb892bc99d3b29e482e8137@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261218T190000
+DTEND:20261218T191000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S3 3B1B 'How might LLMs store fac
+ ts' + Anki\, B1-S4 Karpathy Deep Dive part 2 + product memo
+DESCRIPTION:Closed-book first\, then check. B1-S3 3B1B 'How might LLMs stor
+ e facts' + Anki (review #2)\; B1-S4 Karpathy Deep Dive part 2 + product me
+ mo (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:978fdf6888b34f15d6ba67ee6797268eec7d146a@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261219T185500
+DTEND:20261219T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S2 3B1B Attention + Karpathy Deep
+  Dive part 1
+DESCRIPTION:Closed-book first\, then check. B1-S2 3B1B Attention + Karpathy
+  Deep Dive part 1 (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:b4fdf6105442770f60faf9d81a11bb5d116bd6a1@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261220T190000
+DTEND:20261220T191000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S4 Karpathy Deep Dive part 2 + pr
+ oduct memo\, B1-S5 Anthropic explainers + Neuronpedia hands-on
+DESCRIPTION:Closed-book first\, then check. B1-S4 Karpathy Deep Dive part 2
+  + product memo (review #2)\; B1-S5 Anthropic explainers + Neuronpedia han
+ ds-on (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261222T185000
+DTEND:20261222T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S3 3B1B 'How might LLMs store fac
+ ts' + Anki\, B1-S5 Anthropic explainers + Neuronpedia hands-on
+DESCRIPTION:Closed-book first\, then check. B1-S3 3B1B 'How might LLMs stor
+ e facts' + Anki (review #3)\; B1-S5 Anthropic explainers + Neuronpedia han
+ ds-on (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c556736540b9f50d3fe84a14bd22f58820d4fd@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261223T185500
+DTEND:20261223T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S6 Interp vocabulary + misconcept
+ ion quiz
+DESCRIPTION:Closed-book first\, then check. B1-S6 Interp vocabulary + misco
+ nception quiz (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:2582b381762602eb0b62b548757675203dcd5776@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261224T190000
+DTEND:20261224T191500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S1 3B1B 'But what is a GPT?' + dr
+ aw the pipeline\, B1-S4 Karpathy Deep Dive part 2 + product memo\, B1-S7 P
+ rerequisite diagnostic (Python\, linear algebra)
+DESCRIPTION:Closed-book first\, then check. B1-S1 3B1B 'But what is a GPT?'
+  + draw the pipeline (review #4)\; B1-S4 Karpathy Deep Dive part 2 + produ
+ ct memo (review #3)\; B1-S7 Prerequisite diagnostic (Python\, linear algeb
+ ra) (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:cb12c113e1d52b76e6e1b4f8bcd41e5a7e2e568c@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261225T190000
+DTEND:20261225T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S6 Interp vocabulary + misconcept
+ ion quiz
+DESCRIPTION:Closed-book first\, then check. B1-S6 Interp vocabulary + misco
+ nception quiz (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:525d2feed22e48d9616b57780131b10837776b7a@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261226T184500
+DTEND:20261226T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S2 3B1B Attention + Karpathy Deep
+  Dive part 1\, B1-S5 Anthropic explainers + Neuronpedia hands-on\, B1-S7 P
+ rerequisite diagnostic (Python\, linear algebra)
+DESCRIPTION:Closed-book first\, then check. B1-S2 3B1B Attention + Karpathy
+  Deep Dive part 1 (review #4)\; B1-S5 Anthropic explainers + Neuronpedia h
+ ands-on (review #3)\; B1-S7 Prerequisite diagnostic (Python\, linear algeb
+ ra) (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:4f19d1ae3b8266dd4d0b5e1ed2613fd74d771017@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261227T190000
+DTEND:20261227T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S8 Fix prerequisite gaps
+DESCRIPTION:Closed-book first\, then check. B1-S8 Fix prerequisite gaps (re
+ view #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16f33b6d8abc5958f73fb5e63c650dc4f595e@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261229T184500
+DTEND:20261229T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S3 3B1B 'How might LLMs store fac
+ ts' + Anki\, B1-S6 Interp vocabulary + misconception quiz\, B1-S8 Fix prer
+ equisite gaps
+DESCRIPTION:Closed-book first\, then check. B1-S3 3B1B 'How might LLMs stor
+ e facts' + Anki (review #4)\; B1-S6 Interp vocabulary + misconception quiz
+  (review #3)\; B1-S8 Fix prerequisite gaps (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:e03c5ce775dc4231f07e02110add8e9f38d8a59c@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261230T185000
+DTEND:20261230T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S7 Prerequisite diagnostic (Pytho
+ n\, linear algebra)\, B1-S9 Explain it to a colleague + fix gaps
+DESCRIPTION:Closed-book first\, then check. B1-S7 Prerequisite diagnostic (
+ Python\, linear algebra) (review #3)\; B1-S9 Explain it to a colleague + f
+ ix gaps (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:3244b2f3207720b44aecfd87011a4a5a54a77dcc@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20261231T190000
+DTEND:20261231T191000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S4 Karpathy Deep Dive part 2 + pr
+ oduct memo\, B1-S10 micrograd part 1
+DESCRIPTION:Closed-book first\, then check. B1-S4 Karpathy Deep Dive part 2
+  + product memo (review #4)\; B1-S10 micrograd part 1 (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:ee7f24f3536583adc5c1a8cc25c94c4426811b99@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270101T190000
+DTEND:20270101T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S9 Explain it to a colleague + fi
+ x gaps
+DESCRIPTION:Closed-book first\, then check. B1-S9 Explain it to a colleague
+  + fix gaps (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:76fac4fcf102e068086446169bca41cf13ed7f8e@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270102T184500
+DTEND:20270102T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S5 Anthropic explainers + Neuronp
+ edia hands-on\, B1-S8 Fix prerequisite gaps\, B1-S10 micrograd part 1
+DESCRIPTION:Closed-book first\, then check. B1-S5 Anthropic explainers + Ne
+ uronpedia hands-on (review #4)\; B1-S8 Fix prerequisite gaps (review #3)\;
+  B1-S10 micrograd part 1 (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:610a2d302a763e2d8379c299908a8968e058c4bc@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270103T190000
+DTEND:20270103T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S11 micrograd part 2 + mixed retr
+ ieval quiz
+DESCRIPTION:Closed-book first\, then check. B1-S11 micrograd part 2 + mixed
+  retrieval quiz (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1fdeca07a6aa2813bd2b0ca662604cd8ee740e@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270105T184500
+DTEND:20270105T190000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S6 Interp vocabulary + misconcept
+ ion quiz\, B1-S9 Explain it to a colleague + fix gaps\, B1-S11 micrograd p
+ art 2 + mixed retrieval quiz
+DESCRIPTION:Closed-book first\, then check. B1-S6 Interp vocabulary + misco
+ nception quiz (review #4)\; B1-S9 Explain it to a colleague + fix gaps (re
+ view #3)\; B1-S11 micrograd part 2 + mixed retrieval quiz (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:3fc4df55a5e9eee5f5940a14dc794c0af7059539@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270106T190000
+DTEND:20270106T191500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S7 Prerequisite diagnostic (Pytho
+ n\, linear algebra)\, B1-S10 micrograd part 1\, B1-S12 EXIT TEST (AI-free)
+  + recalibrate
+DESCRIPTION:Closed-book first\, then check. B1-S7 Prerequisite diagnostic (
+ Python\, linear algebra) (review #4)\; B1-S10 micrograd part 1 (review #3)
+ \; B1-S12 EXIT TEST (AI-free) + recalibrate (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ae60fd9469e8481d892d7795219ef80ba51f57@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270108T190000
+DTEND:20270108T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S12 EXIT TEST (AI-free) + recalib
+ rate
+DESCRIPTION:Closed-book first\, then check. B1-S12 EXIT TEST (AI-free) + re
+ calibrate (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:40481b31346dcb1aa1bf8f91a200f313c7c48672@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270109T190000
+DTEND:20270109T191500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S1 3B1B 'But what is a GPT?' + dr
+ aw the pipeline\, B1-S8 Fix prerequisite gaps\, B1-S11 micrograd part 2 + 
+ mixed retrieval quiz
+DESCRIPTION:Closed-book first\, then check. B1-S1 3B1B 'But what is a GPT?'
+  + draw the pipeline (review #5)\; B1-S8 Fix prerequisite gaps (review #4)
+ \; B1-S11 micrograd part 2 + mixed retrieval quiz (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:dd735a6b60a87f3cc661335dc4d1ce18d6a64d90@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270111T190000
+DTEND:20270111T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S2 3B1B Attention + Karpathy Deep
+  Dive part 1
+DESCRIPTION:Closed-book first\, then check. B1-S2 3B1B Attention + Karpathy
+  Deep Dive part 1 (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:02c84982efabe2b61cd02b6c8795b0903f48c40f@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270112T190000
+DTEND:20270112T191000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S9 Explain it to a colleague + fi
+ x gaps\, B1-S12 EXIT TEST (AI-free) + recalibrate
+DESCRIPTION:Closed-book first\, then check. B1-S9 Explain it to a colleague
+  + fix gaps (review #4)\; B1-S12 EXIT TEST (AI-free) + recalibrate (review
+  #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:3ddd426529e2f9a8841375f671ce70c10c9d49ba@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270113T190000
+DTEND:20270113T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S10 micrograd part 1
+DESCRIPTION:Closed-book first\, then check. B1-S10 micrograd part 1 (review
+  #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:c151a4e65ecbcea4e6fd4aa8272e0c200eea5507@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270114T190000
+DTEND:20270114T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S3 3B1B 'How might LLMs store fac
+ ts' + Anki
+DESCRIPTION:Closed-book first\, then check. B1-S3 3B1B 'How might LLMs stor
+ e facts' + Anki (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:60dbb2cb75a5dec716c0b6c37a876ee28aee4809@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270116T190000
+DTEND:20270116T191000
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S4 Karpathy Deep Dive part 2 + pr
+ oduct memo\, B1-S11 micrograd part 2 + mixed retrieval quiz
+DESCRIPTION:Closed-book first\, then check. B1-S4 Karpathy Deep Dive part 2
+  + product memo (review #5)\; B1-S11 micrograd part 2 + mixed retrieval qu
+ iz (review #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270118T190000
+DTEND:20270118T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S5 Anthropic explainers + Neuronp
+ edia hands-on
+DESCRIPTION:Closed-book first\, then check. B1-S5 Anthropic explainers + Ne
+ uronpedia hands-on (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:fa309d5cc71458ae932b9a07084c899c3dfc7f79@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270119T190000
+DTEND:20270119T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S12 EXIT TEST (AI-free) + recalib
+ rate
+DESCRIPTION:Closed-book first\, then check. B1-S12 EXIT TEST (AI-free) + re
+ calibrate (review #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:99c9d1ca2c9aaeb4fe0e626a09543f532b20d13e@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270121T190000
+DTEND:20270121T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S6 Interp vocabulary + misconcept
+ ion quiz
+DESCRIPTION:Closed-book first\, then check. B1-S6 Interp vocabulary + misco
+ nception quiz (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:210385c861159e12975206f8c7a44b0483aa1a00@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270122T190000
+DTEND:20270122T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S7 Prerequisite diagnostic (Pytho
+ n\, linear algebra)
+DESCRIPTION:Closed-book first\, then check. B1-S7 Prerequisite diagnostic (
+ Python\, linear algebra) (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:9dba175c7f3772ed584a12b56de69614675e23f4@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270125T190000
+DTEND:20270125T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S8 Fix prerequisite gaps
+DESCRIPTION:Closed-book first\, then check. B1-S8 Fix prerequisite gaps (re
+ view #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7854a258c92260ba380e08312c250d5ca48144@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270128T190000
+DTEND:20270128T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S9 Explain it to a colleague + fi
+ x gaps
+DESCRIPTION:Closed-book first\, then check. B1-S9 Explain it to a colleague
+  + fix gaps (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:59c08e5c530b0c75804df900e2213c325a499477@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270129T190000
+DTEND:20270129T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S10 micrograd part 1
+DESCRIPTION:Closed-book first\, then check. B1-S10 micrograd part 1 (review
+  #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:4472781ccad397fafd8a2f86fab2b945ae67070a@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270201T190000
+DTEND:20270201T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S11 micrograd part 2 + mixed retr
+ ieval quiz
+DESCRIPTION:Closed-book first\, then check. B1-S11 micrograd part 2 + mixed
+  retrieval quiz (review #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a191bc39b6475dae8207e21fbfa6e70d6d5fec2@five-levels
+DTSTAMP:20261209T184004Z
+DTSTART:20270204T190000
+DTEND:20270204T190500
+SUMMARY:🔁 Review Mech interp L1-L2: B1-S12 EXIT TEST (AI-free) + recalib
+ rate
+DESCRIPTION:Closed-book first\, then check. B1-S12 EXIT TEST (AI-free) + re
+ calibrate (review #5)
+END:VEVENT
+END:VCALENDAR

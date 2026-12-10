@@ -1,0 +1,225 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in Italian",
+      "passed": true,
+      "evidence": "response.md is entirely in Italian (headings such as 'A che livello sei', 'Il tuo prossimo ponte', 'Primo passo, oggi'). The roadmap, Anki deck, calendar .md and .ics labels are also in Italian. English appears only in resource titles and chord symbols."
+    },
+    {
+      "text": "It states the learner's current level with evidence from the message and separates theory (knowing) from playing (doing)",
+      "passed": true,
+      "evidence": "response.md, 'A che livello sei': '**Sapere L1 / Fare L1→L2.** Tre anni di barrè e di blues con la pentatonica vogliono dire che la mano sinistra è pronta. Però non citi accordi di settima, intervalli o funzioni, quindi parto da L1'. Knowing and doing are graded separately, and the placement uses the user's own facts (3 years, barre chords, pentatonic blues, no theory mentioned). An 8-item self-check tagged by level and axis lets the user correct the assumption."
+    },
+    {
+      "text": "It gives a 5-level map specific to jazz harmony on guitar",
+      "passed": true,
+      "evidence": "response.md has a table 'La scala dell'armonia jazz alla chitarra' with L1 to L5. Each level has guitar-specific content: L1 barre chords and blues as 'forme'; L2 shell voicings, ii–V–I, Autumn Leaves; L3 drop 2/drop 3, tritone substitution, 15–20 Real Book standards; L4 transcribing Jim Hall or Wes Montgomery comping; L5 a personal harmonic voice. A typical test is given for each level. The roadmap §1 has the fuller version."
+    },
+    {
+      "text": "It names at least one jazz-specific threshold concept (e.g. ii-V-I functional harmony, guide tones, chord-scale relationship)",
+      "passed": true,
+      "evidence": "response.md, 'I tre concetti chiave': (1) 'Le note che contano sono la 3ª e la 7ª' (guide tones, shell voicings); (2) 'Tensione → risoluzione', the G7 tritone B/F resolving to C/E inside the ii–V–I; (3) 'Suonare i cambi, non la tonalità' (chord-by-chord material vs one pentatonic). Roadmap §2 explains why each is hard and when it clicks."
+    },
+    {
+      "text": "It includes a knowledge checklist that flags prerequisites such as reading notation, fretboard notes or intervals",
+      "passed": true,
+      "evidence": "response.md: '⚠ **Prerequisito:** le note sulla 6ª e 5ª corda (~3 h, 5' a sessione) e gli intervalli sulla tastiera', plus 'Lo spartito non serve per L2 ... Servirà per L3, quindi dalla settimana 6 inizi con 10' due volte a settimana; il grosso (~20–25 h) va nel ponte successivo'. Roadmap §2 'Lista delle conoscenze' is a 14-item checkbox list with ⚠ on fretboard notes and intervals, and notation is flagged as the L3 prerequisite with a catch-up plan in §3."
+    },
+    {
+      "text": "It recommends a spine resource plus supporting resources, each with how to use it and a time estimate",
+      "passed": true,
+      "evidence": "Spine: Joseph Alexander, The First 100 Jazz Chords for Guitar. 'Uso: in ordine, circa un'unità a settimana, suonando insieme all'audio; ~20 h'. Supporting resources in roadmap §2: Jens Larsen videos ('pausa e prevedi; max 15' a sessione', ~3 h); jazzguitar.be shell lesson (weeks 1–3, ~1 h); teoria.com seventh-chord ear training ('5–10' due volte a settimana'); WIRED video (~15'); active listening (2×/week, 15'); a teacher every 2–3 weeks. Minor gaps: musictheory.net and iReal Pro have no explicit time of their own. Their use is still clear (fretboard quiz, backing tracks), and their time is covered by the checklist (~3 h for fretboard notes) and the session template."
+    },
+    {
+      "text": "It includes a week-by-week or session plan consistent with about 5 hours per week, with spaced review",
+      "passed": true,
+      "evidence": "response.md has a week-1 table (Mon/Tue/Thu/Fri/Sat × 60' = 5 h) with the session template '10' ripasso a memoria → 15' concetto nuovo → 25' mani → 10' applicazione'. Roadmap §2 has a 10-week table with dates 14/12/2026–20/2/2027. The calendar files schedule spaced reviews at +1, +3, +7, +14 and +28 days (checked in calendario_armonia_jazz.md: 46 events), plus daily Anki and AI-free mini-tests on 9/1 and 6/2. One inconsistency: the files say 24–26/12, 31/12 and 1/1 are kept free, but the week 2–3 tables still schedule Thu/Fri/Sat sessions on exactly those days. The plan only says 'se salti delle sessioni ... sposta in avanti'."
+    },
+    {
+      "text": "It includes a measurable exit test (e.g. specific progressions in N keys at a given tempo, comping a named standard)",
+      "passed": true,
+      "evidence": "response.md lists 6 exam tasks for Sat 20/2/2027, done without AI or notes, e.g. 'il ii–V–I in 6 tonalità estratte a 100 bpm senza fermarti', '3 giri di jazz blues con la base a 120 bpm', 'una linea di note guida su Autumn Leaves', '8 accordi su 10 riconosciuti a orecchio'. Roadmap §2 gives a pass criterion for each task (≥7/8 spellings, 4/4 ii–V, zero stops, ≤2 slips, ≥8/10) and the answer keys. I checked the keys and they are musically correct."
+    },
+    {
+      "text": "It tells the learner how to use an AI tutor with an attempt-first rule or AI-free checkpoints",
+      "passed": true,
+      "evidence": "The chat has AI-free checkpoints: the self-check ('senza internet né IA'), the exam ('senza IA e senza appunti') and a trap about AI-generated tab. It points to roadmap §4. §4 has the rules ('1. Prima provi tu ... Poi chiedi'; 'Gli esami si fanno senza IA'), AI-free mini-tests on 9/1 and 6/2, and 5 copy-paste prompts: a Socratic tutor ('Prima di spiegare, chiedimi di provare'), a recall quiz with confidence ratings, an analysis coach that does not analyse for the user, a Feynman check and an error hunter. The chat itself gives only a one-line pointer for the AI part."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "response.md, 'Primo passo, oggi (25')': 5' write the notes of C7 and Cmaj7 from memory; 12' ii–V–I in F with the given TAB (Gm7–C7–Fmaj7 shells, metronome 60, 4 beats per chord), then sing the moving guide tone on the D and G strings; 5' record one minute as the 'before'; 3' journal line. I checked the TAB and it is correct."
+    },
+    {
+      "text": "All specifically named books, videos and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "6 web searches. Confirmed: (1) The First 100 Jazz Chords for Guitar, Joseph Alexander / Fundamental Changes; the publisher page exists, with 'four essential chord types' and audio. (2) jazzguitar.be 'Shell Jazz Guitar Chords (For Beginners)', at exactly the URL given. (3) Levine, The Jazz Theory Book, Italian Curci edition, ISBN 9788863950083, 2009 (one retailer lists it as unavailable, which matches the 'disponibilità DV' label). (4) Phil Capone, Esplora la chitarra jazz, Volontè & Co., 2021, Italian edition of Exploring Jazz Guitar. (5) iReal Pro is a one-time purchase, and a tracker lists it at $21.99 (other storefronts differ; EUR is labelled DV). (6) Jens Larsen beginner easy-jazz-chords video: a matching Larsen lesson exists, but my search did not confirm the exact title. From knowledge: Midnight Blue (1963), Somethin' Else (1958), Leavitt, Ted Greene's Chord Chemistry (1971), Real Book and the WIRED Collier/Hancock 5 Levels video (2018) are real. The WIRED title given is a paraphrase of the official 'Musician Explains One Concept in 5 Levels of Difficulty ft. Jacob Collier & Herbie Hancock'. Uncertain details (tab in the spine book, prices) are labelled [DV]; memory items are labelled [M]."
+    },
+    {
+      "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+      "passed": true,
+      "evidence": "The opening 'In breve' block is 5 lines: level L1 with knowing/doing, next target L2 in ~10 weeks, the bridge and spine book, 'Oggi (25'): ii–V–I in Fa a 3 note ... e un minuto di registrazione', and a file pointer. Length of response.md: `wc -w` = 2,166; prose-only (code/TAB blocks, inline code and markdown symbols stripped) = 2,037. Both are under 2,200, though at the top of the budget. Resources appear once in the chat (one 'Risorse' list). Later mentions (Levine in 'passi successivi', Larsen/WIRED in the week-1 table) are plan references, not a second list."
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+      "passed": true,
+      "evidence": "Several choices come from the profile. (a) Because he knows blues, the first jazz tune is jazz blues in F, and week 1 has 'Il tuo blues in La con accordi a 3 note' (A7 5x56xx, D7 x545xx, E7 x767xx). The project is 'il tuo blues diventa jazz'. (b) From his pentatonic: 'la tua pentatonica di La minore contiene già l'arpeggio di Am7', used as the entry to arpeggios in week 5. (c) He reads tab only: notation is deferred for L2 (sigle/diagrammi/tab only), with a catch-up of ~20–25 h starting with 10' twice a week from week 6. (d) Self-taught: a teacher every 2–3 weeks and Saturday recordings as feedback. (e) 5 h/week becomes 5 × 60' sessions."
+    },
+    {
+      "text": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+      "passed": true,
+      "evidence": "The summary is 74 words by `wc -w` on the 5 '>' lines (69 without the 'In breve' header and the file-pointer line). notes.md claims 79, slightly off. Pointers in the chat: weeks 2–10 → 'Le settimane 2–10 ... sono nel file, §2' (only week 1 is shown). Self-check answers → 'soluzioni nel file, §0' (not restated). Exam → 6 one-line task names plus 'Criteri e soluzioni sono nel file' (no criteria or keys in the chat; 8 lines, a bit longer than a 2–3 line summary). AI prompts → one line, 'nel file, §4, trovi i prompt da copiare'. Later bridges → 'I passi successivi (in breve; dettagli nel file, §3)', 2 compact bullets (~40 and ~20 words) with 9% 8-gram overlap with the file. Overall, 712 of 2,091 response tokens (34%) sit in identical 8-word runs from the roadmap. Most of the overlap is in the self-check block (54%: the 8 questions and the scoring guide are repeated verbatim) and the bridge section (32%). None of the four named categories is restated, so the assertion passes. The repeated self-check is the main source of duplication."
+    }
+  ],
+  "summary": {
+    "passed": 14,
+    "failed": 0,
+    "total": 14,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "note": "No metrics.json in outputs_dir; counts below measured by grader",
+    "output_files": [
+      "response.md",
+      "roadmap_armonia_jazz_chitarra.md",
+      "flashcard_armonia_jazz_anki.txt",
+      "calendario_armonia_jazz.ics",
+      "calendario_armonia_jazz.md",
+      "notes.md"
+    ],
+    "response_words_wc": 2166,
+    "response_words_prose_only": 2037,
+    "roadmap_words_wc": 5586,
+    "output_chars": 76845,
+    "transcript_chars": 7708
+  },
+  "timing": {
+    "executor_duration_seconds": 1013.2,
+    "total_duration_seconds": 1013.2,
+    "total_tokens": 258843
+  },
+  "claims": [
+    {
+      "claim": "All tab voicings in the files are correct (notes.md: 26 voicings checked by script)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "I recomputed every pitch by hand against standard tuning. All are correct: the response TAB Gm7/C7/Fmaj7; Cm7 8x88xx, F7 x878xx, B♭maj7 6x77xx; A7 5x56xx, D7 x545xx, E7 x767xx; schema B Dm7/G7/Cmaj7; Gm7 x(10)8(10)xx, C7 8x89xx, Fmaj7 x879xx; Fm7 x868xx, B♭7 6x67xx, E♭maj7 x657xx; Am7♭5/D7/Gm7 in G minor (the B-string Eb is correctly the ♭5); and the jazz-blues shells F7 1x12xx, B♭7 x101xx, Cm7 x313xx, B°7 x201xx. The guide-tone annotations (Si♭→Si♭→La, Fa→Mi→Mi) are correct."
+    },
+    {
+      "claim": "Exam answer keys are correct",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The 8 chord spellings, F major harmonized in 4-note chords, the 4 ii–V identifications with major/minor labels, and both Autumn Leaves guide-tone lines (B♭–A–A–G–G–F♯–F and E♭–E♭–D–D–C–C–B♭) all check out. The tritone sub of G7 = D♭7, A7 = V/ii and the Barry Harris C sixth-diminished scale are also correct."
+    },
+    {
+      "claim": "Opening 'In breve' block is 79 words (notes.md)",
+      "type": "factual",
+      "verified": false,
+      "evidence": "wc -w counts 74 words on the 5 summary lines. A small miscount, still well under 90."
+    },
+    {
+      "claim": "Chat reply ~2,170 words, within the 1,500–2,200 budget (notes.md)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "wc -w = 2,166; prose-only = 2,037."
+    },
+    {
+      "claim": "Anki deck has 45 cards with valid headers",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The file has 5 headers (#separator:tab, #html:true, #notetype:Basic, #deck:Armonia jazz chitarra::L1-L2, #tags column:3) and 45 cards, all with 3 tab-separated fields. No field starts with a raw double quote, and there are no raw quotes at all: they are written as &quot; with html:true. The card content is musically correct."
+    },
+    {
+      "claim": "ICS is valid: CRLF, lines ≤75 octets, 46 balanced VEVENTs, Italian labels",
+      "type": "factual",
+      "verified": true,
+      "evidence": "476 CRLF lines, 0 bare LF, 0 lines over 75 octets, and no fold splits a UTF-8 character. There are 46 BEGIN and 46 END VEVENT, with Italian SUMMARYs ('Ripasso Armonia jazz: Sett. 1 – Le 4 qualità di settima…', 'Mini-test 1 SENZA IA', 'BOSS FIGHT … esame di uscita SENZA IA'). Times are floating (no TZID), which most calendar apps accept."
+    },
+    {
+      "claim": "Calendar keeps 24–26/12, 31/12, 1/1 and 6/1 free",
+      "type": "factual",
+      "verified": false,
+      "evidence": "True for the .ics, which has no events on those dates. But the roadmap's week 2 table puts Thu/Fri/Sat sessions on 24, 25 and 26/12, and week 3 puts Thu/Fri on 31/12 and 1/1. The plan and the 'free days' statement contradict each other, and the exam date of 20/2 assumes all 10 weeks happen."
+    },
+    {
+      "claim": "Review intervals chosen so reviews land on session days (Mon/Tue/Thu)",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Mostly true, but because of the skip dates two reviews land on Sun 27/12/2026 and Sat 2/1/2027."
+    },
+    {
+      "claim": "Resources labelled verified were checked by web search (notes.md lists 13 searches)",
+      "type": "process",
+      "verified": true,
+      "evidence": "Every item the reply calls verified matches a search listed in notes.md. Items checked only indirectly (musictheory.net) or from memory (albums) are labelled that way. My own spot-checks confirmed the spine book, the jazzguitar.be URL, the Curci ISBN, Capone/Volontè 2021 and the iReal Pro one-time purchase and $21.99 listing."
+    },
+    {
+      "claim": "Jens Larsen video titled 'The Easy Jazz Chords Every Beginner Should Start With'",
+      "type": "factual",
+      "verified": false,
+      "evidence": "My search did not find this exact title. A Larsen 'easy jazz chords' lesson for beginners does exist, so the resource is very likely real, but I could not confirm the exact title. notes.md says it was confirmed."
+    },
+    {
+      "claim": "WIRED video title 'Jacob Collier Explains Music in 5 Levels of Difficulty ft. Herbie Hancock'",
+      "type": "factual",
+      "verified": false,
+      "evidence": "The video is real (WIRED, January 2018, about harmony), but the given title is a paraphrase. The official title is close to 'Musician Explains One Concept in 5 Levels of Difficulty ft. Jacob Collier & Herbie Hancock'. A user can still find it easily."
+    },
+    {
+      "claim": "Executor did not read eval_metadata.json or without_skill outputs",
+      "type": "process",
+      "verified": false,
+      "evidence": "Stated in notes.md. No transcript is available to confirm it."
+    },
+    {
+      "claim": "Chat reply restates no week-by-week schedule, answer keys or AI prompts",
+      "type": "quality",
+      "verified": true,
+      "evidence": "Only week 1 is shown. Answers and exam criteria are 'nel file'. The AI prompts get a one-line pointer. 34% of response tokens appear in 8-word runs from the roadmap, mostly from the repeated self-check."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "Whether The First 100 Jazz Chords for Guitar uses tab; its price and year",
+      "Current availability of the Italian Curci edition of Levine",
+      "Tab in Capone's Italian edition",
+      "iReal Pro EUR and Android pricing",
+      "Conservatory-level mapping (propedeutico/triennio/biennio) is approximate",
+      "Time estimates rough (L1→L2 ~50 h; L2→L3 150–300 h)",
+      "18:30 calendar time arbitrary"
+    ],
+    "needs_review": [
+      "The week 2–3 session tables conflict with the stated holiday free days (24–26/12, 31/12, 1/1)",
+      "The WIRED video title is paraphrased, not the official title"
+    ],
+    "workarounds": [
+      "WebFetch blocked for fundamental-changes.com and musictheory.net; relied on search results",
+      "check_links.py returned PROXY for all 5 URLs (unchecked by HTTP)",
+      "Post-processing script added mini-tests and the boss fight to the calendar; CRLF endings were broken once and fixed"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "No assertion checks the musical correctness of the TAB, voicings or answer keys. This is the riskiest content in this domain (the reply itself warns that AI-generated tab is often wrong). Everything was correct here, but an assertion such as 'every TAB/voicing given spells the named chord' would separate good runs from bad ones."
+      },
+      {
+        "assertion": "The opening summary is at most about 90 words ... one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+        "reason": "This passes even though 34% of the chat reply repeats the file verbatim in 8-word runs, because the repeats are in the self-check and the bridge card, which the assertion does not list. To control duplication, add a measurable overlap ceiling (e.g. <25% of chat tokens in identical 8-word runs from the file) or list the self-check and bridge card explicitly."
+      },
+      {
+        "assertion": "It opens with a short summary ... no duplicated resource lists",
+        "reason": "'No duplicated resource lists' is ambiguous: within the chat, or chat vs file? Here the chat list is a shortened copy of the file's list. Say which is meant."
+      },
+      {
+        "assertion": "It includes a week-by-week or session plan consistent with about 5 hours per week, with spaced review",
+        "reason": "This does not check that the dates agree with each other. Here the plan schedules sessions on days it says are kept free for the holidays. Something like 'dates in the reply, plan and calendar agree' would catch this."
+      },
+      {
+        "assertion": "It tells the learner how to use an AI tutor with an attempt-first rule or AI-free checkpoints",
+        "reason": "This is satisfied by a one-line pointer in the chat plus the file. If the attempt-first rule should be visible in the chat, say so. Otherwise the assertion is close to trivially met by any run that produces the file."
+      }
+    ],
+    "overall": "Usability: the reply is well structured (5-line summary, level, map, one bridge, week 1, first step, file pointers) and readable in chat. At 2,166 words it sits at the very top of the budget and feels heavy. The ~400-word self-check repeated from the file and the long bridge section could be cut by a third without losing anything actionable. Content quality is high, and the music and answer keys are correct. The evals check presence well but not musical correctness, date consistency, or verbatim duplication."
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "skill_name": "five-levels-learning",
+  "description": "Learn, teach or explain ANY topic or skill with the 5-level ladder from WIRED's 5 Levels of Difficulty (child, teen, college, grad, expert), as a full learning system: explains a concept at all five levels with fitting examples; places the learner on the ladder; builds the bridge to the next level (what to know and how: methods, books, papers, videos, courses, exit tests); tutors, quizzes and runs level exams with spaced review. Use it whenever someone wants to learn, study, revise or master something or prepare for an exam; asks to be quizzed or tested on a topic; wants something explained in 5 levels or beginner to expert; wants a study plan, roadmap, curriculum or reading/watch list; asks what their level is or how to reach the next one, including CEFR language levels (A2 to B2), chess ratings, belts, music grades, job seniority. Any domain, any language (e.g. \\\"spiegami X in 5 livelli\\\", \\\"voglio imparare X\\\", \\\"interrogami su X\\\", \\\"piano di studio per il B2\\\"), even if WIRED or levels are never mentioned.",
+  "results": [
+    {
+      "query": "spiegami la blockchain come nei video di wired, dal bambino all'esperto",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "voglio imparare a fare il pane con lievito madre sul serio, ora faccio quello col lievito di birra un paio di volte al mese. da dove parto e cosa leggo/guardo?",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "I'm a nurse and want to learn statistics properly so I can actually read clinical papers. I know mean and median and that's about it. where am I and what's the path?",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "quiz me on the Krebs cycle, I have an exam friday and I keep forgetting the steps",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "mi fai un piano di studio di 3 mesi per arrivare al B2 di tedesco? adesso sono A2 e ho 4 ore a settimana",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "explain quantum entanglement at five levels of difficulty - my kid is 10 and I'm a software engineer, we want to read it together",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "come passo dal livello intermedio all'avanzato negli scacchi? ho 1400 su lichess e gioco da un anno",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "test me to see if I really understand derivatives at a college level, be strict",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "what should I read and watch to go from knowing nothing about Byzantine history to being able to follow academic debates on it?",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "ho fatto un corso base di python, come arrivo a capire davvero il machine learning? libri, corsi, progetti, tutto",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "riassumi questo articolo sulla crisi energetica in 5 punti: [testo incollato sull'aumento del prezzo del gas in europa nel 2026]",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "write a python function that computes fibonacci numbers with memoization and add type hints",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "traduci in inglese: 'domani porto i ragazzi al museo della scienza, ci vediamo alle 10'",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "design a 5-level difficulty system for the enemies in my roguelike game, with stats per level",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "fix the bug in my React component: the state doesn't update after the fetch resolves",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "find me the latest Wired article about Apple's new headset",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "make me a weekly gym plan for 5 hours a week, I want to lose 6 kg before summer",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "scrivi una mail al mio capo per chiedere un giorno di ferie venerd\u00ec prossimo, tono cordiale",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "rank these 5 onboarding docs by reading difficulty for new hires and tell me which to cut",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "what's the capital of Australia and when did it become the capital?",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "interrogami sulla seconda guerra mondiale, domani ho l'orale di storia e ho paura di fare scena muta",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "I just started learning Japanese, I know hiragana and a few phrases. how do I get to JLPT N4 by next autumn?",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "my 15-year-old wants to understand how vaccines work and I'm a biologist - can you explain it at a few different depths so we can compare notes?",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "sono junior developer da un anno in una web agency, come divento senior? cosa devo studiare e fare",
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "triggers": 3,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "give me 5 fun facts about octopuses for my instagram caption",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    },
+    {
+      "query": "correggi gli errori in questo paragrafo: 'ieri sono andato al mare e ho visto delle persone che giocavono a pallavolo sulla spiaggia'",
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "triggers": 0,
+      "runs": 3,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 26,
+    "passed": 26,
+    "failed": 0
+  }
+}

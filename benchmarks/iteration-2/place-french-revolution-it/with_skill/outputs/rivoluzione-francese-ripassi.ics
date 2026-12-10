@@ -1,0 +1,401 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Rivoluzione francese — 5 livelli
+BEGIN:VEVENT
+UID:c998eba4fbc422df44bd95504e50153883db9ac9@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261210T190000
+DTEND:20261210T201500
+SUMMARY:📘 Rivoluzione francese: 1. Le cause: crisi finanziaria e societ
+ à d'ordini (Barbero + Vovelle)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:ef6cca531237cdab9b39cfb94a5383adf50e821e@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261212T190000
+DTEND:20261212T201500
+SUMMARY:📘 Rivoluzione francese: 2. Il 1789: dagli Stati generali alla Di
+ chiarazione
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e7180445048caccd74310da7e1d6e958fee3b0@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261214T190000
+DTEND:20261214T201500
+SUMMARY:📘 Rivoluzione francese: 3. 1789-1791: monarchia costituzionale\,
+  clero\, Varennes
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:a8a25954cf45aef4461e90109ad8759ddfa56754@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261217T190000
+DTEND:20261217T201500
+SUMMARY:📘 Rivoluzione francese: 4. Il 1792: guerra\, 10 agosto\, Repubbl
+ ica
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:3225a8fb433de88c91291584928f85ec1f0c8226@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261219T190000
+DTEND:20261219T201500
+SUMMARY:📘 Rivoluzione francese: 5. 1793-1794: governo rivoluzionario e T
+ errore
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:f68f0cfc05c996ef9c4b653b8fa3e06e02c92368@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261221T190000
+DTEND:20261221T201500
+SUMMARY:📘 Rivoluzione francese: 6. 1794-1799: Termidoro\, Direttorio\, B
+ rumaio
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:303237c5a16c4016ae5d2cc593a49342c7d65407@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261228T190000
+DTEND:20261228T201500
+SUMMARY:📘 Rivoluzione francese: 7. Sintesi: linea del tempo causale A3 +
+  l'Italia 1796-1799
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:4e874c38c7313eaf5bbc0be5aadeccc961350105@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261230T190000
+DTEND:20261230T200000
+SUMMARY:📘 Rivoluzione francese: 8. Prova generale: vero/falso e 12 termi
+ ni
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:b1e602a5915a9db2c0289c954a2740ab8a8439d4@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270102T190000
+DTEND:20270102T200000
+SUMMARY:📘 Rivoluzione francese: 9. Boss fight L1-L2 (libro chiuso\, senz
+ a IA)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:371c6ab7f6a9927dd0bba98997f3c829d621a20a@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261211T190000
+DTEND:20261211T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1. Le cause: crisi finanziaria e
+  società d'ordini (Barbero + Vovelle)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1. Le cause: crisi finanz
+ iaria e società d'ordini (Barbero + Vovelle) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:14c04a4a1d8136143e33189803c235d519a2fb2d@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261213T190000
+DTEND:20261213T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1. Le cause: crisi finanziaria e
+  società d'ordini (Barbero + Vovelle)\, 2. Il 1789: dagli Stati generali 
+ alla Dichiarazione
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1. Le cause: crisi finanz
+ iaria e società d'ordini (Barbero + Vovelle) (ripasso #2)\; 2. Il 1789: d
+ agli Stati generali alla Dichiarazione (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:142ffaacc9986962a76e3d96f0dbc2f9f4c22c53@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261215T190000
+DTEND:20261215T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 2. Il 1789: dagli Stati generali
+  alla Dichiarazione\, 3. 1789-1791: monarchia costituzionale\, clero\, Var
+ ennes
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 2. Il 1789: dagli Stati g
+ enerali alla Dichiarazione (ripasso #2)\; 3. 1789-1791: monarchia costituz
+ ionale\, clero\, Varennes (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f7696a92710c2be721cf29dd595534ec5a04f2@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261217T185000
+DTEND:20261217T190000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1. Le cause: crisi finanziaria e
+  società d'ordini (Barbero + Vovelle)\, 3. 1789-1791: monarchia costituzi
+ onale\, clero\, Varennes
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1. Le cause: crisi finanz
+ iaria e società d'ordini (Barbero + Vovelle) (ripasso #3)\; 3. 1789-1791:
+  monarchia costituzionale\, clero\, Varennes (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:aabe22794834e668bdb892bc99d3b29e482e8137@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261218T190000
+DTEND:20261218T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 4. Il 1792: guerra\, 10 agosto\,
+  Repubblica
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 4. Il 1792: guerra\, 10 a
+ gosto\, Repubblica (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:978fdf6888b34f15d6ba67ee6797268eec7d146a@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261219T185500
+DTEND:20261219T190000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 2. Il 1789: dagli Stati generali
+  alla Dichiarazione
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 2. Il 1789: dagli Stati g
+ enerali alla Dichiarazione (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:b4fdf6105442770f60faf9d81a11bb5d116bd6a1@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261220T190000
+DTEND:20261220T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 4. Il 1792: guerra\, 10 agosto\,
+  Repubblica\, 5. 1793-1794: governo rivoluzionario e Terrore
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 4. Il 1792: guerra\, 10 a
+ gosto\, Repubblica (ripasso #2)\; 5. 1793-1794: governo rivoluzionario e T
+ errore (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:2fe3c7bc147cb909ddb191edbb73761a719df7f2@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261221T185500
+DTEND:20261221T190000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 3. 1789-1791: monarchia costituz
+ ionale\, clero\, Varennes
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 3. 1789-1791: monarchia c
+ ostituzionale\, clero\, Varennes (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261222T190000
+DTEND:20261222T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 5. 1793-1794: governo rivoluzion
+ ario e Terrore\, 6. 1794-1799: Termidoro\, Direttorio\, Brumaio
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 5. 1793-1794: governo riv
+ oluzionario e Terrore (ripasso #2)\; 6. 1794-1799: Termidoro\, Direttorio\
+ , Brumaio (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:2582b381762602eb0b62b548757675203dcd5776@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261224T190000
+DTEND:20261224T191500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1. Le cause: crisi finanziaria e
+  società d'ordini (Barbero + Vovelle)\, 4. Il 1792: guerra\, 10 agosto\, 
+ Repubblica\, 6. 1794-1799: Termidoro\, Direttorio\, Brumaio
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1. Le cause: crisi finanz
+ iaria e società d'ordini (Barbero + Vovelle) (ripasso #4)\; 4. Il 1792: g
+ uerra\, 10 agosto\, Repubblica (ripasso #3)\; 6. 1794-1799: Termidoro\, Di
+ rettorio\, Brumaio (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:525d2feed22e48d9616b57780131b10837776b7a@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261226T190000
+DTEND:20261226T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 2. Il 1789: dagli Stati generali
+  alla Dichiarazione\, 5. 1793-1794: governo rivoluzionario e Terrore
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 2. Il 1789: dagli Stati g
+ enerali alla Dichiarazione (ripasso #4)\; 5. 1793-1794: governo rivoluzion
+ ario e Terrore (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:1c91efdc8f0d2d597bbfb2d2e563a3ec87d28380@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261228T185000
+DTEND:20261228T190000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 3. 1789-1791: monarchia costituz
+ ionale\, clero\, Varennes\, 6. 1794-1799: Termidoro\, Direttorio\, Brumaio
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 3. 1789-1791: monarchia c
+ ostituzionale\, clero\, Varennes (ripasso #4)\; 6. 1794-1799: Termidoro\, 
+ Direttorio\, Brumaio (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16f33b6d8abc5958f73fb5e63c650dc4f595e@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261229T190000
+DTEND:20261229T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 7. Sintesi: linea del tempo caus
+ ale A3 + l'Italia 1796-1799
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 7. Sintesi: linea del tem
+ po causale A3 + l'Italia 1796-1799 (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:3244b2f3207720b44aecfd87011a4a5a54a77dcc@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20261231T190000
+DTEND:20261231T191500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 4. Il 1792: guerra\, 10 agosto\,
+  Repubblica\, 7. Sintesi: linea del tempo causale A3 + l'Italia 1796-1799\
+ , 8. Prova generale: vero/falso e 12 termini
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 4. Il 1792: guerra\, 10 a
+ gosto\, Repubblica (ripasso #4)\; 7. Sintesi: linea del tempo causale A3 +
+  l'Italia 1796-1799 (ripasso #2)\; 8. Prova generale: vero/falso e 12 term
+ ini (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:76fac4fcf102e068086446169bca41cf13ed7f8e@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270102T185000
+DTEND:20270102T190000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 5. 1793-1794: governo rivoluzion
+ ario e Terrore\, 8. Prova generale: vero/falso e 12 termini
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 5. 1793-1794: governo riv
+ oluzionario e Terrore (ripasso #4)\; 8. Prova generale: vero/falso e 12 te
+ rmini (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:610a2d302a763e2d8379c299908a8968e058c4bc@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270103T190000
+DTEND:20270103T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 9. Boss fight L1-L2 (libro chius
+ o\, senza IA)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 9. Boss fight L1-L2 (libr
+ o chiuso\, senza IA) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:fda9a5280f636e24ad4f4978e8a6c7cbc9ca641b@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270104T190000
+DTEND:20270104T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 6. 1794-1799: Termidoro\, Dirett
+ orio\, Brumaio\, 7. Sintesi: linea del tempo causale A3 + l'Italia 1796-17
+ 99
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 6. 1794-1799: Termidoro\,
+  Direttorio\, Brumaio (ripasso #4)\; 7. Sintesi: linea del tempo causale A
+ 3 + l'Italia 1796-1799 (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1fdeca07a6aa2813bd2b0ca662604cd8ee740e@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270105T190000
+DTEND:20270105T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 9. Boss fight L1-L2 (libro chius
+ o\, senza IA)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 9. Boss fight L1-L2 (libr
+ o chiuso\, senza IA) (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:3fc4df55a5e9eee5f5940a14dc794c0af7059539@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270106T190000
+DTEND:20270106T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 8. Prova generale: vero/falso e 
+ 12 termini
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 8. Prova generale: vero/f
+ also e 12 termini (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:40481b31346dcb1aa1bf8f91a200f313c7c48672@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270109T190000
+DTEND:20270109T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 1. Le cause: crisi finanziaria e
+  società d'ordini (Barbero + Vovelle)\, 9. Boss fight L1-L2 (libro chiuso
+ \, senza IA)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 1. Le cause: crisi finanz
+ iaria e società d'ordini (Barbero + Vovelle) (ripasso #5)\; 9. Boss fight
+  L1-L2 (libro chiuso\, senza IA) (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:dd735a6b60a87f3cc661335dc4d1ce18d6a64d90@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270111T190000
+DTEND:20270111T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 2. Il 1789: dagli Stati generali
+  alla Dichiarazione\, 7. Sintesi: linea del tempo causale A3 + l'Italia 17
+ 96-1799
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 2. Il 1789: dagli Stati g
+ enerali alla Dichiarazione (ripasso #5)\; 7. Sintesi: linea del tempo caus
+ ale A3 + l'Italia 1796-1799 (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:3ddd426529e2f9a8841375f671ce70c10c9d49ba@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270113T190000
+DTEND:20270113T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 3. 1789-1791: monarchia costituz
+ ionale\, clero\, Varennes\, 8. Prova generale: vero/falso e 12 termini
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 3. 1789-1791: monarchia c
+ ostituzionale\, clero\, Varennes (ripasso #5)\; 8. Prova generale: vero/fa
+ lso e 12 termini (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:60dbb2cb75a5dec716c0b6c37a876ee28aee4809@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270116T190000
+DTEND:20270116T191000
+SUMMARY:🔁 Ripasso Rivoluzione francese: 4. Il 1792: guerra\, 10 agosto\,
+  Repubblica\, 9. Boss fight L1-L2 (libro chiuso\, senza IA)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 4. Il 1792: guerra\, 10 a
+ gosto\, Repubblica (ripasso #5)\; 9. Boss fight L1-L2 (libro chiuso\, senz
+ a IA) (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270118T190000
+DTEND:20270118T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 5. 1793-1794: governo rivoluzion
+ ario e Terrore
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 5. 1793-1794: governo riv
+ oluzionario e Terrore (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:919f225874b4245bec090f0d9a729df1353ab45e@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270120T190000
+DTEND:20270120T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 6. 1794-1799: Termidoro\, Dirett
+ orio\, Brumaio
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 6. 1794-1799: Termidoro\,
+  Direttorio\, Brumaio (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc82bc0bfcc0d40d9773ca420f8df35a71bca32@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270127T190000
+DTEND:20270127T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 7. Sintesi: linea del tempo caus
+ ale A3 + l'Italia 1796-1799
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 7. Sintesi: linea del tem
+ po causale A3 + l'Italia 1796-1799 (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:59c08e5c530b0c75804df900e2213c325a499477@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270129T190000
+DTEND:20270129T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 8. Prova generale: vero/falso e 
+ 12 termini
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 8. Prova generale: vero/f
+ also e 12 termini (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:4472781ccad397fafd8a2f86fab2b945ae67070a@five-levels
+DTSTAMP:20261209T184115Z
+DTSTART:20270201T190000
+DTEND:20270201T190500
+SUMMARY:🔁 Ripasso Rivoluzione francese: 9. Boss fight L1-L2 (libro chius
+ o\, senza IA)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. 9. Boss fight L1-L2 (libr
+ o chiuso\, senza IA) (ripasso #5)
+END:VEVENT
+END:VCALENDAR

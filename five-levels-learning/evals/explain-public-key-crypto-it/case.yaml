@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: explain-public-key-crypto-it
+expected_outcome: |
+  An Italian, WIRED-style explanation of public-key cryptography at five levels (child, teen, college, grad, expert), each true at its resolution, with level-appropriate examples personalised to a high-school literature teacher, analogies whose limits are stated, a self-check per level, what the next level adds, an L5 peer conversation about open problems with dated facts (e.g. post-quantum migration), and an offer to continue (placement, roadmap or quiz).

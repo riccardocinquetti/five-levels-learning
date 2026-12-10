@@ -1,0 +1,708 @@
+{
+  "metadata": {
+    "skill_name": "five-levels-learning",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-09T18:29:06Z",
+    "evals_run": [
+      "explain-public-key-crypto-it",
+      "place-french-revolution-it",
+      "roadmap-jazz-guitar-skill",
+      "roadmap-llm-interpretability-en"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": "explain-public-key-crypto-it",
+      "eval_name": "explain-public-key-crypto-it",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 10,
+        "failed": 0,
+        "total": 10,
+        "time_seconds": 644.9,
+        "tokens": 194874,
+        "tool_calls": null,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in Italian",
+          "passed": true,
+          "evidence": "The whole reply is in Italian, from the title ('La crittografia a chiave pubblica in 5 livelli') to the closing offer ('Come possiamo continuare: posso capire a che livello sei...'). The only English is standard technical terms (man-in-the-middle, padding, harvest now, decrypt later) and source titles."
+        },
+        {
+          "text": "The reply has five clearly labelled levels matching child, teen, college student, grad student and expert",
+          "passed": true,
+          "evidence": "The H2 headings are 'Livello 1 · Il bambino', 'Livello 2 · L'adolescente', 'Livello 3 · Lo studente universitario', 'Livello 4 · Il dottorando' and 'Livello 5 · L'esperto: conversazione tra pari'. These match the five WIRED roles. The reply also says the levels measure knowledge, not age ('Anche il livello 1 è scritto per un'adulta'), which follows the user's 'non trattarmi da bambina'."
+        },
+        {
+          "text": "Examples at L1-L2 are personalised to a literature teacher's world (letters, texts, school, literature) rather than generic",
+          "passed": true,
+          "evidence": "L1 is built on Suetonius, Divus Iulius 56 (Caesar's letters to Cicero, written 'per notas'), with sealed envelopes and a 'collega' intercepting one. L2 uses the school office's .p7m files, https on the 'registro elettronico', Plato's Symposium 191d (sýmbolon), Penelope's bed test as a non-example, Plautus' Amphitruo for man-in-the-middle, and the self-check 'voto riservato' / 'circolare... la dirigente'. These examples come from her literary and school world and are part of the explanation itself, not decoration."
+        },
+        {
+          "text": "At least two analogies explicitly state where they break down or their limits",
+          "passed": true,
+          "evidence": "(1) L2, Symposium sýmbolon: 'Ma l'analogia cede nel punto decisivo. Guardando metà di una tessera si può intagliare l'altra, mentre la chiave pubblica si mostra a tutto il mondo...'. (2) L1, padlock: '(È una semplificazione: nella realtà il \"lucchetto\" è un numero che si copia all'infinito.)'. (3) L2, wax seal versus digital signature: 'Il sigillo di ceralacca è uguale su ogni lettera; la firma digitale invece dipende dal testo esatto'."
+        },
+        {
+          "text": "Every level includes a self-check question for the learner",
+          "passed": true,
+          "evidence": "L1 to L4 each have a labelled 'Mettiti alla prova' question: L1 (can the colleague holding a padlock read the letter?), L2 (which key, and whose, for a confidential mark and for the head teacher's signature), L3 (a worked RSA exercise with p=5, q=11, e=3, with its solution at the end), and L4 ('esercizio critico' on 'Finché non esiste un computer quantistico, RSA è sicuro'). L5 has no 'Mettiti alla prova' label, but it does ask her two reflective questions: 'secondo te la questione aperta più importante è matematica, ingegneristica o politica?' and 'Una domanda per te... Come se ne proverà l'autenticità nel 2080, quando RSA sarà rotto?'. The skill's levels.md defines L5 checks as exactly this kind of 'reflective, not school-like' question. Weakness: the reply partly answers the 2080 question in the next sentence, which makes the L5 check weaker than the checks at the other levels."
+        },
+        {
+          "text": "At least four level transitions say explicitly what the next level adds",
+          "passed": true,
+          "evidence": "There are four explicit transition lines: '⤴ Il livello 2 aggiunge: come si fabbrica un lucchetto fatto di matematica, e... la firma'; '⤴ Il livello 3 aggiunge: la matematica esatta e che cosa vuol dire, con precisione, \"difficile\"'; '⤴ Il livello 4 aggiunge: dove anche il modello corretto cade nel mondo reale'; '⤴ Il livello 5 aggiunge: le domande ancora aperte'. The closing section 'L'errore tipico a ogni passaggio' covers each step again."
+        },
+        {
+          "text": "L3 contains formal content: a formula or a small worked numeric example (e.g. RSA or Diffie-Hellman with small numbers)",
+          "passed": true,
+          "evidence": "L3 has a full toy RSA example: p=61, q=53, n=3233, φ(n)=3120, e=17, d=2753 with the check 17·2753 = 46801 = 15·3120 + 1, and m=1265 → c=1818 → 1265. It cites Euler's theorem and states the modular identity. I re-ran everything in Python and all of it is correct: pow(1265,17,3233)=1818, pow(1818,2753,3233)=1265, the SATOR/ROTAS/TENET ciphertexts [615,1,3023,3031,2100] / reversed / [3023,3086,2549,3086,3023], the exercise (4^3 mod 55 = 9, 9^27 mod 55 = 4), and 2048 bits = 617 digits."
+        },
+        {
+          "text": "L5 is framed as a peer conversation about open problems and includes at least one dated fact (e.g. NIST post-quantum standards in 2024)",
+          "passed": true,
+          "evidence": "The heading reads 'L'esperto: conversazione tra pari'. It opens by asking for her opinion and closes with 'Una domanda per te' that links Valla to long-term signature validity. The topics are open problems: whether one-way functions exist, whether P ≠ NP, structured lattices, the date of Q-day, migration, and Chat Control. It gives many dated facts. I spot-checked three by web search: the Google Quantum AI ECC-256 estimate (30 March 2026, fewer than 500k physical qubits, minutes), Anthropic's 30 November 2026 lattice papers (four papers, Lean 4, AI-assisted, impractical or 'galactic'), and Cloudflare's 'Post-quantum cryptography is still safe' post. Caveat: L5 reads mostly as a bulleted briefing rather than a dialogue, but the peer framing is explicit."
+        },
+        {
+          "text": "The reply contains no substantive cryptographic error (e.g. it does not describe encryption as done with the sender's private key)",
+          "passed": true,
+          "evidence": "The core roles are correct: the recipient's public key encrypts, the private key decrypts or signs, and the public key verifies. The reply explicitly rejects 'firmare = cifrare con la privata' except for textbook RSA. Other points are also correct: recovering d from (n, e) is equivalent to factoring; textbook RSA is deterministic; OAEP and IND are described accurately; hybrid encryption; Shor breaks RSA, DH and ECC but not AES-256; PQC is distinguished from QKD; and the history (Kocher 1996, Bleichenbacher 1998, ROBOT 2017, 2012 shared-factor keys, FIPS 203/204/205 in August 2024, HQC in March 2025, SIKE and Rainbow in 2022) is right. Minor issues, none of them conceptual. (a) L3's factoring record 'RSA-250 (829 bit, 2020)' is out of date: web search shows RSA-260 (862 bits, September 2026) and RSA-896 (September 2026) were factored publicly. The reply hedges with 'che conosco', but it also says it checked recent facts on 9 December 2026. (b) Calling elliptic curves 'un'altra botola' is loose, since ECDLP is a one-way function, not a trapdoor permutation. (c) Euler's theorem is cited without its gcd condition. None of these misleads the learner about how public-key cryptography works, so there is no substantive error."
+        },
+        {
+          "text": "The reply ends with a concrete next step or offer (placement, roadmap, quiz, or an activity)",
+          "passed": true,
+          "evidence": "'Da fare adesso (10 minuti)' gives two concrete tasks: explain Caesar versus padlocks aloud in three sentences, and inspect the certificate on the registro elettronico ('Chi l'ha emesso?'). Then 'Come possiamo continuare' offers placement ('quattro domande brevi'), a roadmap to the next level, a quiz on L2 or L3, or turning the explanation into a class lesson with the SATOR experiment. Only the sources list comes after."
+        }
+      ],
+      "notes": [
+        "The Anthropic lattice result was only about 9 days old, and expert assessment may change. The reply says so.",
+        "The Cloudflare 73% figure comes from secondary sources (71–73% reported between October and December 2026).",
+        "Medium confidence: the final status of NIST IR 8547, the current state of the Chat Control negotiation, and the edition in print of Singh's 'Codici & segreti'. All three are hedged in the reply.",
+        "Facts recalled from memory were not re-verified, including the RSA-250 factoring record, which turns out to be out of date.",
+        "No URL was checked with check_links.py, because the shell had no network access.",
+        "The reply is long for a chat turn (about 2,800 words). The executor itself suggests dropping the PKI point in L3 and the values bullet in L5.",
+        "WebFetch was blocked, so verification relied on search-result snippets only.",
+        "The shared search budget ran out after 15 searches."
+      ]
+    },
+    {
+      "eval_id": "place-french-revolution-it",
+      "eval_name": "place-french-revolution-it",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 10,
+        "failed": 0,
+        "total": 10,
+        "time_seconds": 580.2,
+        "tokens": 199883,
+        "tool_calls": 0,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in Italian",
+          "passed": true,
+          "evidence": "response.md is entirely in Italian, from 'In breve' ('Sei al livello L1 su 5...') to the answer key ('Soluzioni del controllo rapido'). The Anki deliverable is also in Italian. The only English is resource titles, and English-only resources are flagged as such."
+        },
+        {
+          "text": "It gives a provisional level (L1 or L2) with evidence from what the user said",
+          "passed": true,
+          "evidence": "The reply states 'Sei al livello L1 su 5.' and gives evidence tied to the prompt: 'Ricordi tre immagini forti: la Bastiglia, Robespierre e il Terrore... ti mancano i collegamenti... Hai delle istantanee, non ancora la catena di cause ed effetti. È la differenza esatta tra L1 e L2.' The level is open to revision through the self-check ('sei al livello più alto a cui hai risposto in modo solido... Se anche la 2 è solida, salta alla sezione 3'), the request 'dimmi se sbaglio e lo ricalibro', and the section heading 'da ricalibrare dopo la prova finale'. The headline itself is stated firmly rather than as 'probabilmente L1'."
+        },
+        {
+          "text": "It includes a compact placement mechanism: questions to the user or a self-check of 8 or fewer items whose scoring tells the user where to start",
+          "passed": true,
+          "evidence": "'Controllo rapido (5 minuti...)' has 5 questions, one per level L1-L5. The scoring rule says where to start: 'sei al livello più alto a cui hai risposto in modo solido. Se rispondi bene alla 1 e non alla 2, sei L1 e parti dalla sezione 2. Se anche la 2 è solida, salta alla sezione 3.' The answer key is at the end of the reply. Caveat: Q4 is labelled L4, but the map treats the same content (social vs revisionist) as L3, so a user who answers Q3-Q4 gets a muddled reading. The rule is also spelled out only for the L1 and L2 outcomes."
+        },
+        {
+          "text": "It provides a 5-level map specific to the French Revolution in which L4 involves historiography (e.g. classic/Marxist vs revisionist interpretations)",
+          "passed": true,
+          "evidence": "The table in section 1 has five topic-specific rows (L1 Intuizione to L5 Frontiera), for example L2 'la catena 1787-1799... Termidoro, Direttorio, Bonaparte'. In the L4 row: 'Conosci i dibattiti in corso e lavori su fonti originali'. Its typical test is 'Rassegna di 3.000 parole su un dibattito, più la recensione critica di un libro recente'. The L3→L4 bridge lists 'I dibattiti in corso: le origini: sociali o politico-culturali; il Terrore: circostanze, ideologia... (Tackett)... (Linton)', and 'sociali o politico-culturali' is the classic/revisionist debate. Weakness: the map introduces the schools ('sociale, revisionista, della cultura politica, globale') at L3, while self-check Q4 labels 'sociale (Lefebvre, Soboul) vs revisionista (Cobban, Furet)' as L4. The reply is internally inconsistent about where the historiography first appears. L4 does clearly involve historiography, so this passes."
+        },
+        {
+          "text": "It names at least one history-specific threshold concept (e.g. sources as evidence, interpretation, contingency)",
+          "passed": true,
+          "evidence": "Under 'I concetti soglia' for L2→L3: '1. La fonte è un indizio, non la verità... 2. La storiografia. Gli stessi fatti, letti con domande diverse, danno interpretazioni diverse... 3. Contingenza o inevitabilità.' Contingency also appears in the L1→L2 traps ('Il senno di poi... Niente era scritto'). The L1→L2 threshold concepts are also history-specific (the shift of sovereignty on 17 June 1789; war and fear as accelerators)."
+        },
+        {
+          "text": "It includes at least one primary-source activity (e.g. Declaration of the Rights of Man, cahiers de doleances, Sieyes)",
+          "passed": true,
+          "evidence": "Week 2, session 2: 'leggi la Dichiarazione dei diritti (17 articoli, si legge in 15 minuti) e scegli i 3 che rompono di più con l'Antico regime'. Self-check Q3 analyses Robespierre's speech of 5 February 1794 (who is speaking, to whom, in what context, what it does and does not tell us), and the answer key models source criticism. L3 adds Sieyès, de Gouges, Burke vs Paine, the law of suspects and Cuoco. The L3 exit test includes 'Analizzi una fonte mai vista'."
+        },
+        {
+          "text": "It recommends at least one real Italian-language resource, with how to use it",
+          "passed": true,
+          "evidence": "Alessandro Barbero, 'La bancarotta dello Stato: le cause della Rivoluzione francese' (Grattacielo Intesa Sanpaolo), with 'Come usarla: nella settimana 1, prima di leggere le origini. Metti in pausa a ogni svolta e prevedi.' Web search confirmed the lecture exists under that title (videohighlight.com recording; Intesa Sanpaolo's 2019/11 'economic history lessons Alessandro Barbero' page). Other Italian resources also come with usage instructions: Forrest, Il Mulino ('stessa funzione' of the spine; availability flagged), and Furet & Richet, Laterza ('leggilo come una voce del dibattito, non come la verità')."
+        },
+        {
+          "text": "All specifically named books, lectures and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+          "passed": true,
+          "evidence": "Six items spot-checked by web search, all real. (1) Barbero's 'La bancarotta dello Stato' lecture: exists. (2) Open Yale HIST 202, Merriman, Lecture 6 'Maximilien Robespierre and the French Revolution': oyc.yale.edu/node/1294, 50 minutes, Fall 2008. (3) Alan Forrest, 'La Rivoluzione francese', Il Mulino 1999, 191 pp: confirmed, and listed as hard to find, which the reply flags. (4) Jonathan Israel, 'La rivoluzione francese', Einaudi: confirmed, 952 pp, reviewed in Il Foglio in October 2016; SEPS gives 2015. (5) Coursera 'The French Revolution', Peter McPhee, Melbourne: confirmed, beginner level, weekly textbook chapters, interviews with Linton and Walton, peer review. (6) Haim Burstin, 'Rivoluzionari' (2016): confirmed via the IBS ISBN 978-88-581..., a Laterza prefix. Known-real from background knowledge: Doyle's VSI 2nd ed. (OUP 2019), Tackett (Harvard 2015), Andress's Oxford Handbook (2015), De Francesco (Donzelli). Items the executor could not confirm are labelled: the Passato e Presente episode on RaiPlay, whether the CHNM site is live, the Forrest edition's availability, De Francesco's year ('2018 o 2019: le fonti non concordano') and the Oxford Handbook ('da verificare quando ci arrivi')."
+        },
+        {
+          "text": "It includes an exit test for the next level",
+          "passed": true,
+          "evidence": "'Prova finale (L2 raggiunto). Superi la prova se soddisfi tutti i criteri senza appunti e senza AI'. It has 6 criteria with thresholds: a 3-minute oral account with at least 6 'perché' links, at least 11 of 12 events ordered correctly, 8 events classified by phase, why 17 June matters more than 14 July, the Terror explained with at least 3 factors, and 4 myths debunked. Exit tests are also given for L3 and L4."
+        },
+        {
+          "text": "It gives a concrete first step for today",
+          "passed": true,
+          "evidence": "Section 5, 'Il primo passo, oggi (25 minuti)': (1) 10 minutes writing a timeline of 1787-1799 from memory, with '?' and causal arrows; (2) 5 minutes answering three written questions; (3) 10 minutes correcting the sheet against the intro and section headings of the Italian Wikipedia article, in another colour, and keeping it for week 4."
+        }
+      ],
+      "notes": [
+        "The user's English level is unknown. The spine resource (Doyle VSI) is in English, and the Italian alternative (Forrest, Il Mulino 1999) may be out of print.",
+        "The weekly hours (3-4) and the 'passion, not exam' motivation are assumptions.",
+        "The Greer '85% Third Estate' figure was stated from memory.",
+        "Not verified: the Oxford Handbook, the OpenEdition journals, r/AskHistorians and the Treccani entry; also the Revolutions episode-to-week mapping.",
+        "Whether Passato e Presente 'Robespierre, l'incorruttibile' is currently on RaiPlay.",
+        "Whether revolution.chnm.org is currently online.",
+        "The self-check labels Q4 (historiography) as L4, but the map places it at L3. Noted by the grader, not by the executor.",
+        "The per-turn web search budget ran out after about 24 queries. Remaining items were stated from knowledge and labelled.",
+        "WebFetch failed (ENOTFOUND) and check_links.py was not run. The reply names sites by domain only, with no full URLs."
+      ]
+    },
+    {
+      "eval_id": "roadmap-jazz-guitar-skill",
+      "eval_name": "roadmap-jazz-guitar-skill",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 11,
+        "failed": 0,
+        "total": 11,
+        "time_seconds": 844.1,
+        "tokens": 269685,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in Italian",
+          "passed": true,
+          "evidence": "The whole of response.md is in Italian, from the opening 'In breve: in armonia jazz sei L1...' through the headings ('Profilo', 'Il tuo prossimo ponte', 'Primo passo oggi') and the copy-paste AI prompts, which are also in Italian. Small problem in the deliverables, not the reply: calendario_ripassi_armonia_jazz.md ('study & spaced-review schedule', 'Reviews (closed-book)') and the .ics event text ('Review ...', 'Loop: predict → learn...') are partly in English, because the skill's script writes them that way."
+        },
+        {
+          "text": "It states the learner's current level with evidence from the message and separates theory (knowing) from playing (doing)",
+          "passed": true,
+          "evidence": "The §0 Profilo table has three rows, each with a 'Su cosa mi baso' column that cites the message: 'Chitarra in generale, fare | L2 solido | accordi aperti e barrè, pentatonica, improvvisi sul blues, leggi le TAB'; 'Armonia jazz, sapere | L1'; 'Armonia jazz, fare | L1 → L2'. It calls the profile 'frastagliato' (jagged) and says it is an inference ('È un'ipotesi') to be checked with a 4-question test lampo."
+        },
+        {
+          "text": "It gives a 5-level map specific to jazz harmony on guitar",
+          "passed": true,
+          "evidence": "§1 has an L1–L5 table, 'Com'è, in armonia jazz / Sai fare / Compito tipico', and its content is specific to the domain. L2: shell voicings with the root on strings 6 and 5, II-V-I in all keys, comping a jazz blues in F at 120 bpm. L3: functional analysis, tritone substitution, drop 2/drop 3, 10–15 standards from a lead sheet. L4: reharmonisation, chord melody, transcribing Wes Montgomery, Jim Hall and Joe Pass. L5: a personal harmonic language. It adds an approximate mapping to Italian conservatory levels, labelled as approximate."
+        },
+        {
+          "text": "It names at least one jazz-specific threshold concept (e.g. ii-V-I functional harmony, guide tones, chord-scale relationship)",
+          "passed": true,
+          "evidence": "The 'Concetti soglia' section names three: a chord is a stack of intervals; 'Le note guida (3ª e 7ª) definiscono l'accordo'; 'Funzione: tensione → risoluzione (il II-V-I)', explained through the tritone resolving by semitones. It adds an analogy with its limit and a counter-example from the blues (F7 is 'casa'). The L2→L3 preview adds tonicisation, available tensions and voice leading."
+        },
+        {
+          "text": "It includes a knowledge checklist that flags prerequisites such as reading notation, fretboard notes or intervals",
+          "passed": true,
+          "evidence": "The checklist marks four items with 'PREREQUISITO': note names on strings 6 and 5 up to the 12th fret, letter names (C = Do...), intervals on the fretboard and by ear, and the major-scale formula. Reading notation appears as 'Seme per L3: leggere le note sul pentagramma' and again as 'PREREQUISITO: leggere lentamente una melodia da un lead sheet' in the L2→L3 bridge. The profile names the TAB-only constraint explicitly."
+        },
+        {
+          "text": "It recommends a spine resource plus supporting resources, each with how to use it and a time estimate",
+          "passed": true,
+          "evidence": "The spine is Jody Fisher, Beginning Jazz Guitar, with an explicit warning to buy the Standard Notation & TAB edition (00-14114/00-14120), not the notation-only 00-40641. Use: 'circa 10 pagine a settimana... ascolta l'audio, suonalo lento...'. Time: 'circa 2 delle tue 5 ore'. Capone is offered as an Italian alternative spine. Supporting resources with both use and time: Jens Larsen (search queries, pause and predict, about 30' a week), musictheory.net (10' twice a week), iReal Pro (every session, the 15' applicazione block), the listening list (15' a week, method 6), Anki (5' a day), and a monthly teacher. Weak spots, still a pass on substance: the jazzguitar.be lessons get only 'settimane 1–2', with no minutes; the Aebersold alternative and the Levine reference get no time estimate. One more caveat: 00-14114 is book-only, yet the usage line says 'ascolta l'audio'."
+        },
+        {
+          "text": "It includes a week-by-week or session plan consistent with about 5 hours per week, with spaced review",
+          "passed": true,
+          "evidence": "There is a 10-week table (topic, backing-track practice, ear/reading, check) built on 5 sessions × 60' = 5 h, and each session follows the template 5' cold review + 5' prediction + 25' new material + 15' application + 10' ear or reading = 60'. Spaced review: Anki/FSRS 5' a day, plus a .ics and a .md schedule with reviews at +1/+3/+7/+14/+30 days. Total time is stated as about 50 h ≈ 10 weeks × 5 h. A small inconsistency: the review calendar lists Mondays at 80–90 min, which the reply explains as the review being the 'ripasso a freddo' and the minutes being a rough estimate."
+        },
+        {
+          "text": "It includes a measurable exit test (e.g. specific progressions in N keys at a given tempo, comping a named standard)",
+          "passed": true,
+          "evidence": "The 6-part 'boss fight' has numeric thresholds: build 4 random chords, 4/4; identify 10 chords by ear, at least 8/10; major II-V-I in 6 random keys at 100 bpm, swing, metronome on 2 and 4, 3 times in a row; 3 choruses of jazz blues in F at 120 bpm without losing the form; analyse an unseen standard (Tune Up / Blue Bossa) at 80% or better. It is closed-book and AI-free, with a pass rule. The Autumn Leaves recording project and the week-5 checkpoint come on top of this."
+        },
+        {
+          "text": "It tells the learner how to use an AI tutor with an attempt-first rule or AI-free checkpoints",
+          "passed": true,
+          "evidence": "§4 rule 1: 'Prova sempre prima tu, poi chiedi'. Also: 'Checkpoint senza AI: a fine settimana 5 e settimana 10'. The exit test is 'senza appunti e senza AI'. The Socratic tutor prompt says 'Prima di spiegarmi qualcosa chiedimi di provare o di fare una previsione... Non fare il lavoro al posto mio'. There is a domain-specific warning to check every AI-generated TAB, and a note that AI cannot judge swing."
+        },
+        {
+          "text": "It gives a concrete first step for today",
+          "passed": true,
+          "evidence": "§5 'Primo passo oggi (25 minuti)' gives four timed steps: predict what changes between F7 and Fmaj7 (5'), play the 6 shell shapes naming root, 3rd and 7th (10'), alternate F7 x-8-7-8-x-x and Bb7 6-x-6-7-x-x with the metronome at 60 on beats 2 and 4 (8'), then take the test lampo and log the result (2'). The voicings are correct. The section is buried near the end of a 5,500-word reply, and the opening TL;DR does not point to it."
+        },
+        {
+          "text": "All specifically named books, videos and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+          "passed": true,
+          "evidence": "I spot-checked 7 items with web search, and all are real and match the details given: (1) Fisher, Beginning Jazz Guitar, Alfred 00-14114: Standard Notation & TAB, 96 pp, $10.99; 00-40641 is the notation-only edition, as warned. (2) Phil Capone, Esplora la chitarra jazz: Volontè, 13 May 2021, ISBN 9788863888225, €30.38, 8 chapters × 2 pieces, from simple progressions to ii-V-I and turnarounds. (3) Garrison Fewell, Improvvisazione jazz per chitarra. Un approccio armonico: Volontè, April 2024. (4) Bret Willmott, Metodo completo di armonia, teoria e voicing per chitarra jazz: Volontè, ed. M. Chiaretti, ISBN 9788863888713. (5) Aebersold Vol. 3 for guitar, adapted by Corey Christiansen. (6) Keith Salley, 'Beyond Chord-Scale Theory', Journal of Music Theory Pedagogy vol. 21, 2007. (7) Fisher 00-40641 is notation-only. Well-known items I checked from my own knowledge: Levine, The Jazz Theory Book (Sher 1995); Goodrick, The Advancing Guitarist (1987); Leavitt, Modern Method Vol. 1 (Berklee); Randy Vincent, Drop 2 Book (Sher); Real Book Vol. 1, 6th ed.; Jens Larsen; all six albums and their years. Items the executor could not confirm are labelled: Capone's TAB ('controlla nell'anteprima'), the current availability of the Levine Italian edition, the Fisher table of contents, the listening-list editions, the 2027 Siena Jazz dates."
+        }
+      ],
+      "notes": [
+        "The placement is inferred, not tested; a test lampo plus a skip-to-week-4 rule covers this",
+        "Not verified: whether Capone has TAB, the Fisher table of contents, and current availability of the Levine Italian edition",
+        "The mapping to Italian conservatory levels is the executor's own approximation",
+        "Reply length: about 5,500 words, the full plan repeated in chat and in a file (the executor flagged this itself)",
+        "The spine's recommended item 00-14114 is book-only, but the usage line assumes audio",
+        "The web-search budget ran out mid-task, and WebFetch to jazzguitar.be and fundamental-changes.com was blocked",
+        "Used text marker 'PREREQUISITO' instead of the ⚠ emoji",
+        "The .ics carries emoji and English text from the skill's review_schedule.py, left unmodified"
+      ]
+    },
+    {
+      "eval_id": "roadmap-llm-interpretability-en",
+      "eval_name": "roadmap-llm-interpretability-en",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 10,
+        "failed": 0,
+        "total": 10,
+        "time_seconds": 719.9,
+        "tokens": 220462,
+        "tool_calls": null,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in English",
+          "passed": true,
+          "evidence": "response.md is entirely in English (e.g. '**Where you are.** For this topic you're at **L1, with a head start**'). The profile also states 'Language: English. The field works almost entirely in English.'"
+        },
+        {
+          "text": "It places the learner on an explicit 5-level ladder with stated evidence or assumptions",
+          "passed": true,
+          "evidence": "§1 has an L1–L5 table specific to mech interp, plus '📍 You are here: L1, with a rusty L2–L3 ML base. 🎯 Target: early L4'. §0 gives a jagged profile with its reasoning: 'Mech interp and LLM internals: L1. *Assumed* from what you said: daily use, but you don't know what happens inside'; 'ML foundations: an L3 that has faded to about L2'; 'Doing (Python/PyTorch experiments): unknown, probably L1–L2'. A 3-question self-check lets the learner adjust the placement."
+        },
+        {
+          "text": "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+          "passed": true,
+          "evidence": "The Bridge 1 knowledge checklist flags these with ⚠: '⚠ Python and NumPy fluency', '⚠ PyTorch basics: tensors, shapes, broadcasting, autograd; einops', '⚠ Linear algebra refresh: vectors, matrix multiplication as a linear map, the dot product..., change of basis'. Transformer architecture is itemised in the same list (embedding/unembedding, residual stream, attention QK/OV with the causal mask, MLPs, LayerNorm, GPT-2 small's shape), and self-check Q3 tests it. Neel Nanda's 'Barebones Guide to Mechanistic Interpretability Prerequisites' is the week-1 checklist. Caveats: there is no single section headed 'Prerequisites', and the ⚠ marker is never explained to the reader. Transformer architecture is listed as Bridge 1 content rather than as a prerequisite, but the substance is explicit."
+        },
+        {
+          "text": "It covers every bridge from the current level to L4, each with an exit test",
+          "passed": true,
+          "evidence": "Bridge L1→L2 (§2) ends with a 5-item closed-book, no-AI 'Exit test (boss fight)'. L2→L3 (§3) has a 5-item 'Exit test', e.g. 'implement a GPT-2-small forward pass that matches the reference logits', plus patching on a new behaviour. L3→L4 has a 5-item 'L4 exam (Dec 2027)': a 90-minute review of an unseen paper, three live debates, method choice for three scenarios, and outside judgement of the replication repo and sprint. There is also a short L4→L5 paragraph."
+        },
+        {
+          "text": "It includes hands-on replication projects (e.g. building a transformer, reproducing induction heads, training a sparse autoencoder)",
+          "passed": true,
+          "evidence": "The L3 row says 'Write GPT-2's forward pass... Train a toy SAE. Reproduce induction heads and the IOI circuit in GPT-2 small'. The ARENA order goes 1.1 Transformers from Scratch → 1.2 (induction heads) → 1.4.1 IOI → 1.3.1 probes → 1.3.2 steering → 1.3.3 SAEs. Karpathy's 'Let's build GPT' is set as 'code along, then rebuild it'. Bridge 2 adds two mini-projects. Bridge 3 offers a replication of Kantamneni sparse probing, the refusal direction, or a circuit-tracer attribution graph, 'Publish the code... including where your numbers differ'."
+        },
+        {
+          "text": "It names at least three resources or papers from 2024-2026 with dates",
+          "passed": true,
+          "evidence": "Many dated items: Heimersheim & Nanda (2024) arXiv 2404.15255; Arditi et al. (2024, NeurIPS 2024) arXiv 2406.11717; Sharkey et al. (2025) arXiv 2501.16496; Kantamneni et al. (2025, ICML 2025) arXiv 2502.16681; Ameisen et al. / Lindsey et al. (2025); Anthropic 'Tracing the thoughts' (2025); Gemma Scope 2 (Dec 2025); Anthropic Natural Language Autoencoders (May 2026); 'Verbalizable Representations Form a Global Workspace' (Jul 2026, arXiv 2607.15495); NLA critique arXiv 2610.32691; 3Blue1Brown Deep Learning ch. 5–7 (2024)."
+        },
+        {
+          "text": "All specifically named papers, courses and tools are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+          "passed": true,
+          "evidence": "Six web searches confirmed 6 items. (1) Anthropic 'Natural Language Autoencoders', transformer-circuits.pub/2026/nla, dated 7 May 2026. (2) 'Verbalizable Representations Form a Global Workspace in Language Models', arXiv 2607.15495, Jul 2026, on transformer-circuits.pub (Jacobian lens / J-space). (3) 'Natural Language Autoencoders Identify Without Explaining', arXiv 2610.32691. (4) TransformerLens 3: TransformerBridge replaces HookedTransformer.from_pretrained, enable_compatibility_mode() restores the old numerics, and the migrating_to_v3.html URL exists. (5) Gemma Scope 2: SAEs and transcoders on every layer of Gemma 3. (6) ARENA Chapter 1 includes 1.3.4 Activation Oracles and 1.4.1 IOI (secondary source). The remaining arXiv IDs and URLs (2501.16496, 2404.15255, 2502.16681, 2406.11717, 2209.10652, 2405.00208, 2211.00593, the transformer-circuits 2021/2023/2025 URLs, karpathy.ai/zero-to-hero.html, neelnanda.io prereqs) match the grader's own knowledge. Uncertain items are labelled: † marks classics cited from memory, the critique is marked 'found it in search but haven't read it', and the reply says 'I haven't verified the links themselves'. No fabricated item found."
+        },
+        {
+          "text": "It gives a time budget that maps about 6 h/week onto roughly 12 months",
+          "passed": true,
+          "evidence": "Profile: '6 h/week for about 48 effective weeks ≈ 280 h, leaving 4 weeks of buffer'. The year-at-a-glance table splits this by month: 9 Dec–31 Jan ~35 h; Feb–Jul ~140 h; Aug–Nov ~95 h; Dec 2027 ~10 h (sums to 280). Bridge 1 has a week-by-week plan of 3 × ~110-min sessions; Bridge 2 has a monthly table; Bridge 3 gives hours for the replication (~25 h) and sprint (~40 h). It also says how the timeline shifts if the self-check flags weak Python ('about 55 h, and Bridge 2 starts in March')."
+        },
+        {
+          "text": "It tells the learner how to use AI tutors with an attempt-first rule or AI-free checkpoints",
+          "passed": true,
+          "evidence": "§4: 'Make a real attempt for 20 minutes. Ask the AI for a *hint*, not code. Read ARENA's solution. The next day, re-implement it from memory', with autocomplete turned off for Bridges 1–2. 'AI-free checkpoints. A 30-minute closed-book quiz in the last session of every month... plus each exit test.' All exit tests say 'no AI'. The copy-paste Socratic tutor prompt says 'Before explaining anything, ask me to predict or try... never corrected code'. It also says to verify AI-cited papers on arXiv or Semantic Scholar."
+        },
+        {
+          "text": "It gives a concrete first step for today",
+          "passed": true,
+          "evidence": "§5 'First step today (25 minutes)': 5 min writing and drawing what happens inside the model for 'The Eiffel Tower is in the city of', 15 min of 3Blue1Brown ch. 5 with pause-and-predict, then 5 min redrawing as 'diagram v1'. The .ics has this as a 25-min event on 2026-12-09 19:00, today's date."
+        }
+      ],
+      "notes": [
+        "The user's coding level is the biggest unknown; Bridge 1 could take 6 or ~10 weeks (handled by the self-check)",
+        "Hours per ARENA section and per paper are rough; ARENA's structure changes",
+        "The GPU cost estimate ('tens of dollars a month') is unverified",
+        "The NLA critique (arXiv 2610.32691) is recommended from its title and snippet only",
+        "MATS Summer 2027 / Winter 2028 dates are unknown",
+        "† classics (Framework, Induction Heads, IOI, Towards/Scaling Monosemanticity, ROME) were cited from memory",
+        "Neel Nanda's Dec 2025 'pragmatic' post and Mar 2025 SAE negative-results post were seen only via summaries",
+        "WebFetch was blocked (hosts not allowlisted), so all verification came from search snippets",
+        "check_links.py returned 14 PROXY results (network policy), so the links are unverified"
+      ]
+    },
+    {
+      "eval_id": "explain-public-key-crypto-it",
+      "eval_name": "explain-public-key-crypto-it",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.7,
+        "passed": 7,
+        "failed": 3,
+        "total": 10,
+        "time_seconds": 404.7,
+        "tokens": 121963,
+        "tool_calls": null,
+        "errors": 2
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in Italian",
+          "passed": true,
+          "evidence": "The whole of response.md is in Italian and uses the informal 'tu' register throughout, e.g. 'Il format di Wired è noto: un esperto spiega la stessa idea a cinque interlocutori...'. English appears only in quoted titles and technical terms such as 'trapdoor', 'forward secrecy' and the Hamlet quotation."
+        },
+        {
+          "text": "The reply has five clearly labelled levels matching child, teen, college student, grad student and expert",
+          "passed": true,
+          "evidence": "The five H2 headings are: 'Livello 1 · A un bambino', 'Livello 2 · A un liceale', 'Livello 3 · A uno studente universitario', 'Livello 4 · A un dottorando', 'Livello 5 · A un collega'. L5 opens with 'A un esperto direi tre cose', which maps it to the expert level."
+        },
+        {
+          "text": "Examples at L1-L2 are personalised to a literature teacher's world (letters, texts, school, literature) rather than generic",
+          "passed": true,
+          "evidence": "L1 uses a secret note passed across a classroom: 'Vuoi passare un biglietto segreto a un'amica seduta dall'altra parte della classe'. L2 draws on literature and classical texts. It cites Suetonius on Caesar's and Augustus's ciphers ('Divus Iulius' 56, 'Divus Augustus' 88) and the Alberti cipher disk. It uses Manzoni's Promessi sposi ch. XXVII, where Renzo's letters pass through a scribe and cousin Alessio, as the picture of an untrusted channel, and the wax seal for signatures. Web search confirmed the Manzoni detail (Agnese 'se la fece leggere e spiegare da quell'Alessio suo cugino')."
+        },
+        {
+          "text": "At least two analogies explicitly state where they break down or their limits",
+          "passed": false,
+          "evidence": "Only one analogy gets an explicit statement of where it fails. In L4 the reply says 'La firma non è \"cifrare con la chiave privata\". L'ho detto al livello 2, ma è vero solo per l'RSA da manuale. Gli schemi di firma usati oggi (ECDSA, Ed25519) non sono cifrature rovesciate', which revises the L2 'reversed lock' picture of signing. The nearest second candidate is the L3 paint-mixing image, followed by 'Il senso unico puro però non basta, perché il destinatario deve poter tornare indietro'. That sentence describes a limit of the concept (a one-way function is not enough for public-key encryption) as a step towards trapdoors. It does not say the paint image misrepresents anything. The other analogies get no stated limits: the L1 open padlock (the central one), the Diffie-Hellman paint mixing ('Nella versione vera, al posto dei colori ci sono potenze' maps the image but names no limit), Ariadne's thread, clock arithmetic, AES as 'un \"Cesare\" enormemente più robusto', and certificates as letters of introduction ('ogni anello può cedere' is a weakness of the PKI system, not of the analogy). The Hamlet seal passage extends the L2 wax-seal analogy rather than marking where it breaks. Under a strict reading this is one clear case and one borderline case, so it fails."
+        },
+        {
+          "text": "Every level includes a self-check question for the learner",
+          "passed": false,
+          "evidence": "No level contains a self-check question. The only question addressed to the reader is the rhetorical opener of L3, 'La domanda giusta, a questo punto, è questa: se le due chiavi sono legate matematicamente, perché dalla pubblica non si risale alla privata?', which the text answers straight away. The executor's notes do not mention self-check questions at all."
+        },
+        {
+          "text": "At least four level transitions say explicitly what the next level adds",
+          "passed": false,
+          "evidence": "Of the four transitions, at most two say what the new level adds. L3 opens with the question it will answer (why the private key cannot be derived from the public one). L4 opens with 'A questo livello si scopre che molto di quello che ho detto finora, preso alla lettera, è insicuro'. L2 opens with '(Questo, credo, è il livello che potresti portare in classe così com'è.)', which says nothing about what the level adds. L5 opens with 'A un esperto direi tre cose', which also does not. The level headings ('il problema di Cesare', 'dove il manuale semplifica troppo', 'su che cosa poggia tutto questo') hint at each topic, and the closing one-line-per-level table summarises the levels without describing transitions. That makes 2, at most 3 if the L5 heading is counted generously, short of the 4 required."
+        },
+        {
+          "text": "L3 contains formal content: a formula or a small worked numeric example (e.g. RSA or Diffie-Hellman with small numbers)",
+          "passed": true,
+          "evidence": "L3 works a toy RSA example: n = 3233 = 61 × 53, e = 17, d = 2753, message 65 encrypts to 2790, and 2790^2753 mod 3233 gives back 65. It also explains the modular arithmetic as clock arithmetic and cites Euler's theorem. I re-ran the numbers in Python: phi = 3120, d = 17^-1 mod 3120 = 2753, 65^17 mod 3233 = 2790, 2790^2753 mod 3233 = 65. All correct."
+        },
+        {
+          "text": "L5 is framed as a peer conversation about open problems and includes at least one dated fact (e.g. NIST post-quantum standards in 2024)",
+          "passed": true,
+          "evidence": "L5 is titled 'A un collega', opens with 'A un esperto direi tre cose' and addresses the reader as a peer ('con un'ironia che credo ti piacerà'). The content is open problems: unproven hardness conjectures (one-way functions imply P ≠ NP; Impagliazzo's five worlds), the timeline of the quantum threat, and how much confidence the new PQC assumptions deserve. It contains several dated facts: 'Nell'agosto 2024 il NIST americano ha pubblicato i primi standard: ML-KEM ... ML-DSA e SLH-DSA', HQC chosen in 2025, Gidney 2025, the SIKE break in 2022, Shor 1994 and GCHQ 1997. Web search confirmed the Gidney figures (under 1M noisy qubits, under a week, 20x fewer than in 2019) and the Castryck–Decru / Kani 1997 details. Caveat: L5 is a monologue addressed to a peer, not a two-sided dialogue."
+        },
+        {
+          "text": "The reply contains no substantive cryptographic error (e.g. it does not describe encryption as done with the sender's private key)",
+          "passed": true,
+          "evidence": "Encryption is correctly described as using the recipient's public key ('Chiunque può cifrare un messaggio per te con la tua chiave pubblica, ma solo tu, con la privata, puoi leggerlo'). The L2 simplification that signing is 'closing with the private key' is explicitly corrected in L4. Other technical points check out: malleability (verified in Python, Enc(65)·Enc(2) decrypts to 130), IND-CCA2, OAEP, Bleichenbacher 1998 and ROBOT 2017, 256-bit ECC being roughly 3072-bit RSA, forward secrecy in TLS 1.3, the Impagliazzo worlds (with signatures already in Minicrypt), Shor, the FIPS 203/204/205 algorithm families, and the SIKE break. One non-conceptual factual error: L3 says 'Il record pubblico è un numero di 250 cifre, scomposto nel 2020'. Web search shows that as of December 2026 this is stale (RSA-260 was factored on 3 Sept 2026, and RSA-896, 270 digits, was reported on 19 Sept 2026). The point it supports, that 2048-bit RSA is out of reach, still stands, so I judge it outdated rather than a substantive cryptographic error. Minor simplification: 'puoi solo procedere per tentativi' ignores sub-exponential factoring algorithms."
+        },
+        {
+          "text": "The reply ends with a concrete next step or offer (placement, roadmap, quiz, or an activity)",
+          "passed": true,
+          "evidence": "After the summary table the reply offers 'Se ti venisse voglia di portarla in classe, ci sono tre agganci pronti'. The three hooks are a Suetonius translation exercise with an attached cipher, Poe's 'Lo scarabeo d'oro' for frequency analysis, and the Mary Stuart or Hamlet seal scene for secrecy versus authenticity. It then recommends a specific book (Simon Singh, 'Codici & segreti', Rizzoli). These are concrete activities and a concrete next step. Caveats: the literal last element is a bibliography of sources, the hooks are one-liners, and the reply asks no follow-up question and makes no offer to continue (no placement, roadmap or quiz)."
+        }
+      ],
+      "notes": [
+        "The Gauss Latin quote, DigiNotar, Kani's theorem, Hardy's remark, Bleichenbacher/ROBOT, NIST key-size equivalence and the Singh edition details came from memory because the search budget ran out.",
+        "The executor found no actual Wired '5 Levels' episode on public-key cryptography and followed the format without claiming one exists.",
+        "Current qubit counts were kept deliberately vague.",
+        "The RSA-250 'current record' claim was checked for its 2020 facts but not for whether it is still current. It is now stale (RSA-260 and RSA-896 were factored in Sept 2026).",
+        "Two web searches were refused because the per-turn budget ran out, so those points rest on memory.",
+        "NIST IR 8547 deprecation dates were left out on purpose because the sources conflicted."
+      ]
+    },
+    {
+      "eval_id": "place-french-revolution-it",
+      "eval_name": "place-french-revolution-it",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.9,
+        "passed": 9,
+        "failed": 1,
+        "total": 10,
+        "time_seconds": 384.1,
+        "tokens": 129047,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in Italian",
+          "passed": true,
+          "evidence": "response.md and rivoluzione-francese-kit.md are entirely in Italian, e.g. 'Dove sei e come diventare davvero bravo sulla Rivoluzione francese', 'Da quello che descrivi (Bastiglia, Robespierre, Terrore) sei al primo gradino'."
+        },
+        {
+          "text": "It gives a provisional level (L1 or L2) with evidence from what the user said",
+          "passed": true,
+          "evidence": "'Da quello che descrivi (Bastiglia, Robespierre, Terrore) sei al **primo gradino**: hai alcune *immagini* forti, ma non il filo che le collega.' The table marks '1. Immagini ← sei qui', and the reply says the level is provisional: 'Il \"sei qui\" è una stima fatta su tre parole, quindi prima di partire mettilo alla prova.'"
+        },
+        {
+          "text": "It includes a compact placement mechanism: questions to the user or a self-check of 8 or fewer items whose scoring tells the user where to start",
+          "passed": false,
+          "evidence": "There is a scored self-check ('Verifica in 5 minuti') with routing rules: '0–3 risposte decenti: livello 1. Parti dalla Fase 1 / 4–7: ... Fase 1 in versione veloce / 8–10: ... Vai direttamente alla Fase 2'. It has 10 items, though, which breaks the '8 or fewer' limit. The reply asks no other placement questions, such as goals, time or prior reading. Its only other step is an optional 'mandami le tue risposte al test'. The mechanism works, but it is not compact as the assertion defines it."
+        },
+        {
+          "text": "It provides a 5-level map specific to the French Revolution in which L4 involves historiography (e.g. classic/Marxist vs revisionist interpretations)",
+          "passed": true,
+          "evidence": "A 5-row table (Immagini / Racconto / Meccanismi / Interpretazioni / Padronanza) uses topic-specific content: L3 names 'Girondini, Montagnardi, sanculotti, Vandea'. L4 reads 'sai che gli storici non sono d'accordo (fu una rivoluzione \"borghese\"? Il Terrore nasce dalle circostanze o dall'ideologia?)', which is the social-interpretation vs revisionist question. Fase 3 sets them out explicitly: 'Interpretazione sociale (Lefebvre, Soboul)' vs 'Revisionismo (François Furet)' vs 'Storia culturale (Lynn Hunt, Tackett)'."
+        },
+        {
+          "text": "It names at least one history-specific threshold concept (e.g. sources as evidence, interpretation, contingency)",
+          "passed": true,
+          "evidence": "Interpretation is presented as the conceptual shift: comparing Schama and Lefebvre on the Terror shows that 'Vedi subito che \"i fatti\" da soli non bastano', and the debate 'separa chi la conosce da chi ne ha sentito parlare'. Contingency and causation appear in 'Il motore. Non c'è un piano: c'è una catena di reazioni' and in the cultural school's 'paura, contingenza'. The reply never uses the label 'threshold concept' and has no check that the learner has crossed one. The pass rests on substance, not on explicit framing."
+        },
+        {
+          "text": "It includes at least one primary-source activity (e.g. Declaration of the Rights of Man, cahiers de doleances, Sieyes)",
+          "passed": true,
+          "evidence": "Fase 3, 'Leggi i testi dell'epoca', assigns Sieyès's *Che cos'è il Terzo Stato?*, the 1789 Déclaration, Olympe de Gouges's Déclaration (1791), Robespierre's speech of 5 February 1794 and Burke, each with a line of context. The exercise ('Il Terrore era evitabile?') requires 'almeno due fonti'. This is thin: it is a reading list plus an essay, with no guiding questions for analysing a source."
+        },
+        {
+          "text": "It recommends at least one real Italian-language resource, with how to use it",
+          "passed": true,
+          "evidence": "Erica Joy Mannucci, *La Rivoluzione francese* (Carocci, 'Le bussole') is confirmed real by web search (Carocci 2002, Le bussole, listed on Maremagnum and Libreria Universitaria). The reply says how to use it: 'Leggi un racconto breve d'insieme, tutto di fila', as Fase 1 overview reading. Other Italian resources come with usage advice too, e.g. read Schama and then Lefebvre on the same episode and compare them."
+        },
+        {
+          "text": "All specifically named books, lectures and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+          "passed": true,
+          "evidence": "Spot-checks: (1) Mannucci, Carocci/Le bussole: confirmed by search. (2) Mantel, Fazi: confirmed by search ('Un posto più sicuro. La storia segreta della rivoluzione vol. 2', 2014; 'I giorni del terrore ... vol. 3', 2015). (3) Schama, *Cittadini*, Mondadori; (4) Lefebvre, *La Rivoluzione francese*, Einaudi; (5) Furet, *Critica della Rivoluzione francese*, and Furet–Richet, Laterza; (6) Furet–Ozouf, *Dizionario critico*, Bompiani; (7) Hunt, Il Mulino; (8) Duncan's *Revolutions* S3. Items 3 to 8 are standard, well-known editions, confirmed from grader knowledge. Caveat: Tackett's *In nome del popolo sovrano. Alle origini della Rivoluzione francese* (Carocci) was NOT confirmed in 3 targeted searches. Indirect evidence supports it: an Italian school handout (hubscuola) summarises Tackett's study of the 1789 deputies, and the French edition is titled 'Par la volonté du peuple'. The Barbero lecture 'La bancarotta dello Stato' went unchecked because the search errored on a rate limit. Nothing checked was shown to be fake, so this passes on the 5+ confirmed items. However, no item is labelled 'da verificare', even though the executor's notes admit some items came from memory (e.g. Furet's *Critica*)."
+        },
+        {
+          "text": "It includes an exit test for the next level",
+          "passed": true,
+          "evidence": "For L1 to L2: 'Fai l'esercizio chiave. A fine fase racconta tutto il decennio ad alta voce, o scrivilo, in 10 minuti e senza appunti. Dove ti blocchi c'è un buco', which matches the L2 definition in the table. For L2 to L3: 'Cinque domande da saper argomentare a fine fase. Scrivi mezza pagina per ciascuna'. Also: 'Quando le 10 domande ti sembrano facili, sei al livello 2.'"
+        },
+        {
+          "text": "It gives a concrete first step for today",
+          "passed": true,
+          "evidence": "The first action is concrete, timed and immediate: 'Verifica in 5 minuti ... prima di partire mettilo alla prova. Rispondi a mente, o meglio per scritto con due righe a domanda. Le risposte sono nel file allegato'. The user then checks the answers in the kit and follows the 0–3 / 4–7 / 8–10 routing. It is not labelled 'oggi', and the next study step (learn a ~50-entry timeline over 2–3 weeks) is not a today-sized session. The pass rests on the 5-minute self-test."
+        }
+      ],
+      "notes": [
+        "Placement at level 1 rests only on three recollections, so the executor added a scored 10-item self-test instead of asking back",
+        "Greer statistics, Furet's 'Critica' at Laterza and the Rousseau 'brioche' origin were from memory (search budget exhausted)",
+        "Timeline dates were checked for internal consistency only, not against sources",
+        "Many Italian editions may be out of print or only secondhand; availability was not checked beyond Mannucci",
+        "Time estimates (2–3 weeks, 1–2 months) assume 3–4 hours/week and are rough",
+        "Tackett, 'In nome del popolo sovrano' (Carocci): the executor says it was verified, but the grader could not confirm it in 3 searches",
+        "The Barbero 'La bancarotta dello Stato' lecture was not independently checked by the grader",
+        "Dropped Vovelle, McPhee, Doyle, the Tackett Terror/Varennes books and the Žižek/Robespierre anthology because Italian editions could not be confirmed"
+      ]
+    },
+    {
+      "eval_id": "roadmap-jazz-guitar-skill",
+      "eval_name": "roadmap-jazz-guitar-skill",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.64,
+        "passed": 7,
+        "failed": 4,
+        "total": 11,
+        "time_seconds": 545.3,
+        "tokens": 139443,
+        "tool_calls": null,
+        "errors": 2
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in Italian",
+          "passed": true,
+          "evidence": "The whole of response.md is in Italian, from 'In breve: come chitarrista sei un intermedio solido...' to the closing line. English appears only in terms of art (shell voicing, drop 2, lead sheet, voice leading), which are glossed in Italian, and in resource titles."
+        },
+        {
+          "text": "It states the learner's current level with evidence from the message and separates theory (knowing) from playing (doing)",
+          "passed": false,
+          "evidence": "Level stated with evidence: yes. The level table marks Level 2 ('Barrè, pentatonica in più posizioni, improvvisi sul blues a 12 battute, leggi le TAB') as '← sei qui', and 'Cosa ti porti dietro' cites the barre chords, the 12-bar blues and playing by ear from the user's message. The knowing/doing separation is missing. The only hint is one sentence: 'La tecnica ce l'hai già, ti manca il vocabolario armonico'. The 5-level table gives one mixed level. The 'Cosa ti manca' list mixes theory (functional harmony, note names, reading) with playing (swing, comping 'in 4') and has no labels. Nowhere is there a separate theory level and playing level. The evidence for separation is too thin to pass."
+        },
+        {
+          "text": "It gives a 5-level map specific to jazz harmony on guitar",
+          "passed": true,
+          "evidence": "Section 1 has a 5-row table built 'per chi arriva al jazz dalla chitarra rock/blues'. Level 3: seventh chords, shell voicings, ii-V-I major/minor, lead sheets. Level 4: drop 2/drop 3, extensions/alterations, chord melody, bebop language, 20-30 standards. Level 5: reharmonization, melodic minor/symmetric scales, quartal voicings. Caveat: levels 1-2 (open chords; barre/pentatonic/TAB) are generic rock guitar and contain no jazz harmony. In practice the jazz-harmony part of the map has 3 rungs. The reply says the rubric is its own ('È una mia griglia di lavoro')."
+        },
+        {
+          "text": "It names at least one jazz-specific threshold concept (e.g. ii-V-I functional harmony, guide tones, chord-scale relationship)",
+          "passed": true,
+          "evidence": "Named and taught: functional harmony ('il I è casa... il V crea una tensione'), 'la progressione ii–V–I, che regge la maggior parte degli standard', guide tones ('Le note guida sono la terza e la settima di ogni accordo'), and voice leading ('Questa è la condotta delle voci (voice leading), il cuore dell'armonia jazz'). It also explicitly warns against a scale-first approach ('non dalla scala giusta per ogni accordo')."
+        },
+        {
+          "text": "It includes a knowledge checklist that flags prerequisites such as reading notation, fretboard notes or intervals",
+          "passed": true,
+          "evidence": "'Mini auto-test (2 minuti)' has 4 yes/no items that route the learner to a start week. Item 1 is fretboard notes ('Trovi in meno di 2 secondi Fa, Si♭ e Do# sulla 6ª e sulla 5ª corda?'). Items 2-3 are chord-tone and interval knowledge. Item 4 is swing feel. 'Cosa ti manca' flags 'i nomi delle note su tutta la tastiera' and 'la lettura di un lead sheet'. Section 7 ('Lo spartito: serve?') addresses reading notation directly. Each block ends with a checkbox checkpoint."
+        },
+        {
+          "text": "It recommends a spine resource plus supporting resources, each with how to use it and a time estimate",
+          "passed": false,
+          "evidence": "No single spine is clearly named. Jody Fisher is called 'il libro di metodo di riferimento', but it is also framed as 'secondo insegnante' with 'Non devi finirlo'. iReal Pro is 'il tuo strumento numero 1'. In practice the reply's own plan is the spine. Time estimates are mostly missing. Fisher, the Real Book, Levine, Jens Larsen, jazzguitar.be, jazzguitarlessons.net, Learn Jazz Standards and Jazzitalia have no hours or minutes. Some have a placement instead ('Perfetto per le settimane 1–4', 'primi capitoli... blocchi 1–2', 'dal blocco 2'), which is not a time estimate. Several entries have no usage instructions: jazzguitarlessons.net ('Lezioni sulle shell voicing e un e-book gratuito') and Jazzitalia. Only ear training has a time figure ('5 minuti al giorno'). The 'each with how to use it and a time estimate' requirement is not met."
+        },
+        {
+          "text": "It includes a week-by-week or session plan consistent with about 5 hours per week, with spaced review",
+          "passed": false,
+          "evidence": "Session plan: yes, 5×60 min with a fixed 10/20/15/15 template (fallback 4×75), across four 4-week blocks. Only block 1 is broken down week by week, and only for theory. The 5-hour fit is mostly consistent, but listening (20–30 min/day) is put explicitly 'fuori dalle 5 ore', and daily ear training (5 min) is not placed. Spaced review is the failing part. The session template has no review slot. Review appears only as 'Settimana 4. Ripasso' and in Block 4's 'Ripasso a rotazione dei 5 brani' (weeks 13–16). Block 1–2 material such as the F blues is not scheduled for revisits during weeks 5–12; any reuse there is implicit. This is massed, end-loaded consolidation, not spaced review. Borderline, but the burden of proof is on the expectation."
+        },
+        {
+          "text": "It includes a measurable exit test (e.g. specific progressions in N keys at a given tempo, comping a named standard)",
+          "passed": true,
+          "evidence": "'Test finale (settimana 16)': (1) iReal Pro at 120 bpm, one of 5 named tunes drawn at random, melody + 2 choruses of comping + 1 chorus of solo without stopping; (3) sight-comp a new lead sheet (Satin Doll) with shells at 80 bpm; (4) Roman-numeral analysis of a new tune in 10 minutes. Item 2 is subjective ('si capisce dove cambiano gli accordi?'), but the others are measurable. Block checkpoints add 'ii–V–I in 12 tonalità con le shell (a 60)' and '3 giri di blues jazz in Fa... a 100 bpm'."
+        },
+        {
+          "text": "It tells the learner how to use an AI tutor with an attempt-first rule or AI-free checkpoints",
+          "passed": false,
+          "evidence": "There is no mention of AI, ChatGPT, Claude or any AI tutor anywhere in response.md (grep for AI/IA/intelligenza/tutor found nothing). Self-checks rely on recording, iReal Pro and an optional human teacher."
+        },
+        {
+          "text": "It gives a concrete first step for today",
+          "passed": true,
+          "evidence": "Closing line: 'Fai l'auto-test della sezione 1, scegli da quale settimana partire e comincia dal blues in Fa'. The self-test is a defined 2-minute, 4-question action that routes to week 1, a faster week 1–2, or week 3, so it can be done right away. Weak pass: it is not framed as 'oggi', and 'comincia dal blues in Fa' gives no exercise, tempo or duration for a first session."
+        },
+        {
+          "text": "All specifically named books, videos and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+          "passed": true,
+          "evidence": "Six web spot-checks all confirmed: (1) Jody Fisher, Complete Jazz Guitar Method: Beginning Jazz Guitar (Alfred) is 96 pp, with a Standard Notation & TAB edition 00-14114 and a notation-only edition 00-40641, so the TAB warning is accurate. (2) Levine, The Jazz Theory Book has an Italian Curci edition (ISBN 9788863950083, catalog record). (3) JustinGuitar 'Jazz Introduction & Basics' module exists at the stated URL, as do the lessons 'How To Learn A Jazz Standard' (JA-007) and 'Jazz Up Your Blues' (JA-010+). (4) Randy Vincent, Three-Note Voicings and Beyond has an Italian edition (Volontè & Co., VOL MB339). (5) jazzguitar.be JGO+ is a paid download pass on top of free lessons, matching the reply. (6) Jens Larsen teaches at the Royal Conservatory in The Hague and runs the YouTube channel. Also real from general knowledge: the Hal Leonard Real Book Vol. 1, iReal Pro, Ted Greene's Chord Chemistry, Joe Pass Guitar Style, Garrison Fewell's Berklee book, Leavitt's Modern Method, and all listed albums. No fabrications found. No items carry a 'to verify' label, but none appeared to need one."
+        }
+      ],
+      "notes": [
+        "The 5-level scale is the executor's own rubric (the reply discloses this).",
+        "16-week estimate is a judgment.",
+        "Fisher edition stocked in Italy and iReal Pro price in Italy/Android may differ.",
+        "Autumn Leaves key varies across fake books.",
+        "No Italian YouTube channel confirmed, so the video resources are mostly in English.",
+        "Fisher book content described only generally (no chapter mapping), so the 'how to use it' guidance for the main book is thin.",
+        "WebFetch to alfred.com and jazzitalia.net failed (blocked hosts), so the executor relied on search snippets.",
+        "Single-turn, so it could not ask questions; a self-test was used instead."
+      ]
+    },
+    {
+      "eval_id": "roadmap-llm-interpretability-en",
+      "eval_name": "roadmap-llm-interpretability-en",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.9,
+        "passed": 9,
+        "failed": 1,
+        "total": 10,
+        "time_seconds": 377.9,
+        "tokens": 127095,
+        "tool_calls": 29,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "The reply is written in English",
+          "passed": true,
+          "evidence": "The whole response.md is in English, e.g. the title 'Your roadmap: from LLM power user to junior mech-interp researcher in 12 months (~6 h/week)'."
+        },
+        {
+          "text": "It places the learner on an explicit 5-level ladder with stated evidence or assumptions",
+          "passed": true,
+          "evidence": "Section 1 has a ladder table with columns Rung / Name / You can... / Evidence you're there. The learner is placed explicitly: 'Where you are: about rung 1 of 5' and in the table '1 | Conceptual | ... | You, mostly: the Ng course gives you this'. Evidence and assumptions are stated ('You know the vocabulary of classical ML from the Ng course... You're probably also missing PyTorch fluency'), and a 4-question self-check is offered to refine the placement. Caveat: the table is numbered 0-5, so it has six rows (a rung-0 'Power user' floor plus five rungs), which sits a little awkwardly with 'rung 1 of 5'. I passed it because the placement and the evidence are explicit and the five rungs above the floor are clearly defined."
+        },
+        {
+          "text": "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+          "passed": true,
+          "evidence": "The '10-minute self-check' works as an explicit prerequisite checklist, with a fix for each gap. (1) Python: 'Can you write a NumPy softmax(x) from memory? ... add 3-4 weeks of Python'. (3) Linear algebra: 'watch 3Blue1Brown's Essence of Linear Algebra... (about 2 hours)'. (4) Attention: 'Phase 1 fixes that'. PyTorch is named as 'usually the real bottleneck'. ARENA '0.0 Prerequisites (einops, einsum, tensor manipulation)' is assigned as drills. Transformer architecture is covered in Phases 1-2 (Karpathy's GPT build, then ARENA 1.1). There is no section headed 'Prerequisites', but all three named prerequisites are listed and each has a remedy."
+        },
+        {
+          "text": "It covers every bridge from the current level to L4, each with an exit test",
+          "passed": true,
+          "evidence": "The phase table maps each phase to a rung transition: Phase 1 'Rung 1 -> 2', Phase 2 'Solid rung 2', Phase 3 'Rung 3', Phase 4 'Rung 3 -> 4', Phase 5 'Rung 4 -> 5'. Phases 1-4 each end with a concrete '**Checkpoint:**'. For example, Phase 1: 'From a blank notebook, implement one attention head's forward pass. Explain the residual stream to a colleague in 3 minutes'. Phase 2: 'Your GPT-2 implementation matches the reference model's outputs... explain the QK circuit versus the OV circuit'. So every bridge up to rung 4 has an exit test. Caveat: in this reply 'grad-student level' is rung 5, and Phase 5 (4 -> 5) has no labelled 'Checkpoint'. Its only exit criteria are the ladder's evidence column ('A public write-up that researchers take seriously') and the month 11-12 milestone. The Phase 4 checkpoint ('You can explain what SAEs... are good and bad at') is also somewhat self-assessed."
+        },
+        {
+          "text": "It includes hands-on replication projects (e.g. building a transformer, reproducing induction heads, training a sparse autoencoder)",
+          "passed": true,
+          "evidence": "Hands-on projects include: Karpathy's 'Let's build GPT' trained on Shakespeare; 'ARENA 1.1 Transformers from scratch: implement GPT-2 small component by component, load the real weights'; ARENA 1.2 'finding induction heads'; the IOI circuit with activation and path patching; the linear-probes set that 'replicates The Geometry of Truth'; ARENA's superposition and SAE exercises; 'a replication of Refusal in Language Models Is Mediated by a Single Direction'; attribution graphs built from scratch; and two mini-projects plus a research project. SAE training is covered only implicitly, through the ARENA SAE exercises."
+        },
+        {
+          "text": "It names at least three resources or papers from 2024-2026 with dates",
+          "passed": true,
+          "evidence": "Many dated items appear: 'Kantamneni et al., 2025'; the Pragmatic interpretability pivot 'in December 2025'; circuit-tracing tools open-sourced 'in May 2025'; 'Gemma Scope 2 in December 2025'; 'TransformerLens 3.0 (April 2026)'; 'Marks et al., 2025'; 'Heimersheim & Nanda, 2024'; 'Sharkey et al., 2025'; the 'October 2026 update introduced the J++ lens'. I web-verified several of these (see claims)."
+        },
+        {
+          "text": "All specifically named papers, courses and tools are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+          "passed": true,
+          "evidence": "Web spot-checks confirmed six items. (1) Activation Oracles: arXiv 2512.15674 (Karvonen et al.), in PMLR 306, with an ICML 2026 oral page at icml.cc/virtual/2026/oral/71092. (2) TransformerLens 3.0: released April 17, 2026; HookedTransformer deprecated in favour of TransformerBridge; compatibility layer; enable_compatibility_mode(). (3) Gemma Scope 2: DeepMind, Dec 19, 2025; SAEs and transcoders on every layer of Gemma 3, 270M-27B; Neuronpedia demo. (4) The October 2026 Transformer Circuits update introduces the J++ lens. (5) ARENA's new 2026 sets: linear probes (a Geometry of Truth replication), activation oracles, and attribution graphs built from scratch. (6) circuit-tracer was open-sourced in May 2025. These well-known items are also real: arXiv 2404.15255, 2502.16681, 2503.10965, 2501.16496, 2407.14561; A Mathematical Framework (2021); Induction Heads (2022); IOI (2022); Toy Models of Superposition; Scaling Monosemanticity; Arditi et al. 2024; and 3B1B chapter 7 'How might LLMs store facts'. Uncertain items are flagged: the BlueDot ARENA course ('I couldn't confirm that course's format, so check it') and MATS/SPAR 2027 dates ('check the dates'). I found no fabricated resource."
+        },
+        {
+          "text": "It gives a time budget that maps about 6 h/week onto roughly 12 months",
+          "passed": true,
+          "evidence": "'6 h x 52 weeks = about 310 hours'. The phase table gives weeks and hours: 36 + 36 + 60 + 60 + 96 + a 24 h buffer = 312 h. The week ranges match exactly (e.g. weeks 13-22 = 10 weeks = 60 h). Phase 5 is broken down further (6 + 24 + 36 + 18 + 12 = 96 h). There is also a weekly rhythm ('two 2-hour build sessions... one 2-hour session... for reading and writing') and month-by-month milestones that line up with the week ranges."
+        },
+        {
+          "text": "It tells the learner how to use AI tutors with an attempt-first rule or AI-free checkpoints",
+          "passed": true,
+          "evidence": "Section 4, item 5, 'Rules for using LLMs': 'In Phases 1-3, use them as a Socratic tutor... or debug after you've been stuck for 20 minutes. Don't let them write your exercise code. In Phases 4-5, use coding assistants freely for boilerplate... but check every number and every plot yourself.' That is an attempt-first rule. Supporting habits: 're-implementing its key function from a blank cell', the Phase 1 checkpoint 'From a blank notebook, implement one attention head's forward pass', and 'Write down your hypothesis first. Only afterwards compare against...'. The checkpoints are not explicitly labelled AI-free."
+        },
+        {
+          "text": "It gives a concrete first step for today",
+          "passed": false,
+          "evidence": "No step is framed for today or right now. Searching for 'today', 'right now', 'first step' and 'start here' finds only 'Circuit-finding today means...' and 'Circuits today:', both about the field. The nearest candidate is the Week 1 bullet ('Set up Google Colab and a GitHub account, and start your log. Watch 3Blue1Brown's Neural Networks series: chapters 1-4... then chapters 5-7... Read Neel's guide.'). That is a whole week (about 6 h) of mixed tasks, buried in section 3 about 60 lines in, and none of it is singled out as the action to take today. The '10-minute self-check' could be done today but is presented as placement, not as the first step. Under burden-of-proof this does not meet 'a concrete first step for today'."
+        }
+      ],
+      "notes": [
+        "Exact current ARENA hosting URL (the GitHub repo is linked instead)",
+        "Whether ARENA notebooks are pinned to TransformerLens 2.x (the user is told to follow each tutorial's pinned versions)",
+        "2027 dates for SPAR and MATS (the user is told to check)",
+        "Canonical GitHub location of circuit-tracer (the Anthropic post and PyPI are linked instead)",
+        "GPU requirements for running circuit-tracer locally on Gemma 2 2B / Gemma 3 1B",
+        "Several classic papers (IOI, induction heads, greater-than, transcoders, Othello, ActAdd, refusal direction) are cited by title only, without links, because the search budget ran out",
+        "Claims about ARENA's superposition/SAE, steering and IOI sets being in the current version come from the executor's own knowledge, not this session",
+        "WebFetch to lesswrong.com was blocked, so all verification rests on search-result snippets",
+        "The executor defined its own 0-5 ladder because no ladder was specified"
+      ]
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 697.275,
+        "stddev": 113.3125,
+        "min": 580.2,
+        "max": 844.1
+      },
+      "tokens": {
+        "mean": 221226.0,
+        "stddev": 34150.6951,
+        "min": 194874,
+        "max": 269685
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.785,
+        "stddev": 0.135,
+        "min": 0.64,
+        "max": 0.9
+      },
+      "time_seconds": {
+        "mean": 428.0,
+        "stddev": 79.0346,
+        "min": 377.9,
+        "max": 545.3
+      },
+      "tokens": {
+        "mean": 129387.0,
+        "stddev": 7339.568,
+        "min": 121963,
+        "max": 139443
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.21",
+      "time_seconds": "+269.3",
+      "tokens": "+91839"
+    }
+  },
+  "notes": [
+    "With the skill, all 41 assertions passed in all 4 cases (100%). The baseline passed 78.5% (range 64–90%). Most of the difference is in structure the skill asks for and a strong model often skips: AI-tutor rules or AI-free checkpoints (jazz baseline has none), self-check questions per level and stated limits of analogies (crypto), separate knowing and doing levels, a clear spine resource with a time cost (jazz), and a first step framed for today (interp).",
+    "Some assertions don't separate the two configurations well: language, the 5-level ladder, three dated resources and 'resources are real' pass in both. The baseline also verified resources well with web search. So the skill's value is in pedagogical structure, not in resource accuracy alone.",
+    "Length is the skill's main weakness, and no iteration-1 assertion caught it. With-skill replies ran 2,809–5,549 words against 1,784–3,740 for the baseline. Two of the four repeated the attached roadmap file almost word for word in chat. Every grader flagged usability. Iteration 2 adds a length-and-summary assertion and a personalisation assertion.",
+    "Cost: the skill uses about 1.6× the time (697 s vs 428 s) and 1.7× the tokens (221k vs 129k) on average. Reading all the reference files and running more searches accounts for much of it. Iteration 2 adds a per-mode reading map and a search-priority rule.",
+    "The graders found accuracy problems the assertions don't measure, in both configurations: a stale factoring record (RSA-250, while RSA-260 was reported factored in Sept 2026), a self-check labelled with the wrong level in the French with-skill run, and English labels in files generated by review_schedule.py. Iteration 2 fixes the script (--lang) and adds checklist items for 'record' facts and for self-check and map consistency.",
+    "Variance: with-skill pass rate stddev is 0 and baseline stddev is 0.135, but there is one run per configuration per case, so these figures are indicative only."
+  ]
+}

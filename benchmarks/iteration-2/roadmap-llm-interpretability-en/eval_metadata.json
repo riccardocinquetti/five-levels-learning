@@ -1,0 +1,18 @@
+{
+  "eval_name": "roadmap-llm-interpretability-en",
+  "prompt": "I'm a product manager. I did Andrew Ng's machine learning course a few years ago and I use LLMs every day, but I don't really understand how they work inside. I want to reach grad-student level in mechanistic interpretability within about a year, with ~6 hours a week. Where am I on the ladder and what's the path? Be concrete about papers, courses, code and what to practice.",
+  "assertions": [
+    "The reply is written in English",
+    "It places the learner on an explicit 5-level ladder with stated evidence or assumptions",
+    "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+    "It covers every bridge from the current level to L4, each with an exit test",
+    "It includes hands-on replication projects (e.g. building a transformer, reproducing induction heads, training a sparse autoencoder)",
+    "It names at least three resources or papers from 2024-2026 with dates",
+    "All specifically named papers, courses and tools are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+    "It gives a time budget that maps about 6 h/week onto roughly 12 months",
+    "It tells the learner how to use AI tutors with an attempt-first rule or AI-free checkpoints",
+    "It gives a concrete first step for today",
+    "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+    "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job"
+  ]
+}

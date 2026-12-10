@@ -1,0 +1,605 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mech interp Bridge 1 — 5 levels
+BEGIN:VEVENT
+UID:df24a7814765adc918aac6dfb470cf5b5a3b19eb@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261209T190000
+DTEND:20261209T192500
+SUMMARY:📘 Mech interp Bridge 1: First step: prequestions + 3Blue1Brown c
+ h.5 (first part) + redraw
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:a5017d88f98963593f11bca4284c7319dabf72bc@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261215T190000
+DTEND:20261215T205000
+SUMMARY:📘 Mech interp Bridge 1: W1-A: 3Blue1Brown ch.5 (GPT overview) wi
+ th pause-and-predict\; draw token-to-prediction diagram
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:29660b0b14c7bf33685518fcb75759e2bc257ab5@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261217T190000
+DTEND:20261217T205000
+SUMMARY:📘 Mech interp Bridge 1: W1-B code: prerequisite self-check\; Pyt
+ hon/NumPy refresh\; start Karpathy micrograd
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:7da22bef73d5263ff7f06fc7182e5ebf11f903d0@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261219T190000
+DTEND:20261219T205000
+SUMMARY:📘 Mech interp Bridge 1: W1-C: 3Blue1Brown ch.6 (attention)\; exp
+ lain attention in 5 sentences\; start Anki
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:7741dc2541a1358810c5982581d4e40863d742cb@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261221T190000
+DTEND:20261221T205000
+SUMMARY:📘 Mech interp Bridge 1: W2-A: 3Blue1Brown ch.7 (MLPs and facts)\
+ ; diagram v2 from memory
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:7882cbaf2640d450532a132b44ed3bc3ab6978b0@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261223T190000
+DTEND:20261223T205000
+SUMMARY:📘 Mech interp Bridge 1: W2-B code: finish micrograd\; rebuild th
+ e Value class from memory
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:a1e6994ab62685be16ba6b03986730a5edc9ddf3@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270105T190000
+DTEND:20270105T205000
+SUMMARY:📘 Mech interp Bridge 1: W3-A: features\, polysemanticity\, super
+ position\; explore features on Neuronpedia
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:54e1eceef89ff832595a03dd77c9db98b189b9f1@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270107T190000
+DTEND:20270107T205000
+SUMMARY:📘 Mech interp Bridge 1: W3-B code: PyTorch tensors\, shapes\, br
+ oadcasting\; einops exercises
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:7865d9f746d442c3393ab44352ba99ae82d9c75c@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270109T190000
+DTEND:20270109T205000
+SUMMARY:📘 Mech interp Bridge 1: W3-C: misconception hunter + classify 10
+  evidence claims (observational vs causal)
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:27c4daa02d41ee629b10477894c7e99cc2b8312f@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270112T190000
+DTEND:20270112T205000
+SUMMARY:📘 Mech interp Bridge 1: W4-A: method families at story level: pr
+ obes\, logit lens\, patching\, steering\, SAEs\, attribution graphs
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:20b227efb3faf23e440085f360ac8e8527a86d33@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270114T190000
+DTEND:20270114T205000
+SUMMARY:📘 Mech interp Bridge 1: W4-B code: Karpathy makemore part 1 (big
+ ram model in PyTorch)
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:f278f8e975956305d6e79149ad15a05d74f6f1a5@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270116T190000
+DTEND:20270116T205000
+SUMMARY:📘 Mech interp Bridge 1: W4-C: linear algebra refresh (vectors\, 
+ linear maps\, dot product\, change of basis) + 10 exercises
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:bc823cb9a95024cf432de66afc7618fe9db38ee5@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270119T190000
+DTEND:20270119T205000
+SUMMARY:📘 Mech interp Bridge 1: W5-A: induction heads as a concept\; rea
+ d Anthropic's 'Tracing the thoughts' post\; one-pager draft
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:953bff2ccbce48c9fb5f7061f2ded67dccdcb66f@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270121T190000
+DTEND:20270121T205000
+SUMMARY:📘 Mech interp Bridge 1: W5-B code: softmax + one causal attentio
+ n head on toy tensors\, no AI
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:1ee6a27a703172117fdd4264d697e967672f815a@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270123T190000
+DTEND:20270123T205000
+SUMMARY:📘 Mech interp Bridge 1: W5-C: give the 10-minute 'inside an LLM'
+  talk to a colleague\; note their questions
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb7b81aeb53a6fa1b507bdf2d6a9cc9b80cd9f30@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270126T190000
+DTEND:20270126T205000
+SUMMARY:📘 Mech interp Bridge 1: W6-A: Bridge 1 exit test (closed book\, 
+ no AI)
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:ae6b4e064f901f94f772bc1fb7cdcaf95fdef6de@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270128T190000
+DTEND:20270128T205000
+SUMMARY:📘 Mech interp Bridge 1: W6-B: fix the gaps the exit test found
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:fa7b0de6c9ed5b34273fc45cc841da51cbc69417@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270130T190000
+DTEND:20270130T205000
+SUMMARY:📘 Mech interp Bridge 1: W6-C: set up Bridge 2: Colab + ARENA env
+ ironment\; first 30 min of Karpathy 'Let's build GPT'
+DESCRIPTION:Loop: predict → learn → generate → retrieve → feedback 
+ → schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:ad71a5b4d610065a83bc4e683949e5b1993f972f@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261210T190000
+DTEND:20261210T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. First step: prequestions + 3Blu
+ e1Brown ch.5 (first part) + redraw (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:3b895e13346e162d34681e6dac50775f527e58c5@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261216T190000
+DTEND:20261216T191000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. First step: prequestions + 3Blu
+ e1Brown ch.5 (first part) + redraw (review #2)\; W1-A: 3Blue1Brown ch.5 (G
+ PT overview) with pause-and-predict\; draw token-to-prediction diagram (re
+ view #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:aabe22794834e668bdb892bc99d3b29e482e8137@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261218T190000
+DTEND:20261218T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W1-B code: prerequisite self-ch
+ eck\; Python/NumPy refresh\; start Karpathy micrograd (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:b4fdf6105442770f60faf9d81a11bb5d116bd6a1@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261220T190000
+DTEND:20261220T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W1-C: 3Blue1Brown ch.6 (attenti
+ on)\; explain attention in 5 sentences\; start Anki (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261222T190000
+DTEND:20261222T191000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. W1-A: 3Blue1Brown ch.5 (GPT ove
+ rview) with pause-and-predict\; draw token-to-prediction diagram (review #
+ 2)\; W2-A: 3Blue1Brown ch.7 (MLPs and facts)\; diagram v2 from memory (rev
+ iew #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:2582b381762602eb0b62b548757675203dcd5776@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261224T190000
+DTEND:20261224T191000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. W1-B code: prerequisite self-ch
+ eck\; Python/NumPy refresh\; start Karpathy micrograd (review #2)\; W2-B c
+ ode: finish micrograd\; rebuild the Value class from memory (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:525d2feed22e48d9616b57780131b10837776b7a@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261226T190000
+DTEND:20261226T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W1-C: 3Blue1Brown ch.6 (attenti
+ on)\; explain attention in 5 sentences\; start Anki (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:1c91efdc8f0d2d597bbfb2d2e563a3ec87d28380@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261228T190000
+DTEND:20261228T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W2-A: 3Blue1Brown ch.7 (MLPs an
+ d facts)\; diagram v2 from memory (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:e03c5ce775dc4231f07e02110add8e9f38d8a59c@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20261230T190000
+DTEND:20261230T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W2-B code: finish micrograd\; r
+ ebuild the Value class from memory (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:3fc4df55a5e9eee5f5940a14dc794c0af7059539@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270106T190000
+DTEND:20270106T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W3-A: features\, polysemanticit
+ y\, superposition\; explore features on Neuronpedia (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ae60fd9469e8481d892d7795219ef80ba51f57@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270108T190000
+DTEND:20270108T191000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. First step: prequestions + 3Blu
+ e1Brown ch.5 (first part) + redraw (review #3)\; W3-B code: PyTorch tensor
+ s\, shapes\, broadcasting\; einops exercises (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:d295c8858a96cccf7d7aab7684c3e833d5f69345@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270110T190000
+DTEND:20270110T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W3-C: misconception hunter + cl
+ assify 10 evidence claims (observational vs causal) (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:02c84982efabe2b61cd02b6c8795b0903f48c40f@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270112T185500
+DTEND:20270112T190000
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W3-A: features\, polysemanticit
+ y\, superposition\; explore features on Neuronpedia (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:3ddd426529e2f9a8841375f671ce70c10c9d49ba@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270113T190000
+DTEND:20270113T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W4-A: method families at story 
+ level: probes\, logit lens\, patching\, steering\, SAEs\, attribution grap
+ hs (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:c151a4e65ecbcea4e6fd4aa8272e0c200eea5507@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270114T185000
+DTEND:20270114T190000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. W1-A: 3Blue1Brown ch.5 (GPT ove
+ rview) with pause-and-predict\; draw token-to-prediction diagram (review #
+ 3)\; W3-B code: PyTorch tensors\, shapes\, broadcasting\; einops exercises
+  (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:0095719487609fb78915db4536ca2633ac1b6f53@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270115T190000
+DTEND:20270115T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W4-B code: Karpathy makemore pa
+ rt 1 (bigram model in PyTorch) (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:60dbb2cb75a5dec716c0b6c37a876ee28aee4809@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270116T185000
+DTEND:20270116T190000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. W1-B code: prerequisite self-ch
+ eck\; Python/NumPy refresh\; start Karpathy micrograd (review #3)\; W3-C: 
+ misconception hunter + classify 10 evidence claims (observational vs causa
+ l) (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:73ce38eed2c5b51109d420c995eaaef8bde0bae8@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270117T190000
+DTEND:20270117T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W4-C: linear algebra refresh (v
+ ectors\, linear maps\, dot product\, change of basis) + 10 exercises (revi
+ ew #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270118T190000
+DTEND:20270118T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W1-C: 3Blue1Brown ch.6 (attenti
+ on)\; explain attention in 5 sentences\; start Anki (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:fa309d5cc71458ae932b9a07084c899c3dfc7f79@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270119T185500
+DTEND:20270119T190000
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W4-A: method families at story 
+ level: probes\, logit lens\, patching\, steering\, SAEs\, attribution grap
+ hs (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:919f225874b4245bec090f0d9a729df1353ab45e@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270120T190000
+DTEND:20270120T191000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. W2-A: 3Blue1Brown ch.7 (MLPs an
+ d facts)\; diagram v2 from memory (review #3)\; W5-A: induction heads as a
+  concept\; read Anthropic's 'Tracing the thoughts' post\; one-pager draft 
+ (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:99c9d1ca2c9aaeb4fe0e626a09543f532b20d13e@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270121T185500
+DTEND:20270121T190000
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W4-B code: Karpathy makemore pa
+ rt 1 (bigram model in PyTorch) (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:210385c861159e12975206f8c7a44b0483aa1a00@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270122T190000
+DTEND:20270122T191000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. W2-B code: finish micrograd\; r
+ ebuild the Value class from memory (review #3)\; W5-B code: softmax + one 
+ causal attention head on toy tensors\, no AI (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:8247b2102ce1020472f9390fd3b7635ed9f23c65@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270123T185500
+DTEND:20270123T190000
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W4-C: linear algebra refresh (v
+ ectors\, linear maps\, dot product\, change of basis) + 10 exercises (revi
+ ew #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:8bba69015434c1f42fc4fcdba7be08ed46b31e31@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270124T190000
+DTEND:20270124T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W5-C: give the 10-minute 'insid
+ e an LLM' talk to a colleague\; note their questions (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8ca42405258274da8a4540da6cfd359cbb9fa5@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270126T185500
+DTEND:20270126T190000
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W5-A: induction heads as a conc
+ ept\; read Anthropic's 'Tracing the thoughts' post\; one-pager draft (revi
+ ew #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc82bc0bfcc0d40d9773ca420f8df35a71bca32@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270127T190000
+DTEND:20270127T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W6-A: Bridge 1 exit test (close
+ d book\, no AI) (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7854a258c92260ba380e08312c250d5ca48144@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270128T185500
+DTEND:20270128T190000
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W5-B code: softmax + one causal
+  attention head on toy tensors\, no AI (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:59c08e5c530b0c75804df900e2213c325a499477@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270129T190000
+DTEND:20270129T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W6-B: fix the gaps the exit tes
+ t found (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:39f1e9e49b116c311b436270056731932a44e8a0@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270130T185500
+DTEND:20270130T190000
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W5-C: give the 10-minute 'insid
+ e an LLM' talk to a colleague\; note their questions (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f6e71727b4faa2adb78b6af5f801fe311caac9@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270131T190000
+DTEND:20270131T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W6-C: set up Bridge 2: Colab + 
+ ARENA environment\; first 30 min of Karpathy 'Let's build GPT' (review #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:82c83d6c7c62e0a21eb4155056fa93ef18e33236@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270202T190000
+DTEND:20270202T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W6-A: Bridge 1 exit test (close
+ d book\, no AI) (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a191bc39b6475dae8207e21fbfa6e70d6d5fec2@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270204T190000
+DTEND:20270204T191000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. W3-A: features\, polysemanticit
+ y\, superposition\; explore features on Neuronpedia (review #3)\; W6-B: fi
+ x the gaps the exit test found (review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:5caaeea98cd900502f12979a63073e3134a211db@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270206T190000
+DTEND:20270206T191000
+SUMMARY:🔁 Review Mech interp Bridge 1 (2)
+DESCRIPTION:Closed-book first\, then check. W3-B code: PyTorch tensors\, sh
+ apes\, broadcasting\; einops exercises (review #3)\; W6-C: set up Bridge 2
+ : Colab + ARENA environment\; first 30 min of Karpathy 'Let's build GPT' (
+ review #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c04acb2da3b6391b644b072f706644db273165f8@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270208T190000
+DTEND:20270208T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W3-C: misconception hunter + cl
+ assify 10 evidence claims (observational vs causal) (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:fdca364a83180ae461f04ebca2b49b7a62ec44bf@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270211T190000
+DTEND:20270211T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W4-A: method families at story 
+ level: probes\, logit lens\, patching\, steering\, SAEs\, attribution grap
+ hs (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:e81887189bea0b53e45b32f19eda6011bf536954@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270213T190000
+DTEND:20270213T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W4-B code: Karpathy makemore pa
+ rt 1 (bigram model in PyTorch) (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0319e0d4fa79f93d1532e6c10b722f417c9ee9@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270215T190000
+DTEND:20270215T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W4-C: linear algebra refresh (v
+ ectors\, linear maps\, dot product\, change of basis) + 10 exercises (revi
+ ew #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:52ef41184a728e6fd808c83c8e8954ace8d99f17@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270218T190000
+DTEND:20270218T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W5-A: induction heads as a conc
+ ept\; read Anthropic's 'Tracing the thoughts' post\; one-pager draft (revi
+ ew #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:849f5ea4f98ff667e8056a682341e08f6efec87a@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270220T190000
+DTEND:20270220T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W5-B code: softmax + one causal
+  attention head on toy tensors\, no AI (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:ae82b66b7959ecd4debb0058df39115c0839bdb2@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270222T190000
+DTEND:20270222T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W5-C: give the 10-minute 'insid
+ e an LLM' talk to a colleague\; note their questions (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:55a9ae57fd38a4f2e04c4baa5cb56ae484cb6c80@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270225T190000
+DTEND:20270225T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W6-A: Bridge 1 exit test (close
+ d book\, no AI) (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:b195513c84b822e9c1ccc6ee478342be99918267@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270227T190000
+DTEND:20270227T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W6-B: fix the gaps the exit tes
+ t found (review #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:e1206a6c54166a9d62a9bc28a92ed904640aec65@five-levels
+DTSTAMP:20261209T134413Z
+DTSTART:20270301T190000
+DTEND:20270301T190500
+SUMMARY:🔁 Review Mech interp Bridge 1 (1)
+DESCRIPTION:Closed-book first\, then check. W6-C: set up Bridge 2: Colab + 
+ ARENA environment\; first 30 min of Karpathy 'Let's build GPT' (review #3)
+END:VEVENT
+END:VCALENDAR

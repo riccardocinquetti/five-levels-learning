@@ -1,0 +1,1030 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Armonia jazz — 5 livelli
+BEGIN:VEVENT
+UID:5a8948c34df4eddacbcfc4d86229169130ca63dd@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261214T190000
+DTEND:20261214T200000
+SUMMARY:📘 Armonia jazz: S1 Formule maj7/7/m7 + note corde 6-5
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:da0fd92f56f082c65d202450abeeb484cb9f55db@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261216T190000
+DTEND:20261216T200000
+SUMMARY:📘 Armonia jazz: S2 Shell con fondamentale sulla 6ª
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:9a923aa87bbbfadc68d9e39e99ecad1f5924881b@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261218T190000
+DTEND:20261218T200000
+SUMMARY:📘 Armonia jazz: S3 Shell con fondamentale sulla 5ª
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:89614bed28212571ba1fd8714dd7ac3b4b62e6ec@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261219T190000
+DTEND:20261219T200000
+SUMMARY:📘 Armonia jazz: S4 Blues in La con shell + registrazione
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:4cf658f789a233554db7609dadb975256580db51@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261221T190000
+DTEND:20261221T200000
+SUMMARY:📘 Armonia jazz: S5 m7b5 e sigle dei lead sheet
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed6f033f84e7ac9813c50b84c555e70e9f65764@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261222T190000
+DTEND:20261222T200000
+SUMMARY:📘 Armonia jazz: S6 Scala di Do armonizzata
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:df89cd58eaeb21386a29cb0da38cf56735808195@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261223T190000
+DTEND:20261223T200000
+SUMMARY:📘 Armonia jazz: S7 Scala di Fa armonizzata + numeri romani
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:efe59ac94edea83e096cba76b348136b1f53966e@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261227T190000
+DTEND:20261227T200000
+SUMMARY:📘 Armonia jazz: S8 Orecchio maj7/7/m7 + ripasso misto
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:01dcefb8a512ec7fe9797f4bd627a4b542d97177@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261228T190000
+DTEND:20261228T200000
+SUMMARY:📘 Armonia jazz: S9 ii-V-I in Do: guide tones
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b8c84ac8430da0fcd209849bee2213104e66e18@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261229T190000
+DTEND:20261229T200000
+SUMMARY:📘 Armonia jazz: S10 ii-V-I in Fa e Sib (schemi A e B)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:6f7b1d3c1ab45cf7560e43021995fdf03457650c@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261230T190000
+DTEND:20261230T200000
+SUMMARY:📘 Armonia jazz: S11 Swing: comping in quarti sul 2 e 4
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:ac1cbc421e0dec656013661404d327d9bb570364@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270102T190000
+DTEND:20270102T200000
+SUMMARY:📘 Armonia jazz: S12 ii-V-I Do/Fa/Sib a caso + registrazione
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:a8990154b0ccdfc82a131bc2573e17f51b7522b6@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270104T190000
+DTEND:20270104T200000
+SUMMARY:📘 Armonia jazz: S13 ii-V-I in Mib\, Sol\, Re
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf06a54dbd706054bd92ebd0a2d13e975377430@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270107T190000
+DTEND:20270107T200000
+SUMMARY:📘 Armonia jazz: S14 Blues jazz in Fa (versione semplice)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8dcc34c07229bdad67b92d3fd49c591a04d3e7@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270108T190000
+DTEND:20270108T200000
+SUMMARY:📘 Armonia jazz: S15 Blues jazz in Fa con iReal Pro\, 90 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:d307ec2c0b3bc74136d09a6b184280407e0be745@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270109T190000
+DTEND:20270109T200000
+SUMMARY:📘 Armonia jazz: S16 MINI-TEST 1 senza AI (poi ripassa gli errori
+ )
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:ff47aebc97dd587176c71f6bd0fab515622818af@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270111T190000
+DTEND:20270111T200000
+SUMMARY:📘 Armonia jazz: S17 Blues jazz completo (Cm7-F7\, Bdim7\, D7)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:dc273268972630f99e9ad6b69a0ad13b7aebf75c@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270113T190000
+DTEND:20270113T200000
+SUMMARY:📘 Armonia jazz: S18 Arpeggi di F7 e Bb7
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:944ddbdf5f7d71dcd676817184d96e87b63e7f11@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270115T190000
+DTEND:20270115T200000
+SUMMARY:📘 Armonia jazz: S19 Solo: pentatonica + atterraggio sulla 3ª
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:0ad0605a1532c56226794d33cb650955ff7d936f@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270116T190000
+DTEND:20270116T200000
+SUMMARY:📘 Armonia jazz: S20 Lettura 15' + blues jazz 3 chorus registrato
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:05665ca5c62bffa566601e686f0152e165b5e1cb@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270118T190000
+DTEND:20270118T200000
+SUMMARY:📘 Armonia jazz: S21 ii-V-i minore: costruzione e sensibile
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:166d798234dab479826011c452d46deea46e34bd@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270120T190000
+DTEND:20270120T200000
+SUMMARY:📘 Armonia jazz: S22 ii-V-i in Sol minore e Re minore
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:def8801395a909eedc63b5b36104000943bd1817@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270122T190000
+DTEND:20270122T200000
+SUMMARY:📘 Armonia jazz: S23 Orecchio: 4 qualità mescolate
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:28aad5b93c62176a9eede9cfd10cc276cf9493f9@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270123T190000
+DTEND:20270123T200000
+SUMMARY:📘 Armonia jazz: S24 Maggiore/minore in 6 tonalità + lettura
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:8925141375aa5ea3dfd71721529a8e5a421055fe@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270125T190000
+DTEND:20270125T200000
+SUMMARY:📘 Armonia jazz: S25 Autumn Leaves: analisi in gradi
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:259d91add15eb40cc36c758a83c00bf7f89f3a5c@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270127T190000
+DTEND:20270127T200000
+SUMMARY:📘 Armonia jazz: S26 Autumn Leaves: comping con shell 80 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f16ffe3228b24cbb539c99673a1a6ccb1e5aa2@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270129T190000
+DTEND:20270129T200000
+SUMMARY:📘 Armonia jazz: S27 Autumn Leaves: linee di guide tones
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:5a9d94c7a2873fd97ed6e1efeb3f5498f4a381de@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270130T190000
+DTEND:20270130T200000
+SUMMARY:📘 Armonia jazz: S28 MINI-TEST 2 senza AI + chorus registrato
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:5455aa18a14dda61cecbf749f0d2f09efd5c722f@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270201T190000
+DTEND:20270201T200000
+SUMMARY:📘 Armonia jazz: S29 Punti deboli dal registro
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:4512b18483f1c54e500d57fc8ca9c4eb443ab2a5@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270203T190000
+DTEND:20270203T200000
+SUMMARY:📘 Armonia jazz: S30 Simulazione esame a 90 bpm
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:c74d184604f6ae69f78c4a7095d1c2e3872615d6@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270205T190000
+DTEND:20270205T200000
+SUMMARY:📘 Armonia jazz: S31 Ritocchi + lettura 15'
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:1b4bc5e38b3e8ba28992432a1494054aa3567f05@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270206T190000
+DTEND:20270206T200000
+SUMMARY:📘 Armonia jazz: S32 BOSS FIGHT L2 senza AI
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:142ffaacc9986962a76e3d96f0dbc2f9f4c22c53@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261215T190000
+DTEND:20261215T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S1 Formule maj7/7/m7 + note corde 6-5
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S1 Formule maj7/7/m7 + no
+ te corde 6-5 (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:f7f7696a92710c2be721cf29dd595534ec5a04f2@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261217T190000
+DTEND:20261217T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S1 Formule maj7/7/m7 + note corde 6-5\, 
+ S2 Shell con fondamentale sulla 6ª
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S1 Formule maj7/7/m7 + no
+ te corde 6-5 (ripasso #2)\; S2 Shell con fondamentale sulla 6ª (ripasso #
+ 1)
+END:VEVENT
+BEGIN:VEVENT
+UID:978fdf6888b34f15d6ba67ee6797268eec7d146a@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261219T185600
+DTEND:20261219T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S2 Shell con fondamentale sulla 6ª\, S3
+  Shell con fondamentale sulla 5ª
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S2 Shell con fondamentale
+  sulla 6ª (ripasso #2)\; S3 Shell con fondamentale sulla 5ª (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:b4fdf6105442770f60faf9d81a11bb5d116bd6a1@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261220T190000
+DTEND:20261220T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S4 Blues in La con shell + registrazione
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S4 Blues in La con shell 
+ + registrazione (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:2fe3c7bc147cb909ddb191edbb73761a719df7f2@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261221T185600
+DTEND:20261221T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S1 Formule maj7/7/m7 + note corde 6-5\, 
+ S3 Shell con fondamentale sulla 5ª
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S1 Formule maj7/7/m7 + no
+ te corde 6-5 (ripasso #3)\; S3 Shell con fondamentale sulla 5ª (ripasso #
+ 2)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261222T185600
+DTEND:20261222T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S4 Blues in La con shell + registrazione
+ \, S5 m7b5 e sigle dei lead sheet
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S4 Blues in La con shell 
+ + registrazione (ripasso #2)\; S5 m7b5 e sigle dei lead sheet (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c556736540b9f50d3fe84a14bd22f58820d4fd@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261223T185600
+DTEND:20261223T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S2 Shell con fondamentale sulla 6ª\, S6
+  Scala di Do armonizzata
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S2 Shell con fondamentale
+  sulla 6ª (ripasso #3)\; S6 Scala di Do armonizzata (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:4f19d1ae3b8266dd4d0b5e1ed2613fd74d771017@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261227T185000
+DTEND:20261227T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S3 Shell con fondamentale sulla 5ª\, S4
+  Blues in La con shell + registrazione\, S5 m7b5 e sigle dei lead sheet +2
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S3 Shell con fondamentale
+  sulla 5ª (ripasso #3)\; S4 Blues in La con shell + registrazione (ripass
+ o #3)\; S5 m7b5 e sigle dei lead sheet (ripasso #2)\; S6 Scala di Do armon
+ izzata (ripasso #2)\; S7 Scala di Fa armonizzata + numeri romani (ripasso 
+ #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:1c91efdc8f0d2d597bbfb2d2e563a3ec87d28380@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261228T185200
+DTEND:20261228T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S1 Formule maj7/7/m7 + note corde 6-5\, 
+ S5 m7b5 e sigle dei lead sheet\, S7 Scala di Fa armonizzata + numeri roman
+ i +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S1 Formule maj7/7/m7 + no
+ te corde 6-5 (ripasso #4)\; S5 m7b5 e sigle dei lead sheet (ripasso #3)\; 
+ S7 Scala di Fa armonizzata + numeri romani (ripasso #2)\; S8 Orecchio maj7
+ /7/m7 + ripasso misto (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16f33b6d8abc5958f73fb5e63c650dc4f595e@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261229T185600
+DTEND:20261229T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S6 Scala di Do armonizzata\, S9 ii-V-I i
+ n Do: guide tones
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S6 Scala di Do armonizzat
+ a (ripasso #3)\; S9 ii-V-I in Do: guide tones (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:e03c5ce775dc4231f07e02110add8e9f38d8a59c@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20261230T185200
+DTEND:20261230T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S2 Shell con fondamentale sulla 6ª\, S7
+  Scala di Fa armonizzata + numeri romani\, S8 Orecchio maj7/7/m7 + ripasso
+  misto +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S2 Shell con fondamentale
+  sulla 6ª (ripasso #4)\; S7 Scala di Fa armonizzata + numeri romani (ripa
+ sso #3)\; S8 Orecchio maj7/7/m7 + ripasso misto (ripasso #2)\; S10 ii-V-I 
+ in Fa e Sib (schemi A e B) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:76fac4fcf102e068086446169bca41cf13ed7f8e@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270102T185000
+DTEND:20270102T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S3 Shell con fondamentale sulla 5ª\, S4
+  Blues in La con shell + registrazione\, S9 ii-V-I in Do: guide tones +2
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S3 Shell con fondamentale
+  sulla 5ª (ripasso #4)\; S4 Blues in La con shell + registrazione (ripass
+ o #4)\; S9 ii-V-I in Do: guide tones (ripasso #2)\; S10 ii-V-I in Fa e Sib
+  (schemi A e B) (ripasso #2)\; S11 Swing: comping in quarti sul 2 e 4 (rip
+ asso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:610a2d302a763e2d8379c299908a8968e058c4bc@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270103T190000
+DTEND:20270103T190600
+SUMMARY:🔁 Ripasso Armonia jazz: S8 Orecchio maj7/7/m7 + ripasso misto\, 
+ S11 Swing: comping in quarti sul 2 e 4\, S12 ii-V-I Do/Fa/Sib a caso + reg
+ istrazione
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S8 Orecchio maj7/7/m7 + r
+ ipasso misto (ripasso #3)\; S11 Swing: comping in quarti sul 2 e 4 (ripass
+ o #2)\; S12 ii-V-I Do/Fa/Sib a caso + registrazione (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:fda9a5280f636e24ad4f4978e8a6c7cbc9ca641b@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270104T185600
+DTEND:20270104T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S5 m7b5 e sigle dei lead sheet\, S9 ii-V
+ -I in Do: guide tones
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S5 m7b5 e sigle dei lead 
+ sheet (ripasso #4)\; S9 ii-V-I in Do: guide tones (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1fdeca07a6aa2813bd2b0ca662604cd8ee740e@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270105T190000
+DTEND:20270105T190800
+SUMMARY:🔁 Ripasso Armonia jazz: S6 Scala di Do armonizzata\, S10 ii-V-I 
+ in Fa e Sib (schemi A e B)\, S12 ii-V-I Do/Fa/Sib a caso + registrazione +
+ 1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S6 Scala di Do armonizzat
+ a (ripasso #4)\; S10 ii-V-I in Fa e Sib (schemi A e B) (ripasso #3)\; S12 
+ ii-V-I Do/Fa/Sib a caso + registrazione (ripasso #2)\; S13 ii-V-I in Mib\,
+  Sol\, Re (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:38f5b1bb16befe33f9ed5648f43ac0dab5f4dc3e@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270107T185400
+DTEND:20270107T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S7 Scala di Fa armonizzata + numeri roma
+ ni\, S11 Swing: comping in quarti sul 2 e 4\, S13 ii-V-I in Mib\, Sol\, Re
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S7 Scala di Fa armonizzat
+ a + numeri romani (ripasso #4)\; S11 Swing: comping in quarti sul 2 e 4 (r
+ ipasso #3)\; S13 ii-V-I in Mib\, Sol\, Re (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ae60fd9469e8481d892d7795219ef80ba51f57@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270108T185800
+DTEND:20270108T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S14 Blues jazz in Fa (versione semplice)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S14 Blues jazz in Fa (ver
+ sione semplice) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:40481b31346dcb1aa1bf8f91a200f313c7c48672@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270109T185600
+DTEND:20270109T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S12 ii-V-I Do/Fa/Sib a caso + registrazi
+ one\, S15 Blues jazz in Fa con iReal Pro\, 90 bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S12 ii-V-I Do/Fa/Sib a ca
+ so + registrazione (ripasso #3)\; S15 Blues jazz in Fa con iReal Pro\, 90 
+ bpm (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:d295c8858a96cccf7d7aab7684c3e833d5f69345@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270110T190000
+DTEND:20270110T190600
+SUMMARY:🔁 Ripasso Armonia jazz: S8 Orecchio maj7/7/m7 + ripasso misto\, 
+ S14 Blues jazz in Fa (versione semplice)\, S16 MINI-TEST 1 senza AI (poi r
+ ipassa gli errori)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S8 Orecchio maj7/7/m7 + r
+ ipasso misto (ripasso #4)\; S14 Blues jazz in Fa (versione semplice) (ripa
+ sso #2)\; S16 MINI-TEST 1 senza AI (poi ripassa gli errori) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:dd735a6b60a87f3cc661335dc4d1ce18d6a64d90@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270111T185400
+DTEND:20270111T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S9 ii-V-I in Do: guide tones\, S13 ii-V-
+ I in Mib\, Sol\, Re\, S15 Blues jazz in Fa con iReal Pro\, 90 bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S9 ii-V-I in Do: guide to
+ nes (ripasso #4)\; S13 ii-V-I in Mib\, Sol\, Re (ripasso #3)\; S15 Blues j
+ azz in Fa con iReal Pro\, 90 bpm (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:02c84982efabe2b61cd02b6c8795b0903f48c40f@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270112T190000
+DTEND:20270112T190600
+SUMMARY:🔁 Ripasso Armonia jazz: S10 ii-V-I in Fa e Sib (schemi A e B)\, 
+ S16 MINI-TEST 1 senza AI (poi ripassa gli errori)\, S17 Blues jazz complet
+ o (Cm7-F7\, Bdim7\, D7)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S10 ii-V-I in Fa e Sib (s
+ chemi A e B) (ripasso #4)\; S16 MINI-TEST 1 senza AI (poi ripassa gli erro
+ ri) (ripasso #2)\; S17 Blues jazz completo (Cm7-F7\, Bdim7\, D7) (ripasso 
+ #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:3ddd426529e2f9a8841375f671ce70c10c9d49ba@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270113T185600
+DTEND:20270113T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S1 Formule maj7/7/m7 + note corde 6-5\, 
+ S11 Swing: comping in quarti sul 2 e 4
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S1 Formule maj7/7/m7 + no
+ te corde 6-5 (ripasso #5)\; S11 Swing: comping in quarti sul 2 e 4 (ripass
+ o #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:c151a4e65ecbcea4e6fd4aa8272e0c200eea5507@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270114T190000
+DTEND:20270114T190600
+SUMMARY:🔁 Ripasso Armonia jazz: S14 Blues jazz in Fa (versione semplice)
+ \, S17 Blues jazz completo (Cm7-F7\, Bdim7\, D7)\, S18 Arpeggi di F7 e Bb7
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S14 Blues jazz in Fa (ver
+ sione semplice) (ripasso #3)\; S17 Blues jazz completo (Cm7-F7\, Bdim7\, D
+ 7) (ripasso #2)\; S18 Arpeggi di F7 e Bb7 (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:0095719487609fb78915db4536ca2633ac1b6f53@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270115T185600
+DTEND:20270115T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S2 Shell con fondamentale sulla 6ª\, S1
+ 5 Blues jazz in Fa con iReal Pro\, 90 bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S2 Shell con fondamentale
+  sulla 6ª (ripasso #5)\; S15 Blues jazz in Fa con iReal Pro\, 90 bpm (rip
+ asso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:60dbb2cb75a5dec716c0b6c37a876ee28aee4809@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270116T185200
+DTEND:20270116T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S12 ii-V-I Do/Fa/Sib a caso + registrazi
+ one\, S16 MINI-TEST 1 senza AI (poi ripassa gli errori)\, S18 Arpeggi di F
+ 7 e Bb7 +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S12 ii-V-I Do/Fa/Sib a ca
+ so + registrazione (ripasso #4)\; S16 MINI-TEST 1 senza AI (poi ripassa gl
+ i errori) (ripasso #3)\; S18 Arpeggi di F7 e Bb7 (ripasso #2)\; S19 Solo: 
+ pentatonica + atterraggio sulla 3ª (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:73ce38eed2c5b51109d420c995eaaef8bde0bae8@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270117T190000
+DTEND:20270117T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S3 Shell con fondamentale sulla 5ª\, S2
+ 0 Lettura 15' + blues jazz 3 chorus registrato
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S3 Shell con fondamentale
+  sulla 5ª (ripasso #5)\; S20 Lettura 15' + blues jazz 3 chorus registrato
+  (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270118T185200
+DTEND:20270118T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S4 Blues in La con shell + registrazione
+ \, S13 ii-V-I in Mib\, Sol\, Re\, S17 Blues jazz completo (Cm7-F7\, Bdim7\
+ , D7) +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S4 Blues in La con shell 
+ + registrazione (ripasso #5)\; S13 ii-V-I in Mib\, Sol\, Re (ripasso #4)\;
+  S17 Blues jazz completo (Cm7-F7\, Bdim7\, D7) (ripasso #3)\; S19 Solo: pe
+ ntatonica + atterraggio sulla 3ª (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:fa309d5cc71458ae932b9a07084c899c3dfc7f79@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270119T190000
+DTEND:20270119T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S20 Lettura 15' + blues jazz 3 chorus re
+ gistrato\, S21 ii-V-i minore: costruzione e sensibile
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S20 Lettura 15' + blues j
+ azz 3 chorus registrato (ripasso #2)\; S21 ii-V-i minore: costruzione e se
+ nsibile (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:919f225874b4245bec090f0d9a729df1353ab45e@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270120T185600
+DTEND:20270120T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S5 m7b5 e sigle dei lead sheet\, S18 Arp
+ eggi di F7 e Bb7
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S5 m7b5 e sigle dei lead 
+ sheet (ripasso #5)\; S18 Arpeggi di F7 e Bb7 (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:99c9d1ca2c9aaeb4fe0e626a09543f532b20d13e@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270121T190000
+DTEND:20270121T190800
+SUMMARY:🔁 Ripasso Armonia jazz: S6 Scala di Do armonizzata\, S14 Blues j
+ azz in Fa (versione semplice)\, S21 ii-V-i minore: costruzione e sensibile
+  +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S6 Scala di Do armonizzat
+ a (ripasso #5)\; S14 Blues jazz in Fa (versione semplice) (ripasso #4)\; S
+ 21 ii-V-i minore: costruzione e sensibile (ripasso #2)\; S22 ii-V-i in Sol
+  minore e Re minore (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:210385c861159e12975206f8c7a44b0483aa1a00@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270122T185400
+DTEND:20270122T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S7 Scala di Fa armonizzata + numeri roma
+ ni\, S15 Blues jazz in Fa con iReal Pro\, 90 bpm\, S19 Solo: pentatonica +
+  atterraggio sulla 3ª
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S7 Scala di Fa armonizzat
+ a + numeri romani (ripasso #5)\; S15 Blues jazz in Fa con iReal Pro\, 90 b
+ pm (ripasso #4)\; S19 Solo: pentatonica + atterraggio sulla 3ª (ripasso #
+ 3)
+END:VEVENT
+BEGIN:VEVENT
+UID:8247b2102ce1020472f9390fd3b7635ed9f23c65@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270123T185200
+DTEND:20270123T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S16 MINI-TEST 1 senza AI (poi ripassa gl
+ i errori)\, S20 Lettura 15' + blues jazz 3 chorus registrato\, S22 ii-V-i 
+ in Sol minore e Re minore +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S16 MINI-TEST 1 senza AI 
+ (poi ripassa gli errori) (ripasso #4)\; S20 Lettura 15' + blues jazz 3 cho
+ rus registrato (ripasso #3)\; S22 ii-V-i in Sol minore e Re minore (ripass
+ o #2)\; S23 Orecchio: 4 qualità mescolate (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:8bba69015434c1f42fc4fcdba7be08ed46b31e31@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270124T190000
+DTEND:20270124T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S24 Maggiore/minore in 6 tonalità + let
+ tura
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S24 Maggiore/minore in 6 
+ tonalità + lettura (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:9dba175c7f3772ed584a12b56de69614675e23f4@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270125T185400
+DTEND:20270125T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S17 Blues jazz completo (Cm7-F7\, Bdim7\
+ , D7)\, S21 ii-V-i minore: costruzione e sensibile\, S23 Orecchio: 4 quali
+ tà mescolate
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S17 Blues jazz completo (
+ Cm7-F7\, Bdim7\, D7) (ripasso #4)\; S21 ii-V-i minore: costruzione e sensi
+ bile (ripasso #3)\; S23 Orecchio: 4 qualità mescolate (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8ca42405258274da8a4540da6cfd359cbb9fa5@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270126T190000
+DTEND:20270126T190600
+SUMMARY:🔁 Ripasso Armonia jazz: S8 Orecchio maj7/7/m7 + ripasso misto\, 
+ S24 Maggiore/minore in 6 tonalità + lettura\, S25 Autumn Leaves: analisi 
+ in gradi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S8 Orecchio maj7/7/m7 + r
+ ipasso misto (ripasso #5)\; S24 Maggiore/minore in 6 tonalità + lettura (
+ ripasso #2)\; S25 Autumn Leaves: analisi in gradi (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc82bc0bfcc0d40d9773ca420f8df35a71bca32@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270127T185400
+DTEND:20270127T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S9 ii-V-I in Do: guide tones\, S18 Arpeg
+ gi di F7 e Bb7\, S22 ii-V-i in Sol minore e Re minore
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S9 ii-V-I in Do: guide to
+ nes (ripasso #5)\; S18 Arpeggi di F7 e Bb7 (ripasso #4)\; S22 ii-V-i in So
+ l minore e Re minore (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7854a258c92260ba380e08312c250d5ca48144@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270128T190000
+DTEND:20270128T190600
+SUMMARY:🔁 Ripasso Armonia jazz: S10 ii-V-I in Fa e Sib (schemi A e B)\, 
+ S25 Autumn Leaves: analisi in gradi\, S26 Autumn Leaves: comping con shell
+  80 bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S10 ii-V-I in Fa e Sib (s
+ chemi A e B) (ripasso #5)\; S25 Autumn Leaves: analisi in gradi (ripasso #
+ 2)\; S26 Autumn Leaves: comping con shell 80 bpm (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:59c08e5c530b0c75804df900e2213c325a499477@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270129T185400
+DTEND:20270129T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S11 Swing: comping in quarti sul 2 e 4\,
+  S19 Solo: pentatonica + atterraggio sulla 3ª\, S23 Orecchio: 4 qualità 
+ mescolate
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S11 Swing: comping in qua
+ rti sul 2 e 4 (ripasso #5)\; S19 Solo: pentatonica + atterraggio sulla 3ª
+  (ripasso #4)\; S23 Orecchio: 4 qualità mescolate (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:39f1e9e49b116c311b436270056731932a44e8a0@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270130T185200
+DTEND:20270130T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S20 Lettura 15' + blues jazz 3 chorus re
+ gistrato\, S24 Maggiore/minore in 6 tonalità + lettura\, S26 Autumn Leave
+ s: comping con shell 80 bpm +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S20 Lettura 15' + blues j
+ azz 3 chorus registrato (ripasso #4)\; S24 Maggiore/minore in 6 tonalità 
+ + lettura (ripasso #3)\; S26 Autumn Leaves: comping con shell 80 bpm (ripa
+ sso #2)\; S27 Autumn Leaves: linee di guide tones (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f6e71727b4faa2adb78b6af5f801fe311caac9@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270131T190000
+DTEND:20270131T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S28 MINI-TEST 2 senza AI + chorus regist
+ rato
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S28 MINI-TEST 2 senza AI 
+ + chorus registrato (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:4472781ccad397fafd8a2f86fab2b945ae67070a@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270201T185200
+DTEND:20270201T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S12 ii-V-I Do/Fa/Sib a caso + registrazi
+ one\, S21 ii-V-i minore: costruzione e sensibile\, S25 Autumn Leaves: anal
+ isi in gradi +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S12 ii-V-I Do/Fa/Sib a ca
+ so + registrazione (ripasso #5)\; S21 ii-V-i minore: costruzione e sensibi
+ le (ripasso #4)\; S25 Autumn Leaves: analisi in gradi (ripasso #3)\; S27 A
+ utumn Leaves: linee di guide tones (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:82c83d6c7c62e0a21eb4155056fa93ef18e33236@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270202T190000
+DTEND:20270202T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S28 MINI-TEST 2 senza AI + chorus regist
+ rato\, S29 Punti deboli dal registro
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S28 MINI-TEST 2 senza AI 
+ + chorus registrato (ripasso #2)\; S29 Punti deboli dal registro (ripasso 
+ #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:001e4de50c5dcfe3396a693e5b587e08f1f8c506@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270203T185400
+DTEND:20270203T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S13 ii-V-I in Mib\, Sol\, Re\, S22 ii-V-
+ i in Sol minore e Re minore\, S26 Autumn Leaves: comping con shell 80 bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S13 ii-V-I in Mib\, Sol\,
+  Re (ripasso #5)\; S22 ii-V-i in Sol minore e Re minore (ripasso #4)\; S26
+  Autumn Leaves: comping con shell 80 bpm (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a191bc39b6475dae8207e21fbfa6e70d6d5fec2@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270204T190000
+DTEND:20270204T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S29 Punti deboli dal registro\, S30 Simu
+ lazione esame a 90 bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S29 Punti deboli dal regi
+ stro (ripasso #2)\; S30 Simulazione esame a 90 bpm (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:ee77037e95ef3596039dec29204b4f0c11ef19f8@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270205T185600
+DTEND:20270205T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S23 Orecchio: 4 qualità mescolate\, S27
+  Autumn Leaves: linee di guide tones
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S23 Orecchio: 4 qualità 
+ mescolate (ripasso #4)\; S27 Autumn Leaves: linee di guide tones (ripasso 
+ #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:5caaeea98cd900502f12979a63073e3134a211db@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270206T185000
+DTEND:20270206T190000
+SUMMARY:🔁 Ripasso Armonia jazz: S14 Blues jazz in Fa (versione semplice)
+ \, S24 Maggiore/minore in 6 tonalità + lettura\, S28 MINI-TEST 2 senza AI
+  + chorus registrato +2
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S14 Blues jazz in Fa (ver
+ sione semplice) (ripasso #5)\; S24 Maggiore/minore in 6 tonalità + lettur
+ a (ripasso #4)\; S28 MINI-TEST 2 senza AI + chorus registrato (ripasso #3)
+ \; S30 Simulazione esame a 90 bpm (ripasso #2)\; S31 Ritocchi + lettura 15
+ ' (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:0913f20bb755cb2ad04677eaa70bf3385ef911d4@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270207T190000
+DTEND:20270207T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S15 Blues jazz in Fa con iReal Pro\, 90 
+ bpm\, S32 BOSS FIGHT L2 senza AI
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S15 Blues jazz in Fa con 
+ iReal Pro\, 90 bpm (ripasso #5)\; S32 BOSS FIGHT L2 senza AI (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:c04acb2da3b6391b644b072f706644db273165f8@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270208T190000
+DTEND:20270208T190800
+SUMMARY:🔁 Ripasso Armonia jazz: S16 MINI-TEST 1 senza AI (poi ripassa gl
+ i errori)\, S25 Autumn Leaves: analisi in gradi\, S29 Punti deboli dal reg
+ istro +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S16 MINI-TEST 1 senza AI 
+ (poi ripassa gli errori) (ripasso #5)\; S25 Autumn Leaves: analisi in grad
+ i (ripasso #4)\; S29 Punti deboli dal registro (ripasso #3)\; S31 Ritocchi
+  + lettura 15' (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:19571d82becd2e1a9e5c26ffec241d88bbc17053@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270209T190000
+DTEND:20270209T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S32 BOSS FIGHT L2 senza AI
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S32 BOSS FIGHT L2 senza A
+ I (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:dc963d1cac233808b731b158204a8daaf53cc713@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270210T190000
+DTEND:20270210T190600
+SUMMARY:🔁 Ripasso Armonia jazz: S17 Blues jazz completo (Cm7-F7\, Bdim7\
+ , D7)\, S26 Autumn Leaves: comping con shell 80 bpm\, S30 Simulazione esam
+ e a 90 bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S17 Blues jazz completo (
+ Cm7-F7\, Bdim7\, D7) (ripasso #5)\; S26 Autumn Leaves: comping con shell 8
+ 0 bpm (ripasso #4)\; S30 Simulazione esame a 90 bpm (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:b293a7f8d109b1ff094488bf14fba42f76502c93@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270212T190000
+DTEND:20270212T190600
+SUMMARY:🔁 Ripasso Armonia jazz: S18 Arpeggi di F7 e Bb7\, S27 Autumn Lea
+ ves: linee di guide tones\, S31 Ritocchi + lettura 15'
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S18 Arpeggi di F7 e Bb7 (
+ ripasso #5)\; S27 Autumn Leaves: linee di guide tones (ripasso #4)\; S31 R
+ itocchi + lettura 15' (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:e81887189bea0b53e45b32f19eda6011bf536954@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270213T190000
+DTEND:20270213T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S28 MINI-TEST 2 senza AI + chorus regist
+ rato\, S32 BOSS FIGHT L2 senza AI
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S28 MINI-TEST 2 senza AI 
+ + chorus registrato (ripasso #4)\; S32 BOSS FIGHT L2 senza AI (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:39d1bee7f05a50c73c7e957fd3e94809501df541@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270214T190000
+DTEND:20270214T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S19 Solo: pentatonica + atterraggio sull
+ a 3ª
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S19 Solo: pentatonica + a
+ tterraggio sulla 3ª (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0319e0d4fa79f93d1532e6c10b722f417c9ee9@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270215T190000
+DTEND:20270215T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S20 Lettura 15' + blues jazz 3 chorus re
+ gistrato\, S29 Punti deboli dal registro
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S20 Lettura 15' + blues j
+ azz 3 chorus registrato (ripasso #5)\; S29 Punti deboli dal registro (ripa
+ sso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:f5b673028aac5c343c5954872148f686f88f0f36@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270217T190000
+DTEND:20270217T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S21 ii-V-i minore: costruzione e sensibi
+ le\, S30 Simulazione esame a 90 bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S21 ii-V-i minore: costru
+ zione e sensibile (ripasso #5)\; S30 Simulazione esame a 90 bpm (ripasso #
+ 4)
+END:VEVENT
+BEGIN:VEVENT
+UID:9f40940661715d4258a0529ccfd0a27f13c8ec88@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270219T190000
+DTEND:20270219T190400
+SUMMARY:🔁 Ripasso Armonia jazz: S22 ii-V-i in Sol minore e Re minore\, S
+ 31 Ritocchi + lettura 15'
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S22 ii-V-i in Sol minore 
+ e Re minore (ripasso #5)\; S31 Ritocchi + lettura 15' (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:849f5ea4f98ff667e8056a682341e08f6efec87a@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270220T190000
+DTEND:20270220T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S32 BOSS FIGHT L2 senza AI
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S32 BOSS FIGHT L2 senza A
+ I (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:89e63892aa5c302b8e9a67eaac613933a2628aad@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270221T190000
+DTEND:20270221T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S23 Orecchio: 4 qualità mescolate
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S23 Orecchio: 4 qualità 
+ mescolate (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:ae82b66b7959ecd4debb0058df39115c0839bdb2@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270222T190000
+DTEND:20270222T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S24 Maggiore/minore in 6 tonalità + let
+ tura
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S24 Maggiore/minore in 6 
+ tonalità + lettura (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:1b1cb433d47bb858fda9a7b42907518aa01d46cd@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270224T190000
+DTEND:20270224T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S25 Autumn Leaves: analisi in gradi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S25 Autumn Leaves: analis
+ i in gradi (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:633fed8f0e03711699b9616f4f8a5d7645cc6986@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270226T190000
+DTEND:20270226T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S26 Autumn Leaves: comping con shell 80 
+ bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S26 Autumn Leaves: compin
+ g con shell 80 bpm (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:c5f4546496e217b1e7aa51bf8fccbb6f7d7ba8eb@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270228T190000
+DTEND:20270228T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S27 Autumn Leaves: linee di guide tones
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S27 Autumn Leaves: linee 
+ di guide tones (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:e1206a6c54166a9d62a9bc28a92ed904640aec65@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270301T190000
+DTEND:20270301T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S28 MINI-TEST 2 senza AI + chorus regist
+ rato
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S28 MINI-TEST 2 senza AI 
+ + chorus registrato (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:a02f85e9a140cbb5fd43515387c7912afbb8b2de@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270303T190000
+DTEND:20270303T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S29 Punti deboli dal registro
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S29 Punti deboli dal regi
+ stro (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:32c5dc61ca57cb59f2bad3b845827145f20f0301@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270305T190000
+DTEND:20270305T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S30 Simulazione esame a 90 bpm
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S30 Simulazione esame a 9
+ 0 bpm (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:95ec4a2c3bd3b84e786f9eb84cb13b31522c35d6@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270307T190000
+DTEND:20270307T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S31 Ritocchi + lettura 15'
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S31 Ritocchi + lettura 15
+ ' (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:e4aa72aa006299b6f8d904973fbffd23df627027@five-levels
+DTSTAMP:20261209T190023Z
+DTSTART:20270308T190000
+DTEND:20270308T190200
+SUMMARY:🔁 Ripasso Armonia jazz: S32 BOSS FIGHT L2 senza AI
+DESCRIPTION:Prima a libro chiuso\, poi controlla. S32 BOSS FIGHT L2 senza A
+ I (ripasso #5)
+END:VEVENT
+END:VCALENDAR

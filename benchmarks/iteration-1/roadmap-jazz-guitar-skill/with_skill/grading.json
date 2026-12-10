@@ -1,0 +1,203 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in Italian",
+      "passed": true,
+      "evidence": "The whole of response.md is in Italian, from the opening 'In breve: in armonia jazz sei L1...' through the headings ('Profilo', 'Il tuo prossimo ponte', 'Primo passo oggi') and the copy-paste AI prompts, which are also in Italian. Small problem in the deliverables, not the reply: calendario_ripassi_armonia_jazz.md ('study & spaced-review schedule', 'Reviews (closed-book)') and the .ics event text ('Review ...', 'Loop: predict → learn...') are partly in English, because the skill's script writes them that way."
+    },
+    {
+      "text": "It states the learner's current level with evidence from the message and separates theory (knowing) from playing (doing)",
+      "passed": true,
+      "evidence": "The §0 Profilo table has three rows, each with a 'Su cosa mi baso' column that cites the message: 'Chitarra in generale, fare | L2 solido | accordi aperti e barrè, pentatonica, improvvisi sul blues, leggi le TAB'; 'Armonia jazz, sapere | L1'; 'Armonia jazz, fare | L1 → L2'. It calls the profile 'frastagliato' (jagged) and says it is an inference ('È un'ipotesi') to be checked with a 4-question test lampo."
+    },
+    {
+      "text": "It gives a 5-level map specific to jazz harmony on guitar",
+      "passed": true,
+      "evidence": "§1 has an L1–L5 table, 'Com'è, in armonia jazz / Sai fare / Compito tipico', and its content is specific to the domain. L2: shell voicings with the root on strings 6 and 5, II-V-I in all keys, comping a jazz blues in F at 120 bpm. L3: functional analysis, tritone substitution, drop 2/drop 3, 10–15 standards from a lead sheet. L4: reharmonisation, chord melody, transcribing Wes Montgomery, Jim Hall and Joe Pass. L5: a personal harmonic language. It adds an approximate mapping to Italian conservatory levels, labelled as approximate."
+    },
+    {
+      "text": "It names at least one jazz-specific threshold concept (e.g. ii-V-I functional harmony, guide tones, chord-scale relationship)",
+      "passed": true,
+      "evidence": "The 'Concetti soglia' section names three: a chord is a stack of intervals; 'Le note guida (3ª e 7ª) definiscono l'accordo'; 'Funzione: tensione → risoluzione (il II-V-I)', explained through the tritone resolving by semitones. It adds an analogy with its limit and a counter-example from the blues (F7 is 'casa'). The L2→L3 preview adds tonicisation, available tensions and voice leading."
+    },
+    {
+      "text": "It includes a knowledge checklist that flags prerequisites such as reading notation, fretboard notes or intervals",
+      "passed": true,
+      "evidence": "The checklist marks four items with 'PREREQUISITO': note names on strings 6 and 5 up to the 12th fret, letter names (C = Do...), intervals on the fretboard and by ear, and the major-scale formula. Reading notation appears as 'Seme per L3: leggere le note sul pentagramma' and again as 'PREREQUISITO: leggere lentamente una melodia da un lead sheet' in the L2→L3 bridge. The profile names the TAB-only constraint explicitly."
+    },
+    {
+      "text": "It recommends a spine resource plus supporting resources, each with how to use it and a time estimate",
+      "passed": true,
+      "evidence": "The spine is Jody Fisher, Beginning Jazz Guitar, with an explicit warning to buy the Standard Notation & TAB edition (00-14114/00-14120), not the notation-only 00-40641. Use: 'circa 10 pagine a settimana... ascolta l'audio, suonalo lento...'. Time: 'circa 2 delle tue 5 ore'. Capone is offered as an Italian alternative spine. Supporting resources with both use and time: Jens Larsen (search queries, pause and predict, about 30' a week), musictheory.net (10' twice a week), iReal Pro (every session, the 15' applicazione block), the listening list (15' a week, method 6), Anki (5' a day), and a monthly teacher. Weak spots, still a pass on substance: the jazzguitar.be lessons get only 'settimane 1–2', with no minutes; the Aebersold alternative and the Levine reference get no time estimate. One more caveat: 00-14114 is book-only, yet the usage line says 'ascolta l'audio'."
+    },
+    {
+      "text": "It includes a week-by-week or session plan consistent with about 5 hours per week, with spaced review",
+      "passed": true,
+      "evidence": "There is a 10-week table (topic, backing-track practice, ear/reading, check) built on 5 sessions × 60' = 5 h, and each session follows the template 5' cold review + 5' prediction + 25' new material + 15' application + 10' ear or reading = 60'. Spaced review: Anki/FSRS 5' a day, plus a .ics and a .md schedule with reviews at +1/+3/+7/+14/+30 days. Total time is stated as about 50 h ≈ 10 weeks × 5 h. A small inconsistency: the review calendar lists Mondays at 80–90 min, which the reply explains as the review being the 'ripasso a freddo' and the minutes being a rough estimate."
+    },
+    {
+      "text": "It includes a measurable exit test (e.g. specific progressions in N keys at a given tempo, comping a named standard)",
+      "passed": true,
+      "evidence": "The 6-part 'boss fight' has numeric thresholds: build 4 random chords, 4/4; identify 10 chords by ear, at least 8/10; major II-V-I in 6 random keys at 100 bpm, swing, metronome on 2 and 4, 3 times in a row; 3 choruses of jazz blues in F at 120 bpm without losing the form; analyse an unseen standard (Tune Up / Blue Bossa) at 80% or better. It is closed-book and AI-free, with a pass rule. The Autumn Leaves recording project and the week-5 checkpoint come on top of this."
+    },
+    {
+      "text": "It tells the learner how to use an AI tutor with an attempt-first rule or AI-free checkpoints",
+      "passed": true,
+      "evidence": "§4 rule 1: 'Prova sempre prima tu, poi chiedi'. Also: 'Checkpoint senza AI: a fine settimana 5 e settimana 10'. The exit test is 'senza appunti e senza AI'. The Socratic tutor prompt says 'Prima di spiegarmi qualcosa chiedimi di provare o di fare una previsione... Non fare il lavoro al posto mio'. There is a domain-specific warning to check every AI-generated TAB, and a note that AI cannot judge swing."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "§5 'Primo passo oggi (25 minuti)' gives four timed steps: predict what changes between F7 and Fmaj7 (5'), play the 6 shell shapes naming root, 3rd and 7th (10'), alternate F7 x-8-7-8-x-x and Bb7 6-x-6-7-x-x with the metronome at 60 on beats 2 and 4 (8'), then take the test lampo and log the result (2'). The voicings are correct. The section is buried near the end of a 5,500-word reply, and the opening TL;DR does not point to it."
+    },
+    {
+      "text": "All specifically named books, videos and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "I spot-checked 7 items with web search, and all are real and match the details given: (1) Fisher, Beginning Jazz Guitar, Alfred 00-14114: Standard Notation & TAB, 96 pp, $10.99; 00-40641 is the notation-only edition, as warned. (2) Phil Capone, Esplora la chitarra jazz: Volontè, 13 May 2021, ISBN 9788863888225, €30.38, 8 chapters × 2 pieces, from simple progressions to ii-V-I and turnarounds. (3) Garrison Fewell, Improvvisazione jazz per chitarra. Un approccio armonico: Volontè, April 2024. (4) Bret Willmott, Metodo completo di armonia, teoria e voicing per chitarra jazz: Volontè, ed. M. Chiaretti, ISBN 9788863888713. (5) Aebersold Vol. 3 for guitar, adapted by Corey Christiansen. (6) Keith Salley, 'Beyond Chord-Scale Theory', Journal of Music Theory Pedagogy vol. 21, 2007. (7) Fisher 00-40641 is notation-only. Well-known items I checked from my own knowledge: Levine, The Jazz Theory Book (Sher 1995); Goodrick, The Advancing Guitarist (1987); Leavitt, Modern Method Vol. 1 (Berklee); Randy Vincent, Drop 2 Book (Sher); Real Book Vol. 1, 6th ed.; Jens Larsen; all six albums and their years. Items the executor could not confirm are labelled: Capone's TAB ('controlla nell'anteprima'), the current availability of the Levine Italian edition, the Fisher table of contents, the listening-list editions, the 2027 Siena Jazz dates."
+    }
+  ],
+  "summary": {
+    "passed": 11,
+    "failed": 0,
+    "total": 11,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "output_chars": 114315,
+    "transcript_chars": 8324,
+    "note": "No metrics.json. The transcript is notes.md. The executor reports about 25 WebSearch queries and 2 blocked WebFetch attempts."
+  },
+  "timing": {
+    "executor_duration_seconds": 844.1,
+    "total_duration_seconds": 844.1,
+    "total_tokens": 269685
+  },
+  "claims": [
+    {
+      "claim": "Every TAB voicing (shells, figures A and B of the II-V-I, jazz blues in F, Autumn Leaves, test-lampo answers, today's F7/Bb7) contains the intended chord tones",
+      "type": "factual",
+      "verified": true,
+      "evidence": "I computed every fret position in standard tuning myself. All of them are correct. For example, Gm7 3-x-3-3 = G F Bb; C7 x-3-2-3 = C E Bb; Am7b5 5-x-5-5-4-x = A G C Eb; Ebmaj7 x-6-5-7 = Eb G D; Gm6 3-x-2-3 = G E Bb. The guide-tone annotations (Sib→Sib→La / Fa→Mi→Mi; Do→Si→Si / Fa→Fa→Mi) match."
+    },
+    {
+      "claim": "The F minor pentatonic contains none of the 3rds of F7, Bb7 and C7 (A, D, E)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "F Ab Bb C Eb does not contain A, D or E."
+    },
+    {
+      "claim": "Circle of fourths C F Bb Eb Ab Db Gb B E A D G; maj7→7→m7→m7b5 each changes one note (7th, 3rd, 5th)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Correct music theory."
+    },
+    {
+      "claim": "Fisher 00-14114 is 96 pages, about $11, Standard Notation & TAB; 00-40641 is notation-only",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Alfred and retailer listings found by web search: $10.99, 96 pp, 'Standard Notation & TAB'; Musician's Friend lists 00-40641 as standard notation only, with online audio."
+    },
+    {
+      "claim": "The spine comes as 'libro + audio' and the user should 'ascolta l'audio'",
+      "type": "quality",
+      "verified": false,
+      "evidence": "The recommended $11 item 00-14114 is 'solo libro'. Audio comes only with 00-14120 (CD). The reply does give both codes, but the header 'libro + audio' and the usage line assume audio the cheaper edition lacks."
+    },
+    {
+      "claim": "Capone, Esplora la chitarra jazz: Volontè 2021, about €30, 8 chapters × 2 pieces, audio download",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Bazzacco and Birdland listings: 13 May 2021, €30.38, 8 chapters each analysing 2 pieces, audio download."
+    },
+    {
+      "claim": "Fewell, Italian edition Volontè 2024",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Hebu (Volontè VOL MB895) and Bazzacco: 10 April 2024, ed. M. Chiaretti."
+    },
+    {
+      "claim": "Keith Salley criticises chord-scale theory in the Journal of Music Theory Pedagogy",
+      "type": "factual",
+      "verified": true,
+      "evidence": "'Beyond Chord-Scale Theory: Realizing a Species Approach to Jazz Improvisation', JMTP vol. 21 (2007)."
+    },
+    {
+      "claim": "There is a guitar edition of Aebersold Vol. 3 by Corey Christiansen",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Alfred, jazzbooks.com and Sheet Music Plus listings: 'Volume 3: The ii-V7-I Progression for Guitar', adapted by Corey Christiansen, standard notation + TAB."
+    },
+    {
+      "claim": "Listening list: Midnight Blue (1963), The Atomic Mr. Basie (1958, Freddie Green), Smokin' at the Half Note (1965), Somethin' Else (1958, contains Autumn Leaves), Undercurrent (1962), Virtuoso (1973)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Correct from general knowledge. Virtuoso was recorded in 1973 and released in 1974, which is a minor point."
+    },
+    {
+      "claim": "Gemini Notebook was formerly called NotebookLM; iReal Pro costs about $22 on the US App Store; Siena Jazz 2026 ran 21 July–7 August",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Not checked: my search budget was used up. The executor says these came from the skill's catalogue or from web search; I cannot confirm them independently."
+    },
+    {
+      "claim": "Anki deck: 53 cards, tagged by level",
+      "type": "process",
+      "verified": true,
+      "evidence": "anki_armonia_jazz_L1-L2.txt has valid Anki headers (#separator:tab, #html:true, #notetype:Basic, #deck:Armonia jazz chitarra::L1-L2, #tags column:3) and 53 rows, all with exactly 3 tab-separated fields. Tags are level::L1 ×1 and level::L2 ×52. There are no stray < > & characters despite html:true. The flashcard .md has the same 53 cards."
+    },
+    {
+      "claim": ".ics with 10 Monday sessions, Friday checkpoint and boss fight, reviews at +1/+3/+7/+14/+30, starting Mon 14 Dec 2026 at 19:00",
+      "type": "process",
+      "verified": true,
+      "evidence": "Valid iCalendar: VERSION 2.0, PRODID, CRLF line endings, lines folded to at most 75 octets with no broken UTF-8, and all 61 VEVENTs have UID, DTSTAMP, DTSTART and SUMMARY. That is 12 study events plus 49 merged review days. DTSTART is 20261214T190000 (floating time). The checkpoint is on 2027-01-15 (Fri) and the boss fight on 2027-02-19 (Fri). The emoji in SUMMARY lines and the English descriptions are cosmetic."
+    },
+    {
+      "claim": "Executor checked voicings with a Python script and ran check_links.py (all 5 URLs PROXY-blocked)",
+      "type": "process",
+      "verified": true,
+      "evidence": "There is no transcript of the script run, only notes.md, but my own recomputation confirms every voicing. The link-check result cannot be verified, and the reply does not claim the links are live."
+    },
+    {
+      "claim": "Studies from 2025–2026 agree that AI helps when it makes you think and harms when it does the work for you",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Plausible and consistent with known research (for example, studies of unguarded GenAI use in tutoring), but the reply cites no specific study, so I cannot verify it as stated."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "The placement is inferred, not tested; a test lampo plus a skip-to-week-4 rule covers this",
+      "Not verified: whether Capone has TAB, the Fisher table of contents, and current availability of the Levine Italian edition",
+      "The mapping to Italian conservatory levels is the executor's own approximation"
+    ],
+    "needs_review": [
+      "Reply length: about 5,500 words, the full plan repeated in chat and in a file (the executor flagged this itself)",
+      "The spine's recommended item 00-14114 is book-only, but the usage line assumes audio"
+    ],
+    "workarounds": [
+      "The web-search budget ran out mid-task, and WebFetch to jazzguitar.be and fundamental-changes.com was blocked",
+      "Used text marker 'PREREQUISITO' instead of the ⚠ emoji",
+      "The .ics carries emoji and English text from the skill's review_schedule.py, left unmodified"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "It includes a week-by-week or session plan consistent with about 5 hours per week, with spaced review",
+        "reason": "This passes on the presence of a schedule. Neither this nor any other assertion checks that the TAB or chord content is musically correct. Here every voicing was right, which I checked by hand, but a plan with wrong fret numbers would pass all 11 assertions. Add an assertion that the named voicings and progressions are correct, for example by spot-checking 3 TAB chords."
+      },
+      {
+        "assertion": "It recommends a spine resource plus supporting resources, each with how to use it and a time estimate",
+        "reason": "'Each' is hard to apply to a curated list with alternatives and reference items. Consider requiring how-to and time for the spine and at least 2 supporting resources, and separately checking that the spine fits the learner's stated constraint (here: TAB, not notation). The reply got that constraint right by warning against the notation-only edition, and this is the most discriminating part of resource choice for this prompt."
+      },
+      {
+        "reason": "No assertion covers length or chat usability, or whether deliverable files are localized. This reply is about 5,500 words (33.7k characters) and pastes the full file into chat. The calendar .md and .ics are partly in English for an Italian user. Consider 'the chat reply leads with a short summary and the first step, and stays under N words or defers detail to the attached file' and 'deliverables are in the user's language'."
+      },
+      {
+        "assertion": "It gives a concrete first step for today",
+        "reason": "Consider requiring that the first step be reachable early in the reply (in the TL;DR or the first screen). Here it is at §5, about 300 lines down."
+      }
+    ],
+    "overall": "All 11 assertions pass with real substance behind them: a correct domain-specific map, verified real resources that respect the TAB-only constraint, correct voicings, a measurable exit test, and valid Anki and .ics files. The assertions do not check musical correctness or reply length, so they would also pass weaker outputs. Usability: the structure is very good for a chat answer (a TL;DR first, clear numbered sections, tables, copy-paste prompts), but at about 5,500 words it is too long for chat and duplicates the attached roadmap file in full. A tighter reply (profile, 5-level table, bridge highlights, exit test and first step in about 1,000–1,500 words, with the full plan in the file) would serve the user better, and the 'Primo passo oggi' should appear near the top."
+  }
+}

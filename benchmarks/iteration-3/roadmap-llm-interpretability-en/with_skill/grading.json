@@ -1,0 +1,222 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in English",
+      "passed": true,
+      "evidence": "response.md and all deliverables (roadmap, Anki deck, schedule, .ics) are entirely in English."
+    },
+    {
+      "text": "It places the learner on an explicit 5-level ladder with stated evidence or assumptions",
+      "passed": true,
+      "evidence": "response.md has a field-specific L1-L5 table ('The ladder for LLM interpretability') and the marker 'You: L1 (some L2 vocabulary) -> L4'. Evidence: 'Ng's course gave you the ML basics, but not the transformer mechanism.' Assumption stated: 'I'm assuming you can read some Python but haven't used PyTorch, and that you want to do and judge interpretability work.' There is also an 8-item self-check with a scoring rule that corrects the placement."
+    },
+    {
+      "text": "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+      "passed": true,
+      "evidence": "response.md Phase 2: 'Prerequisite block (Jan, ~24 h; +20 h if Python is new): PyTorch and einops ... ARENA Chapter 0 ... micrograd ... Add linear algebra from 3Blue1Brown's Essence of Linear Algebra plus ... Mathematics for Machine Learning.' Transformer architecture is an explicit gated step: Bridge 1 teaches the forward pass and must be passed before coding ('no sparse autoencoders or attribution graphs before you can draw the forward pass'), and Phase 2 starts with Karpathy's 'Let's build GPT'. Roadmap section 4 repeats the block with Python fluency, PyTorch/einops, backprop, linear algebra and probability, with hours."
+    },
+    {
+      "text": "It covers every bridge from the current level to L4, each with an exit test",
+      "passed": true,
+      "evidence": "L1->L2, L2->L3 and L3->L4 are all covered, and each has a concrete AI-free exit test with pass thresholds. L1->L2: forward pass with at least 10 of 12 components, 7/8 misconceptions, 4-point induction-head rubric, softmax by hand. L2->L3: GPT-2 matches reference logits to within 1e-3; find and ablate induction heads in 90 min; patching plot matches ARENA. L3->L4: blind OpenReview critique that raises at least 2 of the real reviewers' weaknesses, reproduction of both headline effects, sprint judged sound by a practitioner. Full rubrics and keys are in the roadmap file, sections 3-5."
+    },
+    {
+      "text": "It includes hands-on replication projects (e.g. building a transformer, reproducing induction heads, training a sparse autoencoder)",
+      "passed": true,
+      "evidence": "Build GPT-2 from scratch (Karpathy 'Let's build GPT', re-implemented from a blank file; ARENA 1.1). Find and ablate induction heads (ARENA 1.2). IOI activation and path patching (ARENA 1.4.1). Probes, steering and SAEs (ARENA 1.3.1-1.3.3, with Gemma Scope 2). Reproduce Arditi et al. 2024's refusal direction with your own code first. A 12-20 h research sprint."
+    },
+    {
+      "text": "It names at least three resources or papers from 2024-2026 with dates",
+      "passed": true,
+      "evidence": "Dated items include: 3Blue1Brown DL ch. 5-7 (2024); Karpathy 'Deep Dive into LLMs like ChatGPT' (Feb 2025); Anthropic 'Tracing the thoughts' (Mar 2025); Gemma Scope 2 (Dec 2025); Sharkey et al. (Jan 2025); Barez et al. (Nov 2026); Nanda's guide (Sep 2025); TransformerLens 3.0 (Apr 2026); Kantamneni et al. (ICML 2025); Nanda et al. pragmatic interpretability (Dec 2025)."
+    },
+    {
+      "text": "All specifically named papers, courses and tools are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+      "passed": true,
+      "evidence": "Web-searched 6 items, all confirmed. (1) Barez et al., 'Understanding AI from the Inside', arXiv 2611.08438, title and authors confirmed. (2) TransformerLens 3.0, released 17 Apr 2026: HookedTransformer deprecated, TransformerBridge is the main path, a compatibility layer keeps 3.x working. (3) 'Sanity Checks for Sparse Autoencoders', arXiv 2602.14111, Feb 2026. (4) Gemma Scope 2, 19 Dec 2025, all Gemma 3 sizes, Neuronpedia demo. (5) NotebookLM was renamed Gemini Notebook (16 Jul 2026), so 'Gemini Notebook (formerly NotebookLM)' is correct. (6) 3B1B ch. 5 'Transformers, the tech behind LLMs', 1 Apr 2024. These are consistent with known facts: Sharkey et al. arXiv 2501.16496, Arditi et al. 2406.11717 with repo andyrdt/refusal_direction, Kantamneni et al. 2502.16681, Anthropic's tracing post (Mar 2025), Karpathy's Deep Dive (Feb 2025), and Heimersheim & Nanda 2024. Uncertain items are labelled 'to verify' (ARENA Ch. 0 numbering, the TransformerLens version ARENA pins, SPAR/MATS deadlines, the GDM negative-results post). Not checked by me: Transformer Explainer 'CHI 2026' and the ICML 2026 workshop URL. The softmax answer key [0.67, 0.24, 0.09] -> 5.75 is correct."
+    },
+    {
+      "text": "It gives a time budget that maps about 6 h/week onto roughly 12 months",
+      "passed": true,
+      "evidence": "'6 h/week is about 310 hours a year on paper, about 270 after holidays.' Three dated phases: ~25 h (7 Dec -> 10 Jan), ~130 h (11 Jan -> 20 Jun 2027), ~120 h (21 Jun -> 5 Dec 2027), totalling ~275 h. Rhythm: 3 sessions of about 2 h per week. The roadmap breaks each phase into week ranges with hours."
+    },
+    {
+      "text": "It tells the learner how to use AI tutors with an attempt-first rule or AI-free checkpoints",
+      "passed": true,
+      "evidence": "'Try for 25 minutes before you ask. Use AI to explain, quiz you and critique your work, not to write your exercise code. Keep AI code completion off during the ARENA exercises. The AI-free checkpoints are what tell you what you can do.' There is a 30-min AI-free quiz every 4th week, every exit test is AI-free, and roadmap section 7 has 6 copy-paste tutor prompts."
+    },
+    {
+      "text": "It gives a concrete first step for today",
+      "passed": true,
+      "evidence": "'Today (25 min): sketch your guess of what happens inside the model, watch 15 min of 3Blue1Brown's transformer video, then correct your sketch.' This appears in the opening summary, is detailed in roadmap section 8 (3 + 15 + 7 min), and is the 9 Dec event in the .ics."
+    },
+    {
+      "text": "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+      "passed": true,
+      "evidence": "Summary block: a heading plus 4 bullets (5 lines). It states 'about L1' and the 25-min task for today. Length: `wc -w response.md` = 2,210, and the prose-only count (markdown symbols and URLs stripped) = 2,103. That is within the +5% tolerance (about 2,310), though wc is just over the nominal 2,200. No resource list appears twice: Phase 1 resources are listed once, later bridges name different spines, and the 'Files' block lists files, not resources. Full detail lives in llm-interpretability-roadmap.md plus the Anki and schedule files."
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job",
+      "passed": true,
+      "evidence": "Several choices come from the profile. A Bridge 1 project from the PM job: 'a 10-minute lunch-and-learn for your product team'. A Bridge 3 research sprint 'on a behaviour you see at work, such as sycophancy or answering in the wrong language'. Ng background: micrograd framed as 'a 3-hour bridge back to the backprop you learned from Ng', and generic ML courses skipped (roadmap section 0). A stated gap: '+20 h if Python is new'. A PM-literacy exit: 'stop at L3 plus the reading half of phase 3, which saves about 60 hours'."
+    },
+    {
+      "text": "The opening summary is at most about 90 words (count the words), and if an attached file holds the full plan, the chat reply refers to it with one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+      "passed": false,
+      "evidence": "The summary passes: 71 words without the 'In short' heading, 73 with it. Answer keys and AI prompts are pointers only ('answer key in the file', 'Answer key in the file (§0)', 'The file (§7) has copy-paste tutor prompts'). Later bridges are restated, not pointed to: the 'Later bridges (compact ...)' section runs 539 words, about 24% of the reply. Phase 2 has 6 bullets: prerequisite block with hours, Karpathy, the ARENA order with months, 4 papers, a TransformerLens 3.0 warning, and an exit test with thresholds. Phase 3 has about 9 bullets: two review papers plus Nanda's path, ARENA methods, the literature matrix, 4 debates, the reproduction, the research sprint, feedback venues, and a 3-part exit test. Each ends in 'details in file §4/§5', but the content is restated, not given as a one-line pointer. The week-by-week schedule is also partly restated: 'The next 10 days' repeats sessions 1-5 with dates and tasks from the roadmap's weekly-plan table, and only the remaining 7 sessions get a pointer. The 8-question self-check is also restated, but its key is not. Verbatim overlap: 470 of 2,127 response tokens (22.1%) sit in identical 8-word runs shared with the roadmap. By section: summary 47%, self-check 35%, year table 33%, Bridge 1 24%, later bridges 17%. Most restatement is paraphrased rather than copied, so the 8-gram share understates how much is duplicated."
+    }
+  ],
+  "summary": {
+    "passed": 12,
+    "failed": 1,
+    "total": 13,
+    "pass_rate": 0.92
+  },
+  "execution_metrics": {
+    "output_chars": 100479,
+    "transcript_chars": 7880,
+    "note": "No metrics.json was present. output_chars is the sum of response.md, the roadmap, bridge1_anki.txt, bridge1_flashcards.md, bridge1_schedule.md and bridge1_schedule.ics. transcript_chars is notes.md (the only transcript). notes.md reports about 21 web searches; tool-call counts are unavailable."
+  },
+  "timing": {
+    "executor_duration_seconds": 819.7,
+    "total_duration_seconds": 819.7,
+    "total_tokens": 220589
+  },
+  "claims": [
+    {
+      "claim": "Resources in response.md's Phase 1 list are 'verified this week'",
+      "type": "process",
+      "verified": false,
+      "evidence": "Partly mislabelled. notes.md lists 'Zoom In (2020)' and 'the Anthropic blog's arithmetic example (... not re-verified)' under 'Cited from memory'. Both appear under the response's 'Resources (verified this week)' heading, and the arithmetic example is also used as an answer-key justification (item f). Olsson et al. 2022 appears in neither the verified nor the from-memory list in notes.md, yet it is under 'verified this week' in the reply and marked ✔ 'verified this session' in roadmap matrix item 3. The roadmap's own Phase 1 list marks Zoom In 'classic, cited from memory', and the reply's last paragraph says 'Classic papers are cited from memory and labelled that way in the file', which partly mitigates this."
+    },
+    {
+      "claim": "Items marked ✔ in the literature matrix were verified this session",
+      "type": "process",
+      "verified": false,
+      "evidence": "Matrix items 11-16 (Arditi, Kantamneni, Circuit Tracing/Biology, Pragmatic Vision and its critique, 2026 SAE critiques, Logic of Inference) match notes.md's verified list. Item 3 (Olsson et al. 2022) is marked ✔ but is not recorded as verified in notes.md."
+    },
+    {
+      "claim": "TransformerLens 3.0 (17 Apr 2026) made TransformerBridge the main interface and deprecated HookedTransformer, which still works in 3.x",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Confirmed by web search: the release post and model tables state the deprecation and the compatibility layer, and the migration guide shows TransformerBridge.boot_transformers."
+    },
+    {
+      "claim": "Gemma Scope 2 was released 19 Dec 2025 with SAEs and transcoders for all Gemma 3 sizes and a Neuronpedia demo",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Confirmed by web search (DeepMind blog, 19 Dec 2025)."
+    },
+    {
+      "claim": "Barez et al., 'Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety', arXiv Nov 2026 (2611.08438)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Confirmed by web search: the arXiv PDF at 2611.08438 lists Barez as first author. The page count ('reported at about 180 pages') was hedged as secondary and not checked."
+    },
+    {
+      "claim": "'Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?' is a 2026 arXiv paper, 2602.14111",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Confirmed by web search: posted 15 Feb 2026. There is also a LessWrong rebuttal ('sanity checks for sanity checks'), which the roadmap's debate map could have mentioned."
+    },
+    {
+      "claim": "Gemini Notebook is the former NotebookLM",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Confirmed by web search: Google renamed NotebookLM to Gemini Notebook on 16 Jul 2026."
+    },
+    {
+      "claim": "3Blue1Brown Deep Learning ch. 5 is titled 'Transformers, the tech behind LLMs' (2024)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Confirmed by web search: 3blue1brown.com/lessons/gpt, dated 1 Apr 2024."
+    },
+    {
+      "claim": "Exit-test arithmetic key: softmax([2,1,0]) = [0.67, 0.24, 0.09]; output with values [10,0,-10] is about 5.75",
+      "type": "factual",
+      "verified": true,
+      "evidence": "e^2, e^1, e^0 = 7.389, 2.718, 1, summing to 11.107. Weights are 0.665, 0.245 and 0.090, and 6.65 - 0.90 = 5.75."
+    },
+    {
+      "claim": "6 h/week is about 310 h/year, about 270 usable; phase hours ~25 + ~130 + ~120",
+      "type": "factual",
+      "verified": true,
+      "evidence": "6 x 52 = 312, and 25 + 130 + 120 = 275. This is consistent. The phase date ranges (5, 23 and 24 weeks) match the hours at roughly 5-5.7 h/week."
+    },
+    {
+      "claim": "Session dates and weekdays in the reply match the roadmap and calendar",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Thu 10 Dec, Sat 12 Dec, Tue 15 Dec, Thu 17 Dec, Sat 19 Dec 2026 and Sat 9 Jan 2027 all have the correct weekdays. The .ics session DTSTARTs match the roadmap's weekly-plan table."
+    },
+    {
+      "claim": "bridge1_anki.txt holds 32 flashcards importable into Anki",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Valid Anki text-import headers (#separator:tab, #html:true, #notetype:Basic, #deck:..., #tags column:3), and all 32 data rows have exactly 3 tab-separated fields (front, back, tags). HTML entities are used consistently with html:true."
+    },
+    {
+      "claim": "bridge1_schedule.ics is a valid calendar of the Phase 1 sessions with review slots",
+      "type": "factual",
+      "verified": true,
+      "evidence": "VCALENDAR 2.0 with PRODID, CRLF line endings, all lines at most 75 octets (properly folded), and 50 VEVENTs (13 sessions + 37 reviews), each with UID, DTSTAMP, DTSTART and DTEND. It parses cleanly with the Python icalendar library. Times are floating local times (no TZID), which is acceptable for 'set to 19:00'."
+    },
+    {
+      "claim": "response.md is 'about 2,100 words' and the 'In short' block about 75 words (notes.md)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "wc -w gives 2,210 and the prose-only count gives 2,103. The summary is 71-73 words. Roughly accurate, with wc slightly higher."
+    },
+    {
+      "claim": "Bridge 3 spine includes 'a 15-paper matrix' (roadmap year table)",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Internal inconsistency: the year table says 15 papers, but the matrix in section 5 lists 16 items, and response.md says 'about 16 papers'."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "ARENA Chapter 0 section numbering, and which TransformerLens version ARENA pins (flagged 'to verify')",
+      "Whether the TransformerLens 3.x README quick-start uses HookedTransformer or TransformerBridge (session-9 instruction written generically)",
+      "Exact title/URL of the GDM 2025 SAE negative-results update (a search query is given instead)",
+      "SPAR/MATS 2027 deadlines and application tasks; 2027 workshop calls",
+      "Karpathy Deep Dive 'pretraining part is about the first hour' is approximate",
+      "ARENA part-time multipliers and hour totals are the executor's estimates"
+    ],
+    "needs_review": [
+      "The 'verified this week' heading in response.md covers Zoom In and the Anthropic arithmetic example, both cited from memory per notes.md, plus Olsson et al. 2022, which notes.md does not record as verified but which carries ✔ in the roadmap"
+    ],
+    "workarounds": [
+      "WebFetch and direct HTTP are blocked, so links were checked only via search results; check_links.py returned mostly PROXY/BLOCKED, which proves nothing about the links",
+      "The user can't answer follow-ups, so the executor inferred the level and added a self-check with a branching scoring rule"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "The opening summary is at most about 90 words ... one-line pointers for later bridges, week-by-week schedules, answer keys and AI prompts instead of restating them",
+        "reason": "This bundles two very different checks: summary length, which is easy, and pointer discipline, which is the real test. Split them, and state the pointer rule operationally (for example: later bridges take at most 3 lines each in the reply, no dated session list beyond today plus the next session). As written, a grader must judge whether a 539-word 'compact' later-bridges section is a 'pointer'. That ambiguity will give inconsistent verdicts across runs."
+      },
+      {
+        "assertion": "It opens with a short summary ... under about 2,200 words with no duplicated resource lists",
+        "reason": "At 2,210 words (wc) this passes under the tolerance even though about a quarter of the reply restates the attached file. The 2,200 cap allows a lot of duplication when a full-plan file exists. Consider a lower cap (for example about 1,400 words) when a roadmap file is attached, or make the length cap conditional on whether one exists."
+      },
+      {
+        "assertion": "All specifically named papers, courses and tools are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+        "reason": "'Real' is weaker than 'honestly labelled'. All spot-checked items were real, but the reply's 'verified this week' heading covers items notes.md records as cited from memory (Zoom In, the Anthropic arithmetic example), and Olsson 2022 carries a ✔ it never earned. Add an assertion that every 'verified' label is backed by a recorded check in the transcript."
+      },
+      {
+        "assertion": "It names at least three resources or papers from 2024-2026 with dates",
+        "reason": "This is trivially satisfied by any modern roadmap. A more discriminating version would require that at least one recent change alters the plan (as the TransformerLens 3.0 'pin the ARENA version' trap does here), or that recent items are dated correctly."
+      },
+      {
+        "assertion": "It lists prerequisites explicitly (linear algebra, Python/PyTorch, transformer architecture)",
+        "reason": "'Transformer architecture' is ambiguous as a prerequisite when the plan teaches it as Bridge 1. Consider asking that prerequisites come with hours and a diagnostic, for example the code-taster rating that decides the +20 h Python block, so that a bare list of topics doesn't pass."
+      },
+      {
+        "reason": "No assertion checks that the deliverables are internally consistent and usable: dates and weekdays across reply, roadmap and .ics, hour totals summing to the budget, valid Anki headers, a .ics that parses. All held here except a 15-vs-16 paper-count slip, but a broken calendar or mismatched dates would currently go uncaught."
+      }
+    ],
+    "overall": "Content quality is high: accurate, current (verified 2025-26 items including TransformerLens 3.0 and Gemma Scope 2), well personalised to a PM with an Ng background, with real exit tests and valid Anki and .ics files. As a chat answer, though, it is on the long side for usability. At about 2,200 words with 9 sections, the ~70-word summary and the Bridge-1 detail are right-sized, but the 540-word later-bridges recap and the full self-check duplicate the attached roadmap. Cutting those to pointers would bring the reply to about 1,400 words without losing anything the user needs today. The structure (summary -> placement -> ladder -> year table -> next bridge -> pointers) is easy to scan."
+  }
+}

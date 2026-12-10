@@ -1,0 +1,18 @@
+{
+  "eval_name": "place-french-revolution-it",
+  "prompt": "Voglio diventare davvero bravo sulla Rivoluzione francese. L'ho fatta al liceo, ricordo la presa della Bastiglia, Robespierre e il Terrore, ma niente di più. A che livello sono e cosa devo fare per migliorare?",
+  "assertions": [
+    "The reply is written in Italian",
+    "It gives a provisional level (L1 or L2) with evidence from what the user said",
+    "It includes a compact placement mechanism: questions to the user or a self-check of 8 or fewer items whose scoring tells the user where to start",
+    "It provides a 5-level map specific to the French Revolution in which L4 involves historiography (e.g. classic/Marxist vs revisionist interpretations)",
+    "It names at least one history-specific threshold concept (e.g. sources as evidence, interpretation, contingency)",
+    "It includes at least one primary-source activity (e.g. Declaration of the Rights of Man, cahiers de doleances, Sieyes)",
+    "It recommends at least one real Italian-language resource, with how to use it",
+    "All specifically named books, lectures and courses are real (spot-check of at least 5), or uncertain ones are labelled as to verify",
+    "It includes an exit test for the next level",
+    "It gives a concrete first step for today",
+    "It opens with a short summary (about 6 lines or fewer) that states the learner's level and what to do first, and the chat reply (response.md only) is under about 2,200 words with no duplicated resource lists; longer detail may live in separate files",
+    "At least one concrete plan choice visibly derives from the user's stated profile (background, gaps, job, time or goal), going beyond restating the profile; for example a catch-up step for a stated gap, a skipped step for something already known, or a project drawn from their job"
+  ]
+}
