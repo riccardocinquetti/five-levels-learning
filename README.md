@@ -54,7 +54,7 @@ five-levels-learning/          la skill (è questa cartella che va installata)
 │   ├── tutoring.md            protocollo da tutor, prompt da copiare per qualsiasi IA
 │   └── examples.md            esempio completo per calibrare la qualità
 ├── assets/roadmap_template.md modello della roadmap
-├── scripts/                   Python 3.7+, solo libreria standard
+├── scripts/                   Python 3.10+, solo libreria standard
 │   ├── make_anki_deck.py      domande/risposte → mazzo Anki importabile, con tag per livello
 │   ├── review_schedule.py     piano di ripasso distanziato (.md + calendario .ics), --lang, --skip
 │   └── check_links.py         controlla gli URL di una roadmap

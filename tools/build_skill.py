@@ -2,9 +2,10 @@
 """Validate the skill and build dist/five-levels-learning.skill reproducibly.
 
 The .skill file is a zip of the skill folder (top-level folder included),
-without evals/, __pycache__/, *.pyc and .DS_Store. Entries are sorted and carry
-a fixed timestamp, so the same sources always give a byte-identical file and
-`--check` can tell whether the committed package is out of date.
+without evals/, __pycache__/, *.pyc and .DS_Store. Entries are sorted, carry
+a fixed timestamp and text files are stored with LF line endings, so the same
+sources always give a byte-identical file (on Windows too) and `--check` can
+tell whether the committed package is out of date.
 
 Usage:
   python tools/build_skill.py            # validate + rebuild dist/
@@ -32,6 +33,7 @@ EXCLUDE_FILES = {".DS_Store"}
 EXCLUDE_SUFFIXES = {".pyc"}
 ALLOWED_KEYS = {"name", "description", "license", "allowed-tools", "metadata", "compatibility"}
 FIXED_DATE = (1980, 1, 1, 0, 0, 0)
+TEXT_SUFFIXES = {".md", ".py", ".txt", ".json", ".yaml", ".yml", ".csv", ".tsv", ".html"}
 
 
 def parse_frontmatter(text: str) -> dict:
@@ -104,6 +106,12 @@ def files_to_pack(skill_dir: Path = SKILL_DIR) -> list[Path]:
     return sorted(p for p in skill_dir.rglob("*") if p.is_file() and included(p.relative_to(skill_dir)))
 
 
+def read_for_zip(path: Path) -> bytes:
+    """File bytes, with CRLF turned into LF for text files (Windows checkouts and editors)."""
+    data = path.read_bytes()
+    return data.replace(b"\r\n", b"\n") if path.suffix.lower() in TEXT_SUFFIXES else data
+
+
 def build_bytes(skill_dir: Path = SKILL_DIR) -> bytes:
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as zf:
@@ -112,7 +120,7 @@ def build_bytes(skill_dir: Path = SKILL_DIR) -> bytes:
             info = zipfile.ZipInfo(arc, date_time=FIXED_DATE)
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = (0o755 if path.suffix == ".py" else 0o644) << 16
-            zf.writestr(info, path.read_bytes())
+            zf.writestr(info, read_for_zip(path))
     return buf.getvalue()
 
 

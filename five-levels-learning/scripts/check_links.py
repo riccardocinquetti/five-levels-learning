@@ -99,6 +99,8 @@ def main(argv=None) -> int:
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--json", help="write a JSON report here")
     args = ap.parse_args(argv)
+    if hasattr(sys.stdout, "reconfigure"):  # URLs with non-Latin characters on a Windows code page
+        sys.stdout.reconfigure(errors="backslashreplace")
 
     urls = extract(args.files)
     if not urls:
@@ -109,7 +111,7 @@ def main(argv=None) -> int:
 
     order = {"BROKEN": 0, "PROXY": 1, "BLOCKED?": 2, "OK": 3}
     for r in sorted(results, key=lambda r: (order[r["result"]], r["url"])):
-        extra = f" → {r['final']}" if r.get("final") and r["final"] != r["url"] else ""
+        extra = f" -> {r['final']}" if r.get("final") and r["final"] != r["url"] else ""
         err = f"  ({r['error']})" if r.get("error") else ""
         print(f"{r['result']:9} {str(r.get('status') or '-'):>4}  {r['url']}{extra}{err}")
     counts = {k: sum(r["result"] == k for r in results) for k in order}

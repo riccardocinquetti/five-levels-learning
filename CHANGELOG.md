@@ -32,10 +32,12 @@ Prima versione pubblica.
 - `review_schedule.py`: su Windows il calendario raddoppiava i ritorni a capo (`\r\r\n`) e diventava non valido; ora scrive i byte direttamente.
 - `review_schedule.py`, `make_anki_deck.py`, `check_links.py`: accettano file con BOM UTF-8.
 - `check_links.py`: non tronca più gli URL con parentesi o apostrofi (per esempio quelli di Wikipedia).
-- `make_anki_deck.py`: un file Markdown che inizia con un link non viene più scambiato per JSON; i `<br>` nelle tabelle restano ritorni a capo.
+- `make_anki_deck.py`: un file Markdown che inizia con un link non viene più scambiato per JSON; i `<br>` nelle tabelle restano ritorni a capo; l'input da tastiera o da pipe (`-`) è letto come UTF-8 anche su Windows.
+- `check_links.py`: non va più in errore su Windows quando l'output è rediretto e un URL contiene caratteri non latini.
+- Pacchetto: i file di testo vengono archiviati con fine riga LF, quindi un checkout Windows produce lo stesso `.skill`.
 
 **Repository**
 - `tools/build_skill.py`: validazione e build riproducibile del pacchetto; `--check` verifica che `dist/` sia aggiornato.
-- `tests/`: 20 test con la sola libreria standard.
-- CI su Linux e Windows, Python 3.9 e 3.13.
+- `tests/`: 22 test con la sola libreria standard.
+- CI su Linux e Windows, con Python 3.10 e con l'ultima versione stabile; i test simulano anche un checkout con fine riga CRLF e una console Windows non UTF-8.
 - Un esempio per ogni modalità in `examples/`.

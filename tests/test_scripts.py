@@ -9,6 +9,7 @@ import contextlib
 import io
 import json
 import re
+import shutil
 import sys
 import tempfile
 import unittest
@@ -85,6 +86,10 @@ class AnkiDeckTests(unittest.TestCase):
             bom.write_bytes("\ufeffQ: uno\nA: due\n".encode("utf-8"))  # files saved by Windows editors
             self.assertEqual(quiet(make_anki_deck.main, [str(bom), "-o", str(Path(d, "b.txt"))]), 0)
             self.assertNotIn("\ufeff", Path(d, "b.txt").read_text(encoding="utf-8"))
+            stdin = io.TextIOWrapper(io.BytesIO("Q: Perché?\nA: Così\n".encode("utf-8")), encoding="cp1252")
+            with mock.patch.object(sys, "stdin", stdin):  # Windows: the console code page is not UTF-8
+                self.assertEqual(quiet(make_anki_deck.main, ["-", "-o", str(Path(d, "s.txt"))]), 0)
+            self.assertIn("Perché?\tCosì", Path(d, "s.txt").read_text(encoding="utf-8"))
             empty = Path(d, "e.md")
             empty.write_text("nothing here", encoding="utf-8")
             self.assertEqual(quiet(make_anki_deck.main, [str(empty)]), 1)
@@ -208,6 +213,17 @@ class CheckLinksTests(unittest.TestCase):
                 self.assertEqual(quiet(check_links.main, [str(p)]), 1)
 
 
+    def test_output_survives_a_windows_code_page(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d, "r.md")
+            p.write_text("https://ja.wikipedia.org/wiki/暗号", encoding="utf-8")
+            out = io.TextIOWrapper(io.BytesIO(), encoding="cp1252")
+            with self.fake([(200, "https://ja.wikipedia.org/wiki/暗号理論")]), contextlib.redirect_stdout(out):
+                self.assertEqual(check_links.main([str(p)]), 0)
+            out.flush()
+            self.assertIn(b"OK", out.buffer.getvalue())
+
+
 class SkillPackageTests(unittest.TestCase):
     def test_skill_is_valid(self):
         self.assertEqual(build_skill.validate(), [])
@@ -217,6 +233,16 @@ class SkillPackageTests(unittest.TestCase):
         self.assertIn("SKILL.md", names)
         self.assertFalse([n for n in names if n.startswith("evals/") or n.endswith(".pyc")])
         self.assertEqual(build_skill.build_bytes(), build_skill.build_bytes())
+
+    def test_crlf_checkout_builds_the_same_package(self):
+        with tempfile.TemporaryDirectory() as d:
+            copy = Path(d, SKILL.name)
+            shutil.copytree(SKILL, copy, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+            for f in copy.rglob("*"):
+                if f.is_file() and f.suffix in {".md", ".py"}:
+                    f.write_bytes(f.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n"))
+            self.assertEqual(build_skill.validate(copy), [])
+            self.assertEqual(build_skill.build_bytes(copy), build_skill.build_bytes())
 
     def test_committed_package_is_up_to_date(self):
         self.assertTrue(build_skill.DIST.exists(), "dist/ package missing")

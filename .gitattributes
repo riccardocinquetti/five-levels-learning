@@ -1,3 +1,6 @@
+# Text files are stored and checked out with LF on every OS (Windows included),
+# so the package built from a Windows checkout is identical to the committed one.
+* text=auto eol=lf
 # Calendar files must keep CRLF line endings (RFC 5545): never convert them.
 *.ics -text
 # Build output: binary, rebuilt by tools/build_skill.py.

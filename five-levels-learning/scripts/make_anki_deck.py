@@ -213,7 +213,7 @@ def main(argv=None) -> int:
     ap.add_argument("-o", "--output", help="output .txt path (default: <input>_anki.txt)")
     args = ap.parse_args(argv)
 
-    text = sys.stdin.read() if args.input == "-" else Path(args.input).read_text(encoding="utf-8-sig")
+    text = sys.stdin.buffer.read().decode("utf-8-sig") if args.input == "-" else Path(args.input).read_text(encoding="utf-8-sig")
     cards = parse(text)
     if not cards:
         print("No cards found. Check the input format (see --help).", file=sys.stderr)
