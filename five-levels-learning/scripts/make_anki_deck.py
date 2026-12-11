@@ -204,7 +204,18 @@ def build(cards: list[dict], deck: str, topic: str | None, default_level: str | 
     return "\n".join(out) + "\n"
 
 
+def safe_console() -> None:
+    """Print what the console cannot encode as \\uXXXX instead of crashing.
+
+    A redirected stdout on Windows uses the ANSI code page (e.g. cp1252), and
+    PYTHONIOENCODING / PYTHONUTF8 are ignored under `python -I`."""
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="backslashreplace")
+
+
 def main(argv=None) -> int:
+    safe_console()  # the output path may hold characters the code page lacks
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("input", help="cards file (json, md, tsv, csv, txt) or - for stdin")
     ap.add_argument("--deck", default="Five Levels", help="Anki deck name (use :: for subdecks)")

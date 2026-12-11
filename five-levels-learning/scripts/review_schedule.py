@@ -15,8 +15,9 @@ Usage:
       --time 18:30 --lang it --out-md schedule.md --out-ics schedule.ics
 
 --lang sets the language of every generated label (en, it, es, fr, de, pt).
---skip "2026-12-24,2026-12-25,2026-12-31,2027-01-01" moves generated sessions and
-reviews that fall on those dates (holidays, trips) to the next free day.
+--skip "2026-12-24,2026-12-25,2026-12-31,2027-01-01" keeps those dates (holidays,
+trips) free: study sessions, from --plan or generated, and reviews that fall on
+them move to the next day that is not skipped. Moved --plan sessions are listed.
 Use the learner's language so the files match the rest of the plan.
 """
 from __future__ import annotations
@@ -84,6 +85,7 @@ def bump(d: date, skip: set) -> date:
 
 def load_plan(args) -> list[dict]:
     sessions = []
+    skip = parse_skip(args.skip)
     if args.plan:
         p = Path(args.plan)
         text = p.read_text(encoding="utf-8-sig")
@@ -103,8 +105,11 @@ def load_plan(args) -> list[dict]:
                     "title": row[1].strip(),
                     "minutes": int(row[2]) if len(row) > 2 and row[2].strip() else args.study_minutes,
                 })
+        for s in sessions:  # a plan date on a skipped day moves like everything else
+            moved = bump(s["date"], skip)
+            if moved != s["date"]:
+                s["moved_from"], s["date"] = s["date"], moved
     elif args.start and args.titles:
-        skip = parse_skip(args.skip)
         d = bump(date.fromisoformat(args.start), skip)
         for title in (t.strip() for t in args.titles.split("|") if t.strip()):
             sessions.append({"date": d, "title": title, "minutes": args.study_minutes})
@@ -158,7 +163,18 @@ def event(uid: str, start: datetime, minutes: int, summary: str, description: st
     ]
 
 
+def safe_console() -> None:
+    """Print what the console cannot encode as \\uXXXX instead of crashing.
+
+    A redirected stdout on Windows uses the ANSI code page (e.g. cp1252), and
+    PYTHONIOENCODING / PYTHONUTF8 are ignored under `python -I`."""
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="backslashreplace")
+
+
 def main(argv=None) -> int:
+    safe_console()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--plan")
     ap.add_argument("--start")
@@ -169,7 +185,8 @@ def main(argv=None) -> int:
     ap.add_argument("--study-minutes", type=int, default=50)
     ap.add_argument("--review-minutes", type=int, default=10, help="minutes per reviewed session")
     ap.add_argument("--topic", default="Study")
-    ap.add_argument("--skip", help="comma-separated YYYY-MM-DD dates to keep free")
+    ap.add_argument("--skip", help="comma-separated YYYY-MM-DD dates to keep free; sessions "
+                                   "(--plan ones too) and reviews on them move to the next day")
     ap.add_argument("--lang", default="en", choices=sorted(L10N), help="language of the generated labels")
     ap.add_argument("--out-md", default="review_schedule.md")
     ap.add_argument("--out-ics", default="review_schedule.ics")
@@ -224,8 +241,12 @@ def main(argv=None) -> int:
     # bytes, not text mode: on Windows text mode would turn every \r\n into \r\r\n
     Path(args.out_ics).write_bytes(("\r\n".join(lines) + "\r\n").encode("utf-8"))
 
+    for s in sessions:
+        if "moved_from" in s:
+            print(f"Moved {s['title']!r}: {s['moved_from']} -> {s['date']} (--skip)")
+    # ASCII only in fixed text: titles and paths are covered by safe_console()
     print(f"{len(sessions)} study sessions, {sum(len(v) for v in reviews.values())} reviews on "
-          f"{len(reviews)} days → {args.out_md}, {args.out_ics}")
+          f"{len(reviews)} days -> {args.out_md}, {args.out_ics}")
     return 0
 
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## Non rilasciato
+
+**Correzioni**
+- `review_schedule.py`, `make_anki_deck.py`: su Windows, con l'output rediretto (code page cp1252), il messaggio finale andava in errore (`UnicodeEncodeError`, codice di uscita 1) per la freccia `→` o per un nome di file non latino, anche se i file erano già stati scritti. Ora i caratteri che la console non sa mostrare escono come `\uXXXX`; vale anche con `python -I`, dove `PYTHONIOENCODING` non ha effetto. `check_links.py` usa la stessa protezione, estesa a stderr.
+- `review_schedule.py`: `--skip` sposta anche le sessioni passate con `--plan` al primo giorno non saltato (prima si spostavano solo i ripassi); i ripassi partono dalla nuova data e le sessioni spostate sono elencate nell'output.
+
 ## 1.0.0 (2026-12-10)
 
 Prima versione pubblica.

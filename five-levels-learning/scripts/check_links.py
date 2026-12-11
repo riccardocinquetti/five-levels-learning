@@ -92,15 +92,24 @@ def check(url: str, timeout: float) -> dict:
     return last
 
 
+def safe_console() -> None:
+    """Print what the console cannot encode as \\uXXXX instead of crashing.
+
+    A redirected stdout on Windows uses the ANSI code page (e.g. cp1252), and
+    PYTHONIOENCODING / PYTHONUTF8 are ignored under `python -I`."""
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="backslashreplace")
+
+
 def main(argv=None) -> int:
+    safe_console()  # URLs with non-Latin characters on a Windows code page
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("files", nargs="+")
     ap.add_argument("--timeout", type=float, default=15)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--json", help="write a JSON report here")
     args = ap.parse_args(argv)
-    if hasattr(sys.stdout, "reconfigure"):  # URLs with non-Latin characters on a Windows code page
-        sys.stdout.reconfigure(errors="backslashreplace")
 
     urls = extract(args.files)
     if not urls:

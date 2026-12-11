@@ -8,8 +8,10 @@ from __future__ import annotations
 import contextlib
 import io
 import json
+import os
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -33,6 +35,20 @@ import review_schedule  # noqa: E402
 def quiet(fn, *args, **kwargs):
     with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
         return fn(*args, **kwargs)
+
+
+def run_on_cp1252(script: str, *args: str) -> subprocess.CompletedProcess:
+    """Run a script in a new process whose stdout is cp1252 with strict errors, as on
+    Windows when the output is redirected (the case `python -I` cannot fix with env vars)."""
+    env = {**os.environ, "PYTHONIOENCODING": "cp1252"}
+    env.pop("PYTHONUTF8", None)
+    return subprocess.run([sys.executable, str(SKILL / "scripts" / script), *args],
+                          capture_output=True, env=env, timeout=60)
+
+
+def escaped(text: str) -> str:
+    """How `errors="backslashreplace"` shows text on a cp1252 console."""
+    return text.encode("cp1252", "backslashreplace").decode("cp1252")
 
 
 class AnkiDeckTests(unittest.TestCase):
@@ -94,6 +110,16 @@ class AnkiDeckTests(unittest.TestCase):
             empty = Path(d, "e.md")
             empty.write_text("nothing here", encoding="utf-8")
             self.assertEqual(quiet(make_anki_deck.main, [str(empty)]), 1)
+
+    def test_cli_survives_a_cp1252_console(self):
+        # the file was written, then printing its non-Latin name crashed with exit code 1
+        with tempfile.TemporaryDirectory() as d:
+            src, out = Path(d, "c.md"), Path(d, "carte_暗号.txt")
+            src.write_text("Q: uno\nA: due\n", encoding="utf-8")
+            r = run_on_cp1252("make_anki_deck.py", str(src), "-o", str(out))
+            self.assertEqual(r.returncode, 0, r.stderr.decode("cp1252", "replace"))
+            self.assertTrue(out.is_file())
+            self.assertIn(escaped(out.name), r.stdout.decode("cp1252"))
 
 
 class ReviewScheduleTests(unittest.TestCase):
@@ -157,6 +183,36 @@ class ReviewScheduleTests(unittest.TestCase):
             args = ["--plan", str(plan), "--out-md", str(Path(d, "m.md")), "--out-ics", str(Path(d, "c.ics"))]
             self.assertEqual(quiet(review_schedule.main, args), 0)
             self.assertIn("| 2027-01-04 (Mon) | X | — | 30 |", Path(d, "m.md").read_text(encoding="utf-8"))
+
+    def test_skip_moves_plan_sessions_too(self):
+        # a --plan session on a skipped day used to stay there; only its reviews moved
+        with tempfile.TemporaryDirectory() as d:
+            plan, md, ics = Path(d, "p.csv"), Path(d, "m.md"), Path(d, "c.ics")
+            plan.write_text("date,title,minutes\n2026-12-23,Prima,40\n2026-12-26,Seconda,30\n", encoding="utf-8")
+            skip = {"2026-12-24", "2026-12-25", "2026-12-26"}
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                self.assertEqual(review_schedule.main(["--plan", str(plan), "--skip", ",".join(sorted(skip)),
+                                                       "--out-md", str(md), "--out-ics", str(ics)]), 0)
+            rows = {r[0][:10]: r for r in self.table(md.read_text(encoding="utf-8"))}
+            self.assertFalse(set(rows) & skip, "an event landed on a skipped day")
+            self.assertEqual(rows["2026-12-23"][1], "Prima")    # not on a skipped day: kept as given
+            self.assertEqual(rows["2026-12-27"][1], "Seconda")  # 26 is skipped: next free day
+            self.assertIn("Seconda (#1)", rows["2026-12-28"][2])  # reviews count from the new date
+            self.assertNotIn(b"DTSTART:20261226", ics.read_bytes())
+            self.assertIn("'Seconda': 2026-12-26 -> 2026-12-27", out.getvalue())
+
+    def test_summary_survives_a_cp1252_console(self):
+        # Windows, redirected stdout: the summary's arrow crashed the script (exit 1) after the files were written
+        with tempfile.TemporaryDirectory() as d:
+            md, ics = Path(d, "piano_暗号.md"), Path(d, "piano.ics")
+            r = run_on_cp1252("review_schedule.py", "--start", "2026-12-21", "--titles", "Perché|暗号",
+                              "--out-md", str(md), "--out-ics", str(ics))
+            self.assertEqual(r.returncode, 0, r.stderr.decode("cp1252", "replace"))
+            self.assertTrue(md.is_file() and ics.is_file())
+            out = r.stdout.decode("cp1252")
+            self.assertIn("2 study sessions", out)
+            self.assertIn(escaped(md.name), out)  # what cp1252 cannot show is escaped, not fatal
 
     def test_bump(self):
         skip = {date(2026, 12, 25), date(2026, 12, 26)}
