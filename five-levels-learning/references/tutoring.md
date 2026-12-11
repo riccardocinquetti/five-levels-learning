@@ -8,10 +8,13 @@ Contents
 5. The progress log
 6. Copy-paste prompts for any AI tutor
 7. The level exam ("boss fight")
+8. The study folder: every session a skill session
 
 ---
 
 ## 1. Session structure (25–50 minutes)
+
+In a study folder (§8), first read the progress log (§5) and the reviews due today, then open in 2–3 lines: the unit in progress, today's reviews, today's goal. Ask how much time there is.
 
 1. **Warm-up retrieval (3–5 min)**: 2–3 questions on *earlier* material, especially items due for review and past errors. Spacing and interleaving happen here.
 2. **Goal for the session**: one chunk, a single idea or skill. Say it in one sentence.
@@ -50,16 +53,29 @@ Rule: after **two genuine attempts**, go to rung 3 or 4. Endless Socratic questi
 
 ## 5. The progress log
 
-Maintain a compact log in the conversation, or in a file if the user works with files. Update it at the end of each session:
+The log is the memory between sessions: a new session knows only what the log says.
+
+- **Where.** With file tools, in a file in the study folder (§8), named in the learner's language. Without them, in the conversation; at the end of the session give it to the learner to paste at the start of the next chat.
+- **Read it at the start** of every session: the warm-up comes from "Shaky" and the reviews due, the goal from "Next session".
+- **Update it at the end**: one row per session, then "Mastered", "Shaky" and "Next session". The first row is the placement result.
+- **Change the level** ("Current") only after a passed exam, and record the exam in its table.
 
 ```
-## Learning log — {topic}
-Target: L{t} by {date} · Current: Knowing L{k} / Doing L{d}
-| Date | Chunk | Exit ticket | Errors / misconceptions | Next review |
+# Learning log: {topic}
+**Target:** L{t} by {date} · **Current:** Knowing L{k} / Doing L{d} ({evidence and date: placement test, exam})
+**Bridge in progress:** L{n} → L{n+1} · **Exam:** {date}
+
+## Sessions
+| Date | Unit and chunk | Exit ticket | Errors / misconceptions | Next review |
 |---|---|---|---|---|
-Mastered: …
-Shaky (review soon): …
-Next session: …
+
+**Mastered:** …
+**Shaky (review soon):** …
+**Next session:** …
+
+## Exams
+| Date | Exam | Score | Result | Notes |
+|---|---|---|---|---|
 ```
 
 ## 6. Copy-paste prompts for any AI tutor
@@ -98,3 +114,41 @@ Give the learner these prompts, adapted to their topic, level and spine resource
 4. Administer it one item at a time, with no hints and no notes or AI on the learner's side.
 5. Grade with evidence. Pass = ≥80% and no critical misconception.
 6. Report: the level achieved, the strengths, the gaps → the next bridge, or targeted remediation, then a retest within 1–2 weeks.
+
+In a study folder, prepare the whole exam **before** it starts, in `exams/bridge{n}/` (rubric, items, tests), and keep the rubric hidden until you have graded. Record the result in the log's "Exams" table (§5). On a pass, propose recalibrating the next bridge in the plan.
+
+## 8. The study folder: every session a skill session
+
+A roadmap only works if the sessions after it follow the protocol above. A plan that hands the practice to an outside course, or leaves each session to start from nothing, quietly drops the skill. So when you can write files and the learner will come back, ROADMAP sets up a folder where every later session is a TUTOR or EXAM session of this skill, and a fresh session picks up where the last one stopped.
+
+**When.** File tools are available and the plan runs longer than a couple of sessions. Put the folder where the learner keeps the plan; ask if that isn't clear. Without file tools, give the rules as a block to paste into a project's instructions or at the start of each chat, and keep the log in the chat (§5).
+
+**What goes in it** (names in the learner's language):
+
+| Item | What it holds | Who writes it |
+|---|---|---|
+| Rules file | the tutor's rules, filled in from `assets/study_rules_template.md`. `CLAUDE.md` in Claude Code, which reads it at the start of every session; in other tools, the place they read on their own (a Project's instructions, `AGENTS.md`, custom instructions) | the skill at setup; the learner may edit it |
+| Roadmap | the plan, with a short "How a session runs" section | the skill |
+| Progress log | the §5 template, first row = the placement result | the skill, at the end of every session |
+| `exercises/` | one folder per exercise (below) | the skill writes tasks and tests; the learner writes the solutions |
+| `exams/` | one folder per bridge exam, prepared in advance (§7) | the skill |
+| `cards/` | each session's flashcards as JSON, plus the Anki file from `scripts/make_anki_deck.py` | the skill |
+| Calendar | sessions and reviews from `scripts/review_schedule.py` | the skill |
+
+**The rules file** is short (about a page) and concrete. It tells every new session in the folder to: load this skill in TUTOR mode (EXAM only when asked) and read this file; read the log, the bridge in progress and the reviews due; run the session (§1–4) grounded in the spine's chapter for the unit; never do the learner's work; and close with the exit ticket, cards, log update and next dates. Fill in every placeholder of the template rather than writing vaguer rules of your own.
+
+**Exercises for programming topics.** For each exercise, *before* the learner writes any code, create `exercises/U{nn}_{unit}/ex{nn}_{name}/` with:
+- a **task file**: what to do, one example of input and output, the command that runs the tests;
+- a **test file** that imports from the solution file the learner will write (`test_solution.py` with pytest for Python; the language's usual test runner otherwise). Test behaviour, not one implementation: 3–6 tests, at least one edge case.
+
+Check the tests against a reference solution of your own that you never save in the folder, so a wrong test never fails a right answer. The learner writes the solution in their editor and runs the tests themselves; teach them to read the output. An exercise is done when the tests pass **and** the learner can explain their code. For other domains, use the domain's checkable practice instead: a problem file with an answer key you open only after the attempt, a source with questions, a recording checklist for a motor skill.
+
+**What the tutor never does in the folder.**
+- Write, complete, fix or reformat the learner's solution files or other work, or run edit tools on them. Point to the failing line and say why.
+- Show example code on the exercise itself. After two genuine attempts: a worked example on a *similar* problem (§2), then a new exercise to do alone. If the learner explicitly asks for the solution, give it with the reasoning, then a similar exercise.
+- Help on graded work of a course whose rules ban outside AI (`resources.md` §1). Send the learner to the course's own tools.
+- Change the level in the log without a passed exam.
+
+**Starting a session.** The roadmap tells the learner how: open a new session in the folder (a fresh session each time is cheaper and starts clean; the log carries the memory) and say "let's start the session" in their language. The rules file does the rest. Add one prompt from §6 for quick practice outside the folder, such as a quiz on the phone.
+
+**Setup checklist.** Rules file filled in · roadmap with "How a session runs" · log with the placement result as its first row · for programming, the first exercise with its tests, and installing the test runner as a step of the first session · calendar and first deck, if made · the roadmap's "first step today" is the first session in the folder.

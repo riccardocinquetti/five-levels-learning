@@ -23,6 +23,7 @@ Contents
    - Level: check the table of contents, syllabus or first minutes against the bridge's knowledge checklist.
    - Status: the course is still available, the channel is still active, the edition is current (fast fields).
    - Reputation: author credentials, reviews from expert communities, adoption in syllabi (Open Syllabus).
+   - AI rules, for any course or platform with graded work: read its academic-honesty policy, terms or FAQ on AI use. Some ban outside AI on their exercises. CS50's courses, for example, allow only CS50's own AI tools, such as the CS50 Duck, on their problem sets (https://cs50.harvard.edu/python/honesty/, checked December 2026). A plan made with this skill is carried out in TUTOR sessions, so such a course **cannot be the spine**. Say so in the plan, with the reason, and use the course for optional parallel lectures, or as an independent AI-free check done under its own rules.
 3. **Select** a small, complementary set (§3). Prefer the one excellent resource over three good ones.
 4. **Present** each item in this format:
    > **Title** — Author/Creator (year) · type · language · cost · link
@@ -46,6 +47,8 @@ Contents
 | **Reference** | Wikipedia, Treccani, Britannica | the standard reference text | specialist encyclopedias, handbooks | journals, proceedings |
 
 Aim for 3–6 items per bridge in total. More is clutter.
+
+**Prefer a text spine when the plan runs through the tutor.** A book, an open textbook or the official documentation can be quoted, uploaded and grounded on chapter by chapter, and the practice is made of exercises the tutor writes, so no course rule stands in the way. A course is a good spine only when its rules let the tutor help with its practice (§1); otherwise it becomes a supporting *explain* item or an external check.
 
 ## 4. Query templates
 

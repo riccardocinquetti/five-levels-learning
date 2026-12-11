@@ -285,6 +285,30 @@ class SkillPackageTests(unittest.TestCase):
     def test_skill_is_valid(self):
         self.assertEqual(build_skill.validate(), [])
 
+    def test_pointers_are_checked_in_every_packaged_file(self):
+        # references/ and assets/ point to other files too (tutoring.md → the rules template)
+        with tempfile.TemporaryDirectory() as d:
+            copy = Path(d, SKILL.name)
+            shutil.copytree(SKILL, copy, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+            with open(copy / "references" / "tutoring.md", "a", encoding="utf-8") as f:
+                f.write("\nSee `assets/missing_template.md`.\n")
+            with open(copy / "evals" / "README.md", "a", encoding="utf-8") as f:
+                f.write("\nNot packaged: `references/nowhere.md`.\n")
+            self.assertEqual(build_skill.validate(copy),
+                             ["references/tutoring.md points to a missing file: assets/missing_template.md"])
+
+    def test_study_rules_template_names_parts_of_the_log_template(self):
+        # the rules file tells the tutor which parts of the log to update: they must exist
+        tutoring = (SKILL / "references" / "tutoring.md").read_text(encoding="utf-8")
+        section = tutoring.split("## 5. The progress log", 1)[1].split("\n## 6.", 1)[0]
+        log = re.search(r"```\n(.*?)```", section, re.DOTALL).group(1)
+        parts = set(re.findall(r"\*\*([^*:(]+?)(?: \([^)]*\))?:\*\*", log))
+        parts |= set(re.findall(r"^## (.+)$", log, re.MULTILINE))
+        rules = (SKILL / "assets" / "study_rules_template.md").read_text(encoding="utf-8")
+        named = set(re.findall(r'"([A-Z][\w ]*)"', rules))
+        self.assertGreaterEqual(named, {"Mastered", "Shaky", "Next session", "Exams"})
+        self.assertLessEqual(named, parts, f"the rules template names parts the log lacks: {named - parts}")
+
     def test_package_contents_and_reproducibility(self):
         names = [p.relative_to(SKILL).as_posix() for p in build_skill.files_to_pack()]
         self.assertIn("SKILL.md", names)

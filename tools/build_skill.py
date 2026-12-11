@@ -88,9 +88,10 @@ def validate(skill_dir: Path = SKILL_DIR) -> list[str]:
     nested = [p for p in skill_dir.rglob("SKILL.md") if p != skill_md and included(p.relative_to(skill_dir))]
     if nested:
         problems.append(f"extra SKILL.md files: {nested}")
-    for ref in re.findall(r"`((?:references|scripts|assets)/[\w./-]+)`", skill_md.read_text(encoding="utf-8")):
-        if not (skill_dir / ref).exists():
-            problems.append(f"SKILL.md points to a missing file: {ref}")
+    for doc in (p for p in files_to_pack(skill_dir) if p.suffix == ".md"):
+        for ref in re.findall(r"`((?:references|scripts|assets)/[\w./-]+)`", doc.read_text(encoding="utf-8")):
+            if not (skill_dir / ref).exists():
+                problems.append(f"{doc.relative_to(skill_dir).as_posix()} points to a missing file: {ref}")
     return problems
 
 

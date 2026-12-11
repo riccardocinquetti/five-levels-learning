@@ -89,7 +89,7 @@ Contents
 - For skills: the standard repertoire and technique system (scales, forms, standard drills), executed at moderate speed with feedback.
 
 **How to acquire it.**
-- **One spine, finished end to end**: one standard textbook or one complete university course. Not ten half-finished ones. A spine gives sequencing and consistency.
+- **One spine, finished end to end**: one standard textbook or one complete university course. Not ten half-finished ones. A spine gives sequencing and consistency. A course is the spine only if its rules let the AI tutor help with its practice (`resources.md` §1).
 - **Use top-university syllabi as maps**: they show the canonical topic order and the textbooks people actually assign (Open Syllabus shows the most-assigned texts per field).
 - **Worked examples → completion problems → full problems** (fading). Novices learn more from studying solutions first, and less as they improve (expertise reversal). Fade the support on purpose.
 - **Self-explanation**: for each worked step, say *why* it is done.
