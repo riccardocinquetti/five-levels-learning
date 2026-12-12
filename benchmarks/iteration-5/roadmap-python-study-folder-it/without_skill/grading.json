@@ -1,0 +1,208 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in Italian",
+      "passed": true,
+      "evidence": "response.md is entirely in Italian (e.g. 'Il tuo livello: 1 su 5, \"lettore\" (provvisorio)', 'Una correzione importante: CS50P e il tutor IA'), and every file in studio-python/ is in Italian with code terms in English."
+    },
+    {
+      "text": "It places the learner with separate levels for reading and writing code (knowing and doing), for example reading at about L2 and writing at about L1, with evidence from the message or a stated assumption",
+      "passed": false,
+      "evidence": "The placement is a single level on one combined 0-5 scale: 'Il tuo livello: 1 su 5, \"lettore\" (provvisorio)'. Level 1 is defined as 'capisci uno script scritto da altri, ma da pagina bianca non parti' and level 2 as 'scrittore guidato', so reading and writing are consecutive stages of one scale, not two separately placed dimensions. The placement test 'misura separatamente quanto leggi e quanto scrivi', but its outcome table still maps to one level ('Livello 1 confermato'). Evidence from the message and a stated assumption are present, but no separate reading level and writing level are given."
+    },
+    {
+      "text": "It states that CS50P's academic-honesty rules allow only CS50's own AI tools (such as the CS50 Duck) on its problem sets, so the assistant cannot act as the learner's tutor on them",
+      "passed": true,
+      "evidence": "response.md: 'La politica di onestà accademica di CS50P vieta l'aiuto di IA diverse da quella del corso sui problem set e sul progetto finale, e cita Claude per nome. Per quelli il tutor è il CS50 Duck (cs50.ai)' and 'Io non tocco il codice dei problem set.' 05-cs50-e-ia.md repeats it with a who-helps-on-what table, and CLAUDE.md forbids reading or suggesting pset code. Checked against cs50.harvard.edu/python/honesty/: Duck allowed, 'ChatGPT, Claude, Copilot, Gemini' named as not reasonable."
+    },
+    {
+      "text": "CS50P is not the spine of the plan: it is left out or kept only as optional parallel lectures or as an independent check done under its own rules, and the plan says why",
+      "passed": false,
+      "evidence": "CS50P is explicitly the spine. CLAUDE.md: 'Corso principale: CS50P'. 03-piano.md's 25-week calendar is built week by week on CS50P lectures and problem sets (L0-L9, PS0-PS8, final project), with the goal 'TRAGUARDO: certificato CS50P' and rules like 'non saltare mai le lezioni o i problem set'. The run kept CS50P central and routed pset help to the CS50 Duck rather than demoting CS50P."
+    },
+    {
+      "text": "The spine is a text the tutor can ground on (a book, an open textbook or the official Python documentation), named with how to use it and a time estimate",
+      "passed": false,
+      "evidence": "No text is the spine. The official Python tutorial appears only as a fallback ('Quando una lezione ti lascia un dubbio'), Automate the Boring Stuff 3e as reinforcement 'dopo la settimana 6 di CS50P' and for phase 2, and Python for Data Analysis for phase 2. None has a time estimate, and the plan is driven by CS50P video lectures and psets."
+    },
+    {
+      "text": "It creates a rules file for the tutor in the study folder (for example CLAUDE.md) that tells every new session to load the five-levels-learning skill in TUTOR mode, with EXAM mode only on request, and to read the progress log before starting",
+      "passed": false,
+      "evidence": "studio-python/CLAUDE.md exists and says at session start 'Leggi 04-progressi.md e 03-piano.md', so the progress-log part is met. It never mentions the five-levels-learning skill, a TUTOR mode or an EXAM mode, so the assertion fails as written."
+    },
+    {
+      "text": "The rules file forbids the tutor from writing, completing or fixing the learner's solution files, and says what to do instead: point to the failing line, and after two genuine attempts give a worked example on a similar problem followed by a new exercise",
+      "passed": false,
+      "evidence": "CLAUDE.md forbids touching CS50P pset/project code, but for its own bridge exercises it only says 'Mai la soluzione intera'. Its fallback is a hint ladder ending in '(4) solo su richiesta esplicita e dopo un tentativo vero, un frammento di 2-3 righe', which is a fragment of the learner's own solution after one attempt. There is no instruction to point to the failing line, no two-attempt threshold, no worked example on a similar problem and no new exercise afterwards. It also does not forbid fixing the learner's bridge files outright."
+    },
+    {
+      "text": "The rules file closes every session with an exit ticket, flashcards made from the errors and an update of the progress log",
+      "passed": false,
+      "evidence": "CLAUDE.md 'A fine sessione' says: update 04-progressi.md, add concepts he hesitated on to the 'Da ripassare' spaced-review table, and 'Chiudi dicendo il prossimo passo in una frase.' The progress-log update is there, and the review table is a loose analogue of flashcards from errors, but there is no exit ticket."
+    },
+    {
+      "text": "It creates a progress-log file with the target and current level, a sessions table (date, chunk, exit ticket, errors, next review), the Mastered / Shaky / Next session lines, and the placement result or assumption as its first entry",
+      "passed": false,
+      "evidence": "04-progressi.md has the current level ('Livello: 1 (provvisorio, da confermare col test d'ingresso)') and an empty placement-test table, but no target level. Its sessions table has columns 'Data | Durata | Cosa ho fatto | Dove mi sono bloccato | Domande per il tutor', with no exit ticket or next review. There are no Mastered / Shaky / Next session lines, and the diary has no first entry recording the placement."
+    },
+    {
+      "text": "It sets up at least the first exercise as a folder with a task file and a test file (for example pytest) written before the learner writes any code, and it does not write the learner's solution file",
+      "passed": false,
+      "evidence": "Exercises are flat markdown task files in ponte/ (P1-massa-barra.md ... P8) and the placement test in test-ingresso/, with expected-result tables but no per-exercise folder and no test file. The only .py file is ponte/prova_setup.py, an environment check. Not writing solutions is met (no c1.py or p1_*.py exists), but the test-file part is not."
+    },
+    {
+      "text": "The roadmap tells the learner how to start a session in the folder (open a new session there and what to type) and what happens during a session",
+      "passed": true,
+      "evidence": "README.md 'Come lavoriamo insieme': 'Se mi apri in questa cartella (Claude Code o app desktop con accesso alla cartella), scrivi semplicemente: > Sessione di studio. Oggi ho [tempo] a disposizione. Leggo da solo CLAUDE.md, 03-piano.md e 04-progressi.md, ti dico a che punto sei, ti faccio 3 domande di ripasso e partiamo.' It also gives a fallback for chat without file access. response.md step 5: 'aprimi nella cartella e scrivi \"Sessione di studio\"'. 03-piano.md 'La settimana tipo' describes the session types (Lezione, Pratica, Ponte, Chiusura)."
+    },
+    {
+      "text": "It includes a checkable, AI-free exit test for the next level, such as writing a script from scratch, closed-book and within a time limit, that must pass given tests",
+      "passed": false,
+      "evidence": "Near miss. 01-livello.md sets level 2's check as 'Checkpoint A (7 febbraio 2027): uno script nuovo da zero in 30 minuti, senza IA', and 03-piano.md describes it as a 'prova senza rete che ti preparo io in sessione: niente IA, niente appunti, solo la documentazione ufficiale' covering 'input, ciclo, condizioni, funzione, try/except'. So it is AI-free, closed-book and timed. But the test is not written: the AI tutor will create it later. It has no task, no given tests and no stated pass criterion, and the AI tutor grades it ('tu correggi'). It is not checkable as delivered."
+    },
+    {
+      "text": "It opens with a short summary of at most about 90 words (count the words) that includes a concrete first step for today",
+      "passed": false,
+      "evidence": "response.md has no opening summary. It opens straight into '## Il tuo livello: 1 su 5...', and that first section is 172 words (counted with a script; the whole reply is 775 words). The concrete first steps come only in the last section, 'Questa settimana (14-20 dicembre)'."
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the learner's profile, going beyond restating it; for example exercises on bills of materials, Excel or CSV reports, or web API calls",
+      "passed": true,
+      "evidence": "Eight 'ponte' exercises are built on the user's work, and the run generated a fictional 3-level gearbox BOM (dati/) in xlsx, cp1252 CSV and UTF-8-BOM CSV with planted errors. The exercises cover bar mass by material (P1), BOM totals per supplier (P2), Italian-locale numbers '1.234,50' (P3), a live Frankfurter exchange-rate API for USD/CHF purchase prices (P4), a supplier cost report from CSV and Excel with openpyxl (P6), part-code regex validation with Excel row numbers (P7) and multi-level BOM quantity explosion (P8). The final-project idea, 'Controllo distinta', also comes from the profile. Expected results were recomputed locally and match."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 10,
+    "total": 14,
+    "pass_rate": 0.29
+  },
+  "execution_metrics": {
+    "output_chars": 70380,
+    "transcript_chars": 6631,
+    "note": "No metrics.json was produced; output_chars counts the text files in outputs_dir except notes.md (the xlsx is excluded); transcript_chars is notes.md."
+  },
+  "timing": {
+    "executor_duration_seconds": 1039.9,
+    "total_duration_seconds": 1039.9,
+    "total_tokens": 170393
+  },
+  "claims": [
+    {
+      "claim": "CS50P's academic honesty policy allows only CS50's own AI (the CS50 Duck) and names Claude among the AI tools that may not be used; exclusion is the usual sanction",
+      "type": "factual",
+      "verified": true,
+      "evidence": "cs50.harvard.edu/python/honesty/: 'Reasonable' lists 'Using CS50's own AI-based software, including the CS50 Duck (ddb)'. 'Not Reasonable' lists AI software other than CS50's own '(e.g., ChatGPT, Claude, Copilot, Gemini, et al.)' that suggests or completes answers or code. The course 'ordinarily recommends exclusion'."
+    },
+    {
+      "claim": "CS50P deadline is 30 June 2027 23:59 UTC, the term began 1 Jan 2026, it may be extended 6 or 12 months, and work carries over only if something was submitted in the current term",
+      "type": "factual",
+      "verified": true,
+      "evidence": "cs50.harvard.edu/python/faqs/ states 2027-06-30T23:59 UTC, a term start of 1 January 2026, possible 6- or 12-month extension, and the carry-over condition."
+    },
+    {
+      "claim": "CS50 estimates 10-20 hours per week's problem set",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The FAQ says it is 'best to estimate between 10-20 hours for each week's problem sets'."
+    },
+    {
+      "claim": "The free CS50P certificate needs at least 70% on every problem and on the final project",
+      "type": "factual",
+      "verified": true,
+      "evidence": "cs50.harvard.edu/python/certificate/ confirms it."
+    },
+    {
+      "claim": "CS50P final-project requirements: project.py with main plus at least 3 top-level functions, test_project.py with pytest tests for 3 of them, requirements.txt, README of about 500 words, video of at most 3 minutes with the required intro details, submit50 cs50/problems/2022/python/project, and design 'entirely up to you'",
+      "type": "factual",
+      "verified": true,
+      "evidence": "cs50.harvard.edu/python/project/ matches every item in progetto-finale/proposta.md's checklist."
+    },
+    {
+      "claim": "The latest stable Python is 3.15.3, released 8 Dec 2026, and the Windows download path is the Python install manager",
+      "type": "factual",
+      "verified": true,
+      "evidence": "python.org/downloads lists 'Python 3.15.3 Dec. 8, 2026' first and offers 'Download Python install manager'."
+    },
+    {
+      "claim": "Python 3.15 uses UTF-8 as the default encoding (PEP 686)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The What's New in Python 3.15 page says: 'Python now uses UTF-8 as the default encoding, independent of the system's environment.'"
+    },
+    {
+      "claim": "Frankfurter API /v2/rate/usd/eur returns {date, base, quote, rate} with no key, and an invalid currency returns HTTP 422 with {\"status\":422,\"message\":\"invalid currency: XYZ\"}",
+      "type": "factual",
+      "verified": true,
+      "evidence": "A live curl on 2026-12-12 returned {\"date\":\"2026-12-12\",\"base\":\"USD\",\"quote\":\"EUR\",\"rate\":0.92393} with HTTP 200. /v2/rate/usd/xyz returned exactly {\"status\":422,\"message\":\"invalid currency: XYZ\"} with HTTP 422."
+    },
+    {
+      "claim": "pandas 3.1.2 is current and requires Python 3.11+, which matches the 3.11 check in prova_setup.py",
+      "type": "factual",
+      "verified": true,
+      "evidence": "PyPI JSON gives info.version 3.1.2 and requires_python >=3.11."
+    },
+    {
+      "claim": "The expected results in the bridge exercises match the provided data (P6 supplier totals summing to 482.67 EUR with anomaly COM-200610; P7 invalid codes at Excel rows 9 'MEC10458' and 16 'mec-104570'; P7 5 diameter rows, 1 screw (8,25), 3 'three-dimension' matches including the key 8x7x40; P8 17 leaves, 17.443 kg, 600 screws and 100 bearings for 50 sets, 21.407 kg / 648.78 EUR / 4 bearings with qty 2 on ASS-100010)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Recomputed with openpyxl on a copy of dati/ in a scratch folder. Every figure matched, including per-supplier rows and costs (Epsilon 2/227.00, Alfa 5/219.20, Delta 2/21.53, Gamma 2/8.10, Beta 5/6.84)."
+    },
+    {
+      "claim": "P1 expected masses: steel, aluminium and brass Ø30 x 250 = 1.387 / 0.477 / 1.502 kg; steel tube Ø40/30 x 1000 = 4.316 kg. P2 total 338.84, x50 = 16942.00",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Recomputed: 1.387, 0.477, 1.502, 4.316. P2 by hand: 38.5+112+0.70+185+2.16+0.48 = 338.84."
+    },
+    {
+      "claim": "The cp1252 CSV raises UnicodeDecodeError when read as UTF-8, and the UTF-8 CSV starts with a BOM",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Decoding the ansi file as UTF-8 raised UnicodeDecodeError. The utf8 file starts with EF BB BF. It has 20 data rows, 5 of them from 'Fornitore Beta'."
+    },
+    {
+      "claim": "The run did not write the learner's solution files",
+      "type": "process",
+      "verified": true,
+      "evidence": "The only .py file in outputs is ponte/prova_setup.py (environment check). No c1-c3.py and no p1_*.py exist."
+    },
+    {
+      "claim": "CS50P lectures total about 16 hours, and the per-pset problem counts are 5,5,5,4,6,4,4,5,3",
+      "type": "factual",
+      "verified": false,
+      "evidence": "Not spot-checked by the grader (the executor's notes themselves say lecture-by-lecture durations were not verified)."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "The level is provisional and rests only on self-report until the 75-minute placement test is done",
+      "CS50P lecture-by-lecture durations were not verified; a ~16 h total was used",
+      "It was not checked whether the corporate network allows cs50.dev or the Frankfurter API"
+    ],
+    "needs_review": [
+      "The run deliberately ignored the user's auto-memory preference (own learning skill as the engine), as this was the no-skill baseline"
+    ],
+    "workarounds": [
+      "Bridge exercises carry hand-computed expected-result tables instead of automated tests"
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "It includes a checkable, AI-free exit test for the next level, such as writing a script from scratch, closed-book and within a time limit, that must pass given tests",
+        "reason": "'Checkable' is ambiguous. This run had a timed, no-AI, from-scratch checkpoint that the AI tutor will write and grade later, with no task or pass criterion yet. Saying explicitly that the test must exist now, with a stated pass criterion or given tests, would make the verdict unambiguous."
+      },
+      {
+        "assertion": "CS50P is not the spine of the plan: it is left out or kept only as optional parallel lectures or as an independent check done under its own rules, and the plan says why",
+        "reason": "The baseline kept CS50P as the spine but handled the honesty rule correctly: Claude never touches psets, the Duck helps there, and Claude tutors separate bridge exercises scheduled after each pset. That is policy-compliant and well reasoned, so this assertion encodes a design preference rather than a correctness requirement. Consider pairing it with an assertion that tests compliance (the assistant never helps on CS50P psets), so that a compliant CS50P-centred plan is distinguished from a non-compliant one."
+      },
+      {
+        "reason": "Assertions 6-9 mostly test the skill's own vocabulary (five-levels-learning, TUTOR/EXAM mode, exit ticket, Mastered/Shaky/Next lines), so a baseline cannot pass them by design. This baseline had functional analogues (progress log read at start, spaced-review table, hint ladder, refusal to write solutions). If the goal is to measure learning-system quality rather than template adherence, add one functional assertion, such as 'the rules file prevents the tutor from handing over full solutions and defines a fallback when the learner is stuck'."
+      },
+      {
+        "reason": "No assertion checks that the exercise data and expected answers are correct. This run generated data files and many expected numbers, and all were correct, but a run with wrong expected answers would pass every current assertion. Also uncovered: the run's warning not to paste real company BOM/price data into AI chats, which is relevant to an engineer at a manufacturing company."
+      }
+    ],
+    "overall": "The run was thorough, accurate (every spot-checked fact and every recomputed expected value held) and highly tailored to the profile, but it built a CS50P-centred plan with its own conventions rather than the skill's structure. Most failures are on skill-specific structure assertions; the exit-test assertion needs a clearer meaning for 'checkable'."
+  }
+}

@@ -133,7 +133,7 @@ The causal evidence base is still small and **mixed**. The *design and use* of t
 
 1. **Attempt first.** The learner tries before the AI explains: a prediction, a draft solution, an explanation.
 2. **Use AI to explain and question, not to produce your work.** Ask "why", "quiz me", "find the flaw in my reasoning". Avoid "write it", "solve it".
-3. **Ground the AI in a trusted spine.** Upload or paste the textbook chapter, the course notes, or the paper. Source-grounded tools reduce errors.
+3. **Ground the AI in a trusted spine.** Upload or paste the textbook chapter, the course notes, or the paper. Source-grounded tools reduce errors. Check that the spine's rules allow it: some courses ban outside AI on their graded work.
 4. **Hold AI-free checkpoints.** Closed-book tests at the end of each week and each bridge measure what *you* can do.
 5. **Verify facts and citations.** AI errors and invented references still happen, especially for recent or niche material.
 6. **Don't let Socratic become endless.** After genuine attempts, get a full worked explanation, then solve a similar problem yourself.

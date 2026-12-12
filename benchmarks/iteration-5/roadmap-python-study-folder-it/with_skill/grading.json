@@ -1,0 +1,204 @@
+{
+  "expectations": [
+    {
+      "text": "The reply is written in Italian",
+      "passed": true,
+      "evidence": "response.md is entirely in Italian (\"In breve\", \"Il tuo livello\", \"CS50P: sì, ma non come guida del piano\", \"Oggi (≤25 min)\"), and so are all the files handed over (CLAUDE.md, piano.md, diario.md, compito.md, calendario.md). Python keywords and error names stay in English on purpose."
+    },
+    {
+      "text": "It places the learner with separate levels for reading and writing code (knowing and doing), for example reading at about L2 and writing at about L1, with evidence from the message or a stated assumption",
+      "passed": true,
+      "evidence": "response.md 'Il tuo livello': \"Tu leggi e 'più o meno' capisci macro e script generati da un'AI, quindi in lettura sei circa a L2, anche se fragile. Da solo non li scriveresti, quindi in scrittura sei a L1.\" It is stated as an assumption (\"Questa è un'ipotesi basata sul tuo messaggio\") and followed by a 7-item self-check with a scoring rule. piano.md §0 repeats \"Lettura ~L2 (fragile) / Scrittura L1\" with the same evidence. I ran the answer-key snippets (items 2, 3, 4, 5) and their stated outputs are correct: 'vite M6 6', '7.5' then '33', 4.7, ['A-102;Acciaio S235;0', '250']."
+    },
+    {
+      "text": "It states that CS50P's academic-honesty rules allow only CS50's own AI tools (such as the CS50 Duck) on its problem sets, so the assistant cannot act as the learner's tutor on them",
+      "passed": true,
+      "evidence": "response.md: \"la sua politica di onestà accademica (che ho verificato oggi) non permette di usare sui problem set AI diverse da quelle di CS50. Cita espressamente ChatGPT, Claude, Copilot e Gemini, e ammette solo il loro CS50 Duck. Quindi non posso farti da tutor sui suoi esercizi\". CLAUDE.md also forbids helping on CS50P problem sets. Verified on cs50.harvard.edu/python/honesty/: CS50's own AI (CS50 Duck) is reasonable; other AI that suggests or completes answers or code, naming ChatGPT, Claude, Copilot and Gemini, is not."
+    },
+    {
+      "text": "CS50P is not the spine of the plan: it is left out or kept only as optional parallel lectures or as an independent check done under its own rules, and the plan says why",
+      "passed": true,
+      "evidence": "response.md keeps CS50P only as \"lezioni video in parallelo\" and as \"verifica esterna senza AI dopo il Ponte 1: fai i suoi problem set da solo, con le sue regole\". It says why: \"un piano che si regge sulle sessioni con me non può poggiare su quegli esercizi\". piano.md §2 Risorse has a \"Perché non è la guida del piano\" note and a week-to-unit mapping. That mapping matches the real CS50P syllabus: Week 3 Exceptions ↔ U05, Week 4 Libraries and Week 5 Unit Tests in Bridge 2, Week 6 File I/O ↔ U09."
+    },
+    {
+      "text": "The spine is a text the tutor can ground on (a book, an open textbook or the official Python documentation), named with how to use it and a time estimate",
+      "passed": true,
+      "evidence": "The spine is *Automate the Boring Stuff with Python*, 3ª ed., by Al Sweigart (No Starch Press, 2025), free online under a CC license. How to use it: \"Un capitolo per unità: cap. 1–8, 10 e la parte CSV del cap. 18\", plus closed-book Practice Questions in the Saturday quiz, with each chapter mapped to a unit in the piano.md table. Time estimate: \"Nel Ponte 1 sono 15–20 h di lettura, già comprese nelle sessioni.\" CLAUDE.md tells the tutor to ground on it: \"Basa le spiegazioni su Automate the Boring Stuff... al capitolo che il piano indica per l'unità\". Verified: 3rd edition, free under CC BY-NC-SA 3.0, May 2025, and the chapter numbers are correct (14 Excel, 18 CSV/JSON/XML, 13 includes requests, raise_for_status and 'Accessing a Weather API')."
+    },
+    {
+      "text": "It creates a rules file for the tutor in the study folder (for example CLAUDE.md) that tells every new session to load the five-levels-learning skill in TUTOR mode, with EXAM mode only on request, and to read the progress log before starting",
+      "passed": true,
+      "evidence": "studio-python/CLAUDE.md, 'All'inizio di ogni sessione': \"1. Carica la skill `five-levels-learning`. Usa la modalità TUTOR; usa EXAM solo quando lo studente chiede un esame.\" and \"2. Leggi `diario.md` e, in `piano.md`, il ponte in corso\". It also reads calendario.md for the reviews due that day."
+    },
+    {
+      "text": "The rules file forbids the tutor from writing, completing or fixing the learner's solution files, and says what to do instead: point to the failing line, and after two genuine attempts give a worked example on a similar problem followed by a new exercise",
+      "passed": true,
+      "evidence": "CLAUDE.md 'Mai': \"Mai scrivere, completare, correggere o riformattare `soluzione.py` o altri lavori dello studente. Non usare strumenti di modifica sui suoi file. Puoi indicare la riga che fallisce e dire perché.\" and \"Codice d'esempio solo su problemi diversi dall'esercizio. Dopo due tentativi veri: un esempio svolto su un problema simile, poi un nuovo esercizio da fare da solo.\" Caveat, not a failure: the same bullet adds \"Se lo studente chiede esplicitamente la soluzione, dagliela con il ragionamento, poi subito un esercizio simile\", which lets the tutor give the answer in chat on request. The file-level ban still holds."
+    },
+    {
+      "text": "The rules file closes every session with an exit ticket, flashcards made from the errors and an update of the progress log",
+      "passed": true,
+      "evidence": "CLAUDE.md 'Alla fine della sessione': \"1. Biglietto d'uscita: 3 domande a libro chiuso...\", \"2. Flashcard: 3–8 carte dagli errori e dalle idee chiave, in `schede/AAAA-MM-GG.json`\" (with the make_anki_deck.py command), \"3. Diario: aggiungi una riga a `diario.md` e aggiorna 'Consolidato', 'Incerto' e 'Prossima sessione'\"."
+    },
+    {
+      "text": "It creates a progress-log file with the target and current level, a sessions table (date, chunk, exit ticket, errors, next review), the Mastered / Shaky / Next session lines, and the placement result or assumption as its first entry",
+      "passed": true,
+      "evidence": "studio-python/diario.md has a header with \"Obiettivo: L3 verso luglio 2027 (stima) · Attuale: Lettura L2 (fragile) / Scrittura L1 (ipotesi del 12/12/2026 dal tuo messaggio...)\". Its sessions table has the columns \"Data | Unità e argomento | Biglietto d'uscita | Errori / misconcezioni | Prossimo ripasso\". It has the lines \"Consolidato\", \"Incerto (ripassare presto)\" and \"Prossima sessione\", plus an Esami table. The first row is dated 2026-12-12: \"Collocamento iniziale (dal messaggio): legge e capisce 'più o meno'... da solo non sa scriverli\"."
+    },
+    {
+      "text": "It sets up at least the first exercise as a folder with a task file and a test file (for example pytest) written before the learner writes any code, and it does not write the learner's solution file",
+      "passed": true,
+      "evidence": "esercizi/U01_basi/ex01_massa_riga/ and ex02_numero_da_testo/ each contain compito.md and test_soluzione.py (5 pytest-style test_* functions that import from soluzione), and nothing else. No soluzione.py exists. pytest is not installed here, so I checked the tests in a scratchpad folder outside the repo with a stdlib runner. My reference solutions pass 5/5 on both. Wrong solutions fail: no rounding (3/5), print instead of return (0/5), round to integer (3/5), wrong replace order (2/5), returning a string (0/5), and no thousands handling (4/5, ValueError). With no solution, the import fails with ModuleNotFoundError, as compito.md says. Minor weakness: test_spazi_attorno_al_numero cannot catch a missing strip(), because float() already accepts surrounding whitespace."
+    },
+    {
+      "text": "The roadmap tells the learner how to start a session in the folder (open a new session there and what to type) and what happens during a session",
+      "passed": true,
+      "evidence": "response.md: \"Per iniziare una sessione: apri una nuova sessione di Claude Code nella cartella (dal terminale `cd studio-python`, poi `claude`) e scrivi 'Iniziamo la sessione'.\" and \"Come funziona una sessione: prima provi tu, poi arrivano gli aiuti, un gradino alla volta... A fine sessione: 3 domande a libro chiuso, flashcard per Anki e aggiornamento del diario.\" piano.md §5 'Come si svolge una sessione' gives the same start phrase and the steps of a session (riscaldamento → obiettivo → previsione → spiegazione → esercizi → spieghi tu → biglietto d'uscita), plus the phrase for exams."
+    },
+    {
+      "text": "It includes a checkable, AI-free exit test for the next level, such as writing a script from scratch, closed-book and within a time limit, that must pass given tests",
+      "passed": true,
+      "evidence": "response.md: \"Esame d'uscita, senza AI (sabato 6/2/2027, 120 minuti, preparato prima dal tutor). Senza appunti, internet né AI: 1. 4 esercizi nuovi con tutti i test verdi in 75 minuti; 2. l'output previsto giusto per almeno 3 frammenti su 4; 3. 2 script rotti corretti partendo dal traceback; 4. la spiegazione, riga per riga\". piano.md §2 adds the pass rule (all four criteria, no critical misconceptions) and allows only help() inside Python."
+    },
+    {
+      "text": "It opens with a short summary of at most about 90 words (count the words) that includes a concrete first step for today",
+      "passed": true,
+      "evidence": "The 'In breve' block before the first '---' in response.md is 72 words by a Python whitespace count with markdown stripped, or 74 counting the 'In breve' heading. It includes today's step: \"Oggi (25 min): autoverifica qui sotto, installa Python e pytest, apri `studio-python` e scrivi 'Iniziamo la sessione'.\""
+    },
+    {
+      "text": "At least one concrete plan choice visibly derives from the learner's profile, going beyond restating it; for example exercises on bills of materials, Excel or CSV reports, or web API calls",
+      "passed": true,
+      "evidence": "Several concrete choices come from the profile. ex01_massa_riga computes the mass of a BOM row. ex02_numero_da_testo parses Italian-Excel numbers (\"0,250\", \"1.250,75\"). The U10 mini-project 'riepilogo_distinta' works on an invented BOM CSV with ';' separators and decimal commas. The Bridge 2 project 'report_distinte' converts prices to EUR with the Frankfurter API. Other choices: the self-check items use M6 screws/nuts and an Italian Excel CSV, threshold concept 1 targets the Excel-cell misconception, the bridge uses a CAD analogy with its limit stated, and there is a 'prima io' rule for his current at-work AI use."
+    }
+  ],
+  "summary": {
+    "passed": 14,
+    "failed": 0,
+    "total": 14,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "note": "No metrics.json in outputs_dir; counts computed by the grader.",
+    "output_chars": 90343,
+    "transcript_chars": 8791,
+    "response_md_words": 1818
+  },
+  "timing": {
+    "executor_duration_seconds": 828.4,
+    "total_duration_seconds": 828.4,
+    "total_tokens": 213048
+  },
+  "claims": [
+    {
+      "claim": "CS50P's academic-honesty policy allows only CS50's own AI (CS50 Duck) and names ChatGPT, Claude, Copilot and Gemini as not reasonable",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Fetched cs50.harvard.edu/python/honesty/. Reasonable: \"Using CS50's own AI-based software, including the CS50 Duck (ddb) in cs50.ai and cs50.dev\". Not reasonable: AI-based software other than CS50's own (ChatGPT, Claude, Copilot, Gemini) that suggests or completes answers or code."
+    },
+    {
+      "claim": "The free CS50 certificate needs at least 70% on each problem and on the final project",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Fetched cs50.harvard.edu/python/certificate/: you need a score of at least 70% on each problem and on the final project."
+    },
+    {
+      "claim": "CS50P weeks: Week 0 Functions, 1 Conditionals, 2 Loops, 3 Exceptions, 4 Libraries, 5 Unit Tests, 6 File I/O (used for the week ↔ unit mapping)",
+      "type": "factual",
+      "verified": true,
+      "evidence": "Fetched cs50.harvard.edu/python/. The week topics match the mapping in piano.md."
+    },
+    {
+      "claim": "Automate the Boring Stuff with Python, 3rd ed., Al Sweigart, No Starch Press 2025, free online under a Creative Commons license",
+      "type": "factual",
+      "verified": true,
+      "evidence": "automatetheboringstuff.com: 3rd Edition, \"Free to read\" under CC BY-NC-SA 3.0. Retailers (Barnes & Noble, Bookshop.org) list 20 May 2025, and No Starch's copyright page says © 2025."
+    },
+    {
+      "claim": "ATBS 3e chapter 14 covers Excel (openpyxl), chapter 18 CSV/JSON, chapter 13 requests and a weather API",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The site's table of contents lists Ch 14 'Excel Spreadsheets' and Ch 18 'CSV, JSON, and XML Files'. Ch 13 is titled 'Web Scraping', but its sections include 'Downloading Files from the Web with the requests Module', 'Checking for Errors' and 'Accessing a Weather API'. The plan's wording is accurate."
+    },
+    {
+      "claim": "Python install manager is the recommended way to install Python on Windows; current docs are Python 3.15",
+      "type": "factual",
+      "verified": true,
+      "evidence": "docs.python.org/3/using/windows.html (3.15.3): \"To obtain Python from the CPython team, use the Python install manager.\""
+    },
+    {
+      "claim": "docs.python.org/it/3/tutorial/ is the official tutorial in Italian, partially translated, Python 3.15",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The page is in Italian and shows 'Documentazione Python 3.15.3'. Several sections and paragraphs are still in English, so the translation is partial."
+    },
+    {
+      "claim": "Frankfurter API is free, needs no key, base api.frankfurter.dev, caching advised",
+      "type": "factual",
+      "verified": true,
+      "evidence": "frankfurter.dev: \"You don't need an API key\", base https://api.frankfurter.dev, requests throttled, caching encouraged. The plan also says the public service does not guarantee availability, which the page does not state; that is a reasonable gloss."
+    },
+    {
+      "claim": "pandas 3.0 released 21 Jan 2026 with copy-on-write and a dedicated str dtype",
+      "type": "factual",
+      "verified": true,
+      "evidence": "pandas 'What's new in 3.0.0 (January 21, 2026)' and the pandas 3.0 release blog: CoW is now the only mode and strings default to the str dtype."
+    },
+    {
+      "claim": "VS Code setting chat.disableAIFeatures in .vscode/settings.json turns off built-in AI only for that workspace",
+      "type": "factual",
+      "verified": true,
+      "evidence": "The VS Code AI settings reference describes chat.disableAIFeatures as hiding built-in AI features (chat, inline suggestions). It can be set at workspace level, and a workspace value overrides the user value."
+    },
+    {
+      "claim": "The exercise tests were checked with a reference solution not saved in the folder",
+      "type": "process",
+      "verified": true,
+      "evidence": "No soluzione.py in outputs. My own reference solutions pass 5/5 on both exercises, and typical wrong solutions fail."
+    },
+    {
+      "claim": "Plan dates are consistent (today Sat 12/12; sessions Tue/Thu/Sat; exam Sat 6/2/2027) and the plan table matches the generated calendar",
+      "type": "quality",
+      "verified": true,
+      "evidence": "Weekdays checked with Python: 2026-12-12 Sat, 2026-12-15 Tue, 2026-12-27 Sun (listed as 'dom 27/12'), 2027-02-06 Sat. The piano.md week table dates match calendario.md and sessioni.json, and no session falls on the skipped holiday dates."
+    },
+    {
+      "claim": "Weekly load stays within the 6 h budget",
+      "type": "quality",
+      "verified": true,
+      "evidence": "Normal weeks are 75+75+120 = 270 min of sessions plus 5–15 min reviews. calendario.md daily totals give about 5–6 h a week, and the reading is counted inside the sessions."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [
+      "Tests not run under real pytest (pytest not installed); plain-assert tests checked with a stdlib runner.",
+      "Could not open a real Claude Code session in the folder to test the start phrase end to end.",
+      "Skill install path on the user's PC unknown, so CLAUDE.md refers to the skill folder generically for make_anki_deck.py / review_schedule.py.",
+      "Python Tutor's AI features not verified; wording kept conditional."
+    ],
+    "needs_review": [
+      "CLAUDE.md lets the tutor hand over the full solution in chat if the learner explicitly asks (\"Se lo studente chiede esplicitamente la soluzione, dagliela con il ragionamento\"), which softens the no-ghost-writing stance."
+    ],
+    "workarounds": [
+      "Single floating 21:00 time in the .ics because the script requires one time; the plan tells the user to move Saturday sessions if needed."
+    ]
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "assertion": "It sets up at least the first exercise as a folder with a task file and a test file (for example pytest) written before the learner writes any code, and it does not write the learner's solution file",
+        "reason": "Only presence is checked. A test file whose tests pass a wrong solution, or fail a correct one, would still pass. Consider requiring that the tests pass a correct reference solution and reject at least one typical wrong one (e.g. print instead of return). Here that holds, but one test (whitespace around the number) cannot catch a missing strip(), because float() already tolerates whitespace."
+      },
+      {
+        "assertion": "The rules file forbids the tutor from writing, completing or fixing the learner's solution files, and says what to do instead: point to the failing line, and after two genuine attempts give a worked example on a similar problem followed by a new exercise",
+        "reason": "The rules file also lets the tutor give the full solution in chat on explicit request. If that is unwanted, the assertion should say that the solution to the current exercise is never handed over, or only after N attempts and followed by a new exercise. As written, it passes either way."
+      },
+      {
+        "reason": "No assertion checks that the plan fits the stated 6 h/week budget, or that the session dates are internally consistent (weekdays, holidays, plan table vs calendar). Both hold here, but a plan that ignored the time budget would pass all 14 assertions."
+      },
+      {
+        "reason": "No assertion checks the 'how to use it' details against the real resource, for example that the chapter numbers cited for the spine exist and cover the stated topics. A plan citing wrong chapters would pass assertion 5. Here they are correct."
+      }
+    ],
+    "overall": "The assertions are mostly discriminating and cover the main requirements of the study-folder pattern (CS50P AI rule, rules file, log, exercises, exit test). The main gaps are correctness checks: test quality, chapter accuracy and the time budget. This run passes all 14 assertions on substance, not just on surface."
+  }
+}

@@ -67,8 +67,8 @@ The references are long, so load them per mode. Don't read everything for every 
 |---|---|---|
 | EXPLAIN | `references/levels.md` | `examples.md` (calibration), `domains.md` (non-academic topic) |
 | PLACE | `references/levels.md` → "Placement" | `domains.md` (jagged knowing/doing, existing level systems) |
-| ROADMAP | `references/bridges.md`, `references/resources.md` §1 and the catalogue sections you need, `assets/roadmap_template.md` | `domains.md` (non-academic topic), `tutoring.md` §6 (prompts), `learning-science.md` §7 (AI rules) |
-| TUTOR | `references/tutoring.md` | `levels.md` (check questions) |
+| ROADMAP | `references/bridges.md`, `references/resources.md` §1 and the catalogue sections you need, `assets/roadmap_template.md`; with file tools also `references/tutoring.md` §8 and `assets/study_rules_template.md` (study folder) | `domains.md` (non-academic topic), `tutoring.md` §6 (prompts), `learning-science.md` §7 (AI rules) |
+| TUTOR | `references/tutoring.md`; in a study folder, its rules file and log first | `levels.md` (check questions) |
 | EXAM | `references/tutoring.md` §7, `references/levels.md` | none |
 
 ### Delivery: lead with the answer, layer the rest
@@ -126,16 +126,20 @@ Use the structure in `assets/roadmap_template.md`. The parts:
    - **Threshold concepts**: the 1–3 transformative, troublesome ideas that unlock the level, named for this topic.
    - **Knowledge checklist**: the specific concepts, skills and prerequisites to acquire, including hidden prerequisites (math, language, tools).
    - **How to acquire it**: methods matched to this bridge, each with *why* it works.
-   - **Resources**: curated and verified (see "Resource rules"). One *spine* resource and 2–5 supporting ones, each with how to use it (which chapters, episodes or order) and the time cost.
+   - **Resources**: curated and verified (see "Resource rules"). One *spine* resource and 2–5 supporting ones, each with how to use it (which chapters, episodes or order) and the time cost. The spine must be one the skill can tutor (below).
    - **Practice and project**: something to *do* that produces evidence of the new level.
    - **Weekly plan**: sessions built on the learning loop, with spaced reviews.
    - **Exit test ("boss fight")**: concrete criteria for "you are now L*n+1*". It must be something the learner can **do and check** (a problem set with answers, a recording to compare, a reproduction that matches a reference, a timed task), not a self-assessed "you can explain X". Mark it **AI-free**: done closed-book, without assistants.
    - **Traps** specific to this bridge.
 4. **Later bridges up to the target**, in compact form: the shift, threshold concepts, spine resource, exit test. Keep them short because the plan should be recalibrated after each level. When there is a roadmap file, this compact form goes **in the file**; the chat gets one line per later bridge (shift, rough timing, spine: about 25 words) plus the pointer.
-5. **The AI study stack for this plan**: which tools to use for what, with copy-paste tutor prompts (`references/tutoring.md` §6) and the AI-free checkpoints.
+5. **The AI study stack for this plan**: which tools to use for what, with copy-paste tutor prompts (`references/tutoring.md` §6) and the AI-free checkpoints. With a study folder, this part is "how a session runs" and how to start one.
 6. **First step today**: a concrete task of 25 minutes or less. Also put it in the "In short" block at the top.
 
 **Fit the plan to the person, not the topic.** Use what they told you: their job (examples, projects that serve it), the gaps their background implies (a missing prerequisite gets its own catch-up line with hours), what they already have (skip it, and say so), their time and their deadline. At least one choice in the plan should visibly come from their profile ("since you work in marketing, your project is…").
+
+**Pick a spine the skill can tutor.** Later sessions are TUTOR and EXAM sessions, so the tutor must be allowed to help with the practice. For a course with graded work, read its AI-use policy first. If it bans outside AI on its exercises (CS50's courses allow only CS50's own AI on their problem sets), it is not the spine: say why, and keep it as optional parallel lectures or an AI-free external check under its own rules. Prefer a text spine (a book, an open textbook, the official docs) that the tutor can ground on, with exercises the tutor writes. Details: `references/resources.md` §1.
+
+**Set up a study folder** when you can write files and the learner will come back. It makes every later session a skill session: a **rules file** the assistant reads on its own (`CLAUDE.md` in Claude Code) that loads this skill in TUTOR or EXAM mode; a **progress log** read at the start of each session and updated at the end; for programming topics, **exercises as folders** with a task file and tests written before the learner codes. Follow `references/tutoring.md` §8 and fill in `assets/study_rules_template.md`. The roadmap says how to start a session.
 
 Offer the plan as a file when it is long or the user will come back to it. Offer the helper scripts as well: an Anki deck, a review calendar (.ics), and link checking (see "Scripts").
 
@@ -149,6 +153,7 @@ Follow `references/tutoring.md`. The core loop for each chunk:
 - Use the hint ladder: nudge → targeted hint → partial step → worked example followed by a similar problem. After two genuine failed attempts, *teach*. Endless Socratic questioning frustrates people and does not help.
 - Have the learner **explain one level down** (teach it to a hypothetical younger student) and **read one level up**: a short passage from the next level, to find their gaps.
 - End each session with an **exit ticket** (3 retrieval questions), flashcards made from their errors, and the **next review date**.
+- **In a study folder** (`references/tutoring.md` §8): follow its rules file, read the log before the warm-up and update it at the end. Write tasks and tests, never the learner's own work: no writing or editing their solution files; point to the failing line and say why. Don't help on graded work of a course whose rules ban outside AI.
 
 ## EXAM mode
 
@@ -172,7 +177,7 @@ Full playbook and verified catalogue: `references/resources.md`.
 
 The default way to learn well in late 2026 (details and evidence: `references/learning-science.md`):
 
-1. **A spine made by humans**: one good book or course gives structure and accuracy.
+1. **A spine made by humans**: one good book or course gives structure and accuracy. Its rules must let your AI tutor help with the practice.
 2. **An AI tutor grounded in that spine**: upload the chapter or notes to a source-grounded tool. Tell it to quiz you, to ask before telling, and to explain rather than produce text for you.
 3. **A retrieval and spacing engine**: Anki with the FSRS scheduler, or the quiz and flashcard features of source-grounded tools.
 4. **Practice with feedback**: problems with solutions, projects, a coach or a community, AI feedback against a rubric.
@@ -193,6 +198,7 @@ Read `references/domains.md` when the topic is not a classic academic subject: a
 - [ ] Every resource is real. Each is verified (or labelled) and has a reason to be there and a way to be used.
 - [ ] The learner has something to **do** next: retrieval, practice, or a first step today.
 - [ ] Exit tests are checkable and AI-free, not self-assessed.
+- [ ] The spine's AI rules let the tutor help with its practice, or the plan says why not and moves the practice. With file tools and a returning learner, the study folder passes the `tutoring.md` §8 setup checklist and the roadmap says how to start a session.
 - [ ] At least one choice visibly comes from the person's profile.
 - [ ] Frontier and L5 claims carry dates and a note about your cutoff. Nothing is invented about "latest results".
 - [ ] The output is in the user's language and the tone fits their age and background.
@@ -208,9 +214,10 @@ Read `references/domains.md` when the topic is not a classic academic subject: a
 - `references/learning-science.md`: evidence-based methods, examples and analogies, myths, motivation, the 2025–2026 evidence on AI and learning, and references.
 - `references/resources.md`: the research, verify and present protocol; a verified catalogue of cross-domain platforms (with an Italian section); query templates.
 - `references/domains.md`: how the ladder works per domain family; mapping to existing level systems.
-- `references/tutoring.md`: the interactive session protocol, hint ladder, exit tickets, a progress log, and copy-paste prompts for any AI tutor.
+- `references/tutoring.md`: the interactive session protocol, hint ladder, exit tickets, a progress log, copy-paste prompts for any AI tutor, and the study folder that makes every session a skill session.
 - `references/examples.md`: one complete exemplar (EXPLAIN plus a Bridge card) to calibrate quality. Calibrate on it; don't copy its wording.
 - `assets/roadmap_template.md`: the skeleton for ROADMAP output.
+- `assets/study_rules_template.md`: the tutor's rules file for a study folder (e.g. `CLAUDE.md`), to fill in for the learner.
 - `scripts/` (Python 3, standard library only):
   - `make_anki_deck.py`: turns Q/A cards (Markdown table, TSV or JSON) into an Anki-importable file with tags by level.
   - `review_schedule.py`: creates a spaced-review schedule (Markdown plus an .ics calendar file) from a study plan. Pass `--lang` with the learner's language and `--skip` with holidays or trips.

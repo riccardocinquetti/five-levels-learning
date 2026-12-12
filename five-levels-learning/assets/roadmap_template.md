@@ -35,11 +35,12 @@
 **How to acquire it.** (method → how often → why it works)
 1. …
 **Resources** (verified {date} / to verify)
-- **Spine:** Title — Author (year) · type · language · cost · link — *use:* … · *time:* …
+- **Spine:** Title — Author (year) · type · language · cost · link — *use:* … · *time:* … *(a text the tutor can ground on, or a course whose AI rules allow the tutor on its practice)*
 - **Explain:** …
 - **Practise:** …
 - **Feedback:** …
 - *(Reference / alternative:* …)
+- *(Course whose rules ban outside AI on its exercises: here, not as the spine, as optional parallel lectures or an AI-free external check, with the reason.)*
 **Practice & project.** …
 **Weekly plan.**
 | Week | Sessions (loop: predict → learn → generate → retrieve → feedback → space) | Review |
@@ -54,10 +55,17 @@
 Shift · threshold concepts · spine · exit test
 
 ## 4. Your AI study stack
-- Tutor grounded in your spine: {tool} + prompt: "…"
+- Tutor: this skill in TUTOR mode, grounded in your spine (in the study folder, §5) · elsewhere: {tool} + prompt: "…"
 - Retrieval and spacing: {Anki/FSRS or notebook quizzes}
 - AI-free checkpoints: {when}
 - Humans: {study group / community / mentor}
 
-## 5. First step today (≤25 min)
+## 5. How a session runs *(when there is a study folder; see the skill's tutoring.md §8)*
+- **The folder:** {rules file, e.g. CLAUDE.md}: the tutor's rules · {log file}: the memory between sessions · `exercises/`: tasks and tests, your solutions · `exams/`, `cards/`, calendar.
+- **To start:** open a new session in {folder} and say "{start phrase}". The rules file loads the skill in tutor mode; it reads the log and tells you what to review and which unit is next.
+- **Inside a session** ({minutes}): warm-up retrieval → goal → prediction → short explanation with an example and a non-example → exercises, attempt first, hints one rung at a time → explain-back → exit ticket, new cards, log update.
+- **Exams:** say "{exam phrase}". Rubric and tests are prepared first; no hints; graded at the end.
+- **Outside the folder** (e.g. a quick quiz on the phone): "{prompt}"
+
+## 6. First step today (≤25 min)
 …

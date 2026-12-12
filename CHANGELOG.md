@@ -2,6 +2,12 @@
 
 ## Non rilasciato
 
+**La roadmap passa dalla skill** (due problemi emersi nell'uso reale, dicembre 2026)
+- **Regole sull'IA della risorsa principale.** Prima di scegliere come risorsa principale un corso con esercizi valutati, la roadmap legge le sue regole sull'uso dell'IA. Se vietano IA esterne sugli esercizi (CS50P, per esempio, ammette solo le IA di CS50), il tutor della skill non può aiutare sulla pratica: il corso non diventa la risorsa principale, ma resta come lezioni facoltative in parallelo o come verifica esterna senza IA. Meglio un testo (libro, documentazione ufficiale) su cui il tutor si può basare, con esercizi scritti dal tutor. In `SKILL.md`, `resources.md` §1 e §3, `bridges.md`, `learning-science.md` §7 e nel modello della roadmap.
+- **Cartella di studio.** Se Claude può scrivere file, la roadmap prepara una cartella che fa di ogni sessione successiva una sessione della skill: un file di regole per il tutor (per esempio `CLAUDE.md`) che carica la skill in modalità TUTOR o EXAM e vieta di scrivere le soluzioni dell'allievo; un registro dei progressi letto a inizio sessione e aggiornato alla fine; per la programmazione, esercizi in cartelle con consegna e test scritti prima che l'allievo scriva codice. Nuovi `tutoring.md` §8 e `assets/study_rules_template.md`; il registro di `tutoring.md` §5 ora ha il ponte in corso e la tabella degli esami; il modello della roadmap ha la sezione "Come funziona una sessione".
+- Nuovo caso di test `roadmap-python-study-folder-it` (14 verifiche). Iterazione 5 dei benchmark: 14/14 con la skill, 4/14 senza (`benchmarks/iteration-5/`, confronto in `benchmarks/review-iteration-5.html`).
+- `build_skill.py`: controlla i rimandi a `references/`, `scripts/` e `assets/` in tutti i file Markdown del pacchetto, non solo in `SKILL.md`.
+
 **Correzioni**
 - `review_schedule.py`, `make_anki_deck.py`: su Windows, con l'output rediretto (code page cp1252), il messaggio finale andava in errore (`UnicodeEncodeError`, codice di uscita 1) per la freccia `→` o per un nome di file non latino, anche se i file erano già stati scritti. Ora i caratteri che la console non sa mostrare escono come `\uXXXX`; vale anche con `python -I`, dove `PYTHONIOENCODING` non ha effetto. `check_links.py` usa la stessa protezione, estesa a stderr.
 - `review_schedule.py`: `--skip` sposta anche le sessioni passate con `--plan` al primo giorno non saltato (prima si spostavano solo i ripassi); i ripassi partono dalla nuova data e le sessioni spostate sono elencate nell'output.

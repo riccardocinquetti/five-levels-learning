@@ -1,0 +1,21 @@
+﻿Livello;Codice;Descrizione;Quantità;UM;Materiale;Fornitore;Prezzo unitario;Valuta;Massa unitaria kg;Rev
+0;ASS-100001;Gruppo riduttore R40;1;pz;-;Interno;;EUR;;C
+1;ASS-100010;Sottogruppo albero uscita;1;pz;-;Interno;;EUR;;B
+2;MEC-104520;Albero uscita Ø30 x 250;1;pz;C45;Fornitore Alfa;38,50;EUR;1,387;B
+2;MEC-104533;Ruota dentata z=48 m=2;1;pz;18NiCrMo5;Fornitore Alfa;112,00;EUR;2,150;A
+2;COM-200118;Cuscinetto 6206-2RS;2;pz;100Cr6;Fornitore Delta (US);6,80;USD;0,199;-
+2;COM-200207;Anello elastico DIN 471 Ø30;2;pz;C75;Fornitore Beta;0,35;EUR;0,005;-
+2;COM-200215;Linguetta DIN 6885 A 8x7x40;1;pz;C45;Fornitore Beta;0,90;EUR;0,017;-
+2;MEC10458;Spessore di registro Ø30 s=0,1;2;pz;X5CrNi18-10;Fornitore Alfa;0,75;EUR;0,001;A
+1;ASS-100020;Sottogruppo albero ingresso;1;pz;-;Interno;;EUR;;A
+2;MEC-104560;Albero pignone z=16 m=2 Ø20;1;pz;18NiCrMo5;Fornitore Alfa;64,00;EUR;0,620;A
+2;COM-200119;Cuscinetto 6204-2RS;2;pz;100Cr6;Fornitore Delta (US);4,90;USD;0,106;-
+2;COM-200410;Anello di tenuta 20x35x7 NBR;1;pz;NBR;Fornitore Gamma (CH);3,40;CHF;0,008;-
+1;MEC-104540;Carcassa riduttore R40;1;pz;EN-GJL-250;Fornitore Epsilon;185,00;EUR;9,800;D
+1;MEC-104555;Coperchio lato uscita;1;pz;EN-GJL-250;Fornitore Epsilon;42,00;EUR;1,900;B
+1;mec-104570;Distanziale Ø30 x 5;1;pz;S235;Fornitore Alfa;3,20;EUR;0,015;A
+1;COM-200301;Vite TCEI M8x25 ISO 4762 8.8;12;pz;Acciaio 8.8;Fornitore Beta;0,18;EUR;0,014;-
+1;COM-200315;Rondella piana ISO 7089 M8;12;pz;Acciaio;Fornitore Beta;0,04;EUR;0,003;-
+1;COM-200411;Anello di tenuta 30x47x7 NBR;1;pz;NBR;Fornitore Gamma (CH);4,10;CHF;0,010;-
+1;COM-200502;Tappo livello olio G3/8;1;pz;Ottone;Fornitore Beta;2,60;EUR;0,030;-
+1;COM-200610;Olio sintetico ISO VG 220;0,8;l;-;Fornitore Zeta;;EUR;0,850;-
