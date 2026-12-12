@@ -1,0 +1,802 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//five-levels-learning//review_schedule//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Python — 5 livelli
+BEGIN:VEVENT
+UID:a1c84fb624a97bfb2db1337e868c2b10b37eecff@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261215T210000
+DTEND:20261215T221500
+SUMMARY:📘 Python: U01 Basi: espressioni\, tipi\, variabili (ATBS cap. 1)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:3610b6e2b8d2865702fe9e34485115f0be4cb6f7@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261217T210000
+DTEND:20261217T221500
+SUMMARY:📘 Python: U01 Conversioni e prima funzione (ex01\, ex02)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:67519655c7577f98b5e1f55f0aed18bbf178523d@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261219T210000
+DTEND:20261219T230000
+SUMMARY:📘 Python: U02 Flusso di controllo: if/elif/else (cap. 2) + quiz
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:5a7ea8dbf9c0ee1d6391204f5680700a018f73e4@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261222T210000
+DTEND:20261222T221500
+SUMMARY:📘 Python: U02 Condizioni composte e casi limite
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:a1209dd2526232550a4bc082a25a33399a013778@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261227T210000
+DTEND:20261227T230000
+SUMMARY:📘 Python: U03 Cicli for e while (cap. 3)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:47d1432f84d257079d1bb36b2b90ba66564f25f4@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261229T210000
+DTEND:20261229T221500
+SUMMARY:📘 Python: U03 Accumulatori: somme\, conteggi\, massimi
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:8834b03989e4267c1c0fb12ce03f312443d33127@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270102T210000
+DTEND:20270102T230000
+SUMMARY:📘 Python: U04 Funzioni (cap. 4) + quiz
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:d074a863bb17a9c5951be03ee03cebcd54c53903@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270105T210000
+DTEND:20270105T221500
+SUMMARY:📘 Python: U04 Parametri\, return\, ambito delle variabili
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:57aa6b5ae665ea3da54caed45960c30695f45c4b@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270107T210000
+DTEND:20270107T221500
+SUMMARY:📘 Python: U05 Debug\, traceback\, eccezioni (cap. 5)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:0490ec91000edb924954382770091b63a9d18d08@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270109T210000
+DTEND:20270109T230000
+SUMMARY:📘 Python: U06 Liste (cap. 6) + quiz
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:3681e690c5be355249d1bf1f2074fed65fc953cc@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270112T210000
+DTEND:20270112T221500
+SUMMARY:📘 Python: U06 Metodi\, slicing\, alias
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:bc5b39d6f6c736c2e89b621bcc7d10260723e78a@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270114T210000
+DTEND:20270114T221500
+SUMMARY:📘 Python: U07 Dizionari (cap. 7)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:ee931df08fda628d760a34629d9015cc9cd6904b@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270116T210000
+DTEND:20270116T230000
+SUMMARY:📘 Python: U07 Liste di dizionari: la distinta come tabella + qui
+ z
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:0fe3470773569949cf0ccbe37017a9d763c2b7b0@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270119T210000
+DTEND:20270119T221500
+SUMMARY:📘 Python: U08 Stringhe (cap. 8)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:018f13bae0b2a2a17e32aa04dadf4aec9c58adff@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270121T210000
+DTEND:20270121T221500
+SUMMARY:📘 Python: U08 Pulire codici articolo e descrizioni
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:6232f95e436d45039edea3052eda0a4c8de96e23@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270123T210000
+DTEND:20270123T230000
+SUMMARY:📘 Python: U09 Leggere e scrivere file (cap. 10) + quiz
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:f75dff272045274eb034cce024b49e92c14d5aff@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270126T210000
+DTEND:20270126T221500
+SUMMARY:📘 Python: U09 CSV all'italiana: separatore \; e virgola decimale
+  (cap. 18)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a257e26a896c5cf5e013aad035b6fb1134024fe@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270128T210000
+DTEND:20270128T221500
+SUMMARY:📘 Python: U10 Mini-progetto distinta base\, parte 1
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:1eff9574a060f4f2851f3ea9246dd4a074e35fb4@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270130T210000
+DTEND:20270130T230000
+SUMMARY:📘 Python: U10 Mini-progetto\, parte 2 + quiz misto
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:3b23ce11cdc3d41bc3e0bf4fc9ede669e21dd5c2@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270202T210000
+DTEND:20270202T221500
+SUMMARY:📘 Python: Ripasso misto e prova d'esame simulata
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:d99bd351dcdd1026d7cb9729d63fce781ec8011f@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270204T210000
+DTEND:20270204T221500
+SUMMARY:📘 Python: Ripasso mirato sugli errori
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:7bf923452373cecca7f166ce9d124f43d794a63f@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270206T210000
+DTEND:20270206T230000
+SUMMARY:📘 Python: ESAME Ponte 1 (senza AI)
+DESCRIPTION:Ciclo: prevedi → impara → genera → richiama → feedback 
+ → pianifica.
+END:VEVENT
+BEGIN:VEVENT
+UID:3b895e13346e162d34681e6dac50775f527e58c5@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261216T210000
+DTEND:20261216T210500
+SUMMARY:🔁 Ripasso Python: U01 Basi: espressioni\, tipi\, variabili (ATBS
+  cap. 1)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U01 Basi: espressioni\, t
+ ipi\, variabili (ATBS cap. 1) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:aabe22794834e668bdb892bc99d3b29e482e8137@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261218T210000
+DTEND:20261218T211000
+SUMMARY:🔁 Ripasso Python: U01 Basi: espressioni\, tipi\, variabili (ATBS
+  cap. 1)\, U01 Conversioni e prima funzione (ex01\, ex02)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U01 Basi: espressioni\, t
+ ipi\, variabili (ATBS cap. 1) (ripasso #2)\; U01 Conversioni e prima funzi
+ one (ex01\, ex02) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:b4fdf6105442770f60faf9d81a11bb5d116bd6a1@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261220T210000
+DTEND:20261220T211000
+SUMMARY:🔁 Ripasso Python: U01 Conversioni e prima funzione (ex01\, ex02)
+ \, U02 Flusso di controllo: if/elif/else (cap. 2) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U01 Conversioni e prima f
+ unzione (ex01\, ex02) (ripasso #2)\; U02 Flusso di controllo: if/elif/else
+  (cap. 2) + quiz (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d465866d85c403e21b50314deac9cf672856f9@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261222T205000
+DTEND:20261222T210000
+SUMMARY:🔁 Ripasso Python: U01 Basi: espressioni\, tipi\, variabili (ATBS
+  cap. 1)\, U02 Flusso di controllo: if/elif/else (cap. 2) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U01 Basi: espressioni\, t
+ ipi\, variabili (ATBS cap. 1) (ripasso #3)\; U02 Flusso di controllo: if/e
+ lif/else (cap. 2) + quiz (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c556736540b9f50d3fe84a14bd22f58820d4fd@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261223T210000
+DTEND:20261223T210500
+SUMMARY:🔁 Ripasso Python: U02 Condizioni composte e casi limite
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U02 Condizioni composte e
+  casi limite (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:4f19d1ae3b8266dd4d0b5e1ed2613fd74d771017@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261227T204500
+DTEND:20261227T210000
+SUMMARY:🔁 Ripasso Python: U01 Conversioni e prima funzione (ex01\, ex02)
+ \, U02 Flusso di controllo: if/elif/else (cap. 2) + quiz\, U02 Condizioni 
+ composte e casi limite
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U01 Conversioni e prima f
+ unzione (ex01\, ex02) (ripasso #3)\; U02 Flusso di controllo: if/elif/else
+  (cap. 2) + quiz (ripasso #3)\; U02 Condizioni composte e casi limite (rip
+ asso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:1c91efdc8f0d2d597bbfb2d2e563a3ec87d28380@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261228T210000
+DTEND:20261228T210500
+SUMMARY:🔁 Ripasso Python: U03 Cicli for e while (cap. 3)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U03 Cicli for e while (ca
+ p. 3) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16f33b6d8abc5958f73fb5e63c650dc4f595e@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261229T205000
+DTEND:20261229T210000
+SUMMARY:🔁 Ripasso Python: U01 Basi: espressioni\, tipi\, variabili (ATBS
+  cap. 1)\, U02 Condizioni composte e casi limite
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U01 Basi: espressioni\, t
+ ipi\, variabili (ATBS cap. 1) (ripasso #4)\; U02 Condizioni composte e cas
+ i limite (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:e03c5ce775dc4231f07e02110add8e9f38d8a59c@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20261230T210000
+DTEND:20261230T211000
+SUMMARY:🔁 Ripasso Python: U03 Cicli for e while (cap. 3)\, U03 Accumulat
+ ori: somme\, conteggi\, massimi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U03 Cicli for e while (ca
+ p. 3) (ripasso #2)\; U03 Accumulatori: somme\, conteggi\, massimi (ripasso
+  #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:76fac4fcf102e068086446169bca41cf13ed7f8e@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270102T204500
+DTEND:20270102T210000
+SUMMARY:🔁 Ripasso Python: U01 Conversioni e prima funzione (ex01\, ex02)
+ \, U02 Flusso di controllo: if/elif/else (cap. 2) + quiz\, U03 Accumulator
+ i: somme\, conteggi\, massimi
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U01 Conversioni e prima f
+ unzione (ex01\, ex02) (ripasso #4)\; U02 Flusso di controllo: if/elif/else
+  (cap. 2) + quiz (ripasso #4)\; U03 Accumulatori: somme\, conteggi\, massi
+ mi (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:610a2d302a763e2d8379c299908a8968e058c4bc@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270103T210000
+DTEND:20270103T211000
+SUMMARY:🔁 Ripasso Python: U03 Cicli for e while (cap. 3)\, U04 Funzioni 
+ (cap. 4) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U03 Cicli for e while (ca
+ p. 3) (ripasso #3)\; U04 Funzioni (cap. 4) + quiz (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1fdeca07a6aa2813bd2b0ca662604cd8ee740e@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270105T204500
+DTEND:20270105T210000
+SUMMARY:🔁 Ripasso Python: U02 Condizioni composte e casi limite\, U03 Ac
+ cumulatori: somme\, conteggi\, massimi\, U04 Funzioni (cap. 4) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U02 Condizioni composte e
+  casi limite (ripasso #4)\; U03 Accumulatori: somme\, conteggi\, massimi (
+ ripasso #3)\; U04 Funzioni (cap. 4) + quiz (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:38f5b1bb16befe33f9ed5648f43ac0dab5f4dc3e@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270107T205500
+DTEND:20270107T210000
+SUMMARY:🔁 Ripasso Python: U04 Parametri\, return\, ambito delle variabil
+ i
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U04 Parametri\, return\, 
+ ambito delle variabili (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ae60fd9469e8481d892d7795219ef80ba51f57@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270108T210000
+DTEND:20270108T211000
+SUMMARY:🔁 Ripasso Python: U04 Parametri\, return\, ambito delle variabil
+ i\, U05 Debug\, traceback\, eccezioni (cap. 5)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U04 Parametri\, return\, 
+ ambito delle variabili (ripasso #2)\; U05 Debug\, traceback\, eccezioni (c
+ ap. 5) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:40481b31346dcb1aa1bf8f91a200f313c7c48672@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270109T205500
+DTEND:20270109T210000
+SUMMARY:🔁 Ripasso Python: U04 Funzioni (cap. 4) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U04 Funzioni (cap. 4) + q
+ uiz (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:d295c8858a96cccf7d7aab7684c3e833d5f69345@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270110T210000
+DTEND:20270110T211500
+SUMMARY:🔁 Ripasso Python: U03 Cicli for e while (cap. 3)\, U05 Debug\, t
+ raceback\, eccezioni (cap. 5)\, U06 Liste (cap. 6) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U03 Cicli for e while (ca
+ p. 3) (ripasso #4)\; U05 Debug\, traceback\, eccezioni (cap. 5) (ripasso #
+ 2)\; U06 Liste (cap. 6) + quiz (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:02c84982efabe2b61cd02b6c8795b0903f48c40f@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270112T204500
+DTEND:20270112T210000
+SUMMARY:🔁 Ripasso Python: U03 Accumulatori: somme\, conteggi\, massimi\,
+  U04 Parametri\, return\, ambito delle variabili\, U06 Liste (cap. 6) + qu
+ iz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U03 Accumulatori: somme\,
+  conteggi\, massimi (ripasso #4)\; U04 Parametri\, return\, ambito delle v
+ ariabili (ripasso #3)\; U06 Liste (cap. 6) + quiz (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:3ddd426529e2f9a8841375f671ce70c10c9d49ba@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270113T210000
+DTEND:20270113T210500
+SUMMARY:🔁 Ripasso Python: U06 Metodi\, slicing\, alias
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U06 Metodi\, slicing\, al
+ ias (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:c151a4e65ecbcea4e6fd4aa8272e0c200eea5507@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270114T205000
+DTEND:20270114T210000
+SUMMARY:🔁 Ripasso Python: U01 Basi: espressioni\, tipi\, variabili (ATBS
+  cap. 1)\, U05 Debug\, traceback\, eccezioni (cap. 5)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U01 Basi: espressioni\, t
+ ipi\, variabili (ATBS cap. 1) (ripasso #5)\; U05 Debug\, traceback\, eccez
+ ioni (cap. 5) (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:0095719487609fb78915db4536ca2633ac1b6f53@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270115T210000
+DTEND:20270115T211000
+SUMMARY:🔁 Ripasso Python: U06 Metodi\, slicing\, alias\, U07 Dizionari (
+ cap. 7)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U06 Metodi\, slicing\, al
+ ias (ripasso #2)\; U07 Dizionari (cap. 7) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:60dbb2cb75a5dec716c0b6c37a876ee28aee4809@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270116T204500
+DTEND:20270116T210000
+SUMMARY:🔁 Ripasso Python: U01 Conversioni e prima funzione (ex01\, ex02)
+ \, U04 Funzioni (cap. 4) + quiz\, U06 Liste (cap. 6) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U01 Conversioni e prima f
+ unzione (ex01\, ex02) (ripasso #5)\; U04 Funzioni (cap. 4) + quiz (ripasso
+  #4)\; U06 Liste (cap. 6) + quiz (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:73ce38eed2c5b51109d420c995eaaef8bde0bae8@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270117T210000
+DTEND:20270117T211000
+SUMMARY:🔁 Ripasso Python: U07 Dizionari (cap. 7)\, U07 Liste di dizionar
+ i: la distinta come tabella + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U07 Dizionari (cap. 7) (r
+ ipasso #2)\; U07 Liste di dizionari: la distinta come tabella + quiz (ripa
+ sso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:88a53a2a1ded548a215410330957bb79963cce50@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270118T210000
+DTEND:20270118T210500
+SUMMARY:🔁 Ripasso Python: U02 Flusso di controllo: if/elif/else (cap. 2)
+  + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U02 Flusso di controllo: 
+ if/elif/else (cap. 2) + quiz (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:fa309d5cc71458ae932b9a07084c899c3dfc7f79@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270119T204500
+DTEND:20270119T210000
+SUMMARY:🔁 Ripasso Python: U04 Parametri\, return\, ambito delle variabil
+ i\, U06 Metodi\, slicing\, alias\, U07 Liste di dizionari: la distinta com
+ e tabella + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U04 Parametri\, return\, 
+ ambito delle variabili (ripasso #4)\; U06 Metodi\, slicing\, alias (ripass
+ o #3)\; U07 Liste di dizionari: la distinta come tabella + quiz (ripasso #
+ 2)
+END:VEVENT
+BEGIN:VEVENT
+UID:919f225874b4245bec090f0d9a729df1353ab45e@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270120T210000
+DTEND:20270120T210500
+SUMMARY:🔁 Ripasso Python: U08 Stringhe (cap. 8)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U08 Stringhe (cap. 8) (ri
+ passo #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:99c9d1ca2c9aaeb4fe0e626a09543f532b20d13e@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270121T204500
+DTEND:20270121T210000
+SUMMARY:🔁 Ripasso Python: U02 Condizioni composte e casi limite\, U05 De
+ bug\, traceback\, eccezioni (cap. 5)\, U07 Dizionari (cap. 7)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U02 Condizioni composte e
+  casi limite (ripasso #5)\; U05 Debug\, traceback\, eccezioni (cap. 5) (ri
+ passo #4)\; U07 Dizionari (cap. 7) (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:210385c861159e12975206f8c7a44b0483aa1a00@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270122T210000
+DTEND:20270122T211000
+SUMMARY:🔁 Ripasso Python: U08 Stringhe (cap. 8)\, U08 Pulire codici arti
+ colo e descrizioni
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U08 Stringhe (cap. 8) (ri
+ passo #2)\; U08 Pulire codici articolo e descrizioni (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:8247b2102ce1020472f9390fd3b7635ed9f23c65@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270123T205000
+DTEND:20270123T210000
+SUMMARY:🔁 Ripasso Python: U06 Liste (cap. 6) + quiz\, U07 Liste di dizio
+ nari: la distinta come tabella + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U06 Liste (cap. 6) + quiz
+  (ripasso #4)\; U07 Liste di dizionari: la distinta come tabella + quiz (r
+ ipasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:8bba69015434c1f42fc4fcdba7be08ed46b31e31@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270124T210000
+DTEND:20270124T211000
+SUMMARY:🔁 Ripasso Python: U08 Pulire codici articolo e descrizioni\, U09
+  Leggere e scrivere file (cap. 10) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U08 Pulire codici articol
+ o e descrizioni (ripasso #2)\; U09 Leggere e scrivere file (cap. 10) + qui
+ z (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8ca42405258274da8a4540da6cfd359cbb9fa5@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270126T204000
+DTEND:20270126T210000
+SUMMARY:🔁 Ripasso Python: U03 Cicli for e while (cap. 3)\, U06 Metodi\, 
+ slicing\, alias\, U08 Stringhe (cap. 8) +1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U03 Cicli for e while (ca
+ p. 3) (ripasso #5)\; U06 Metodi\, slicing\, alias (ripasso #4)\; U08 Strin
+ ghe (cap. 8) (ripasso #3)\; U09 Leggere e scrivere file (cap. 10) + quiz (
+ ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc82bc0bfcc0d40d9773ca420f8df35a71bca32@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270127T210000
+DTEND:20270127T210500
+SUMMARY:🔁 Ripasso Python: U09 CSV all'italiana: separatore \; e virgola 
+ decimale (cap. 18)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U09 CSV all'italiana: sep
+ aratore \; e virgola decimale (cap. 18) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7854a258c92260ba380e08312c250d5ca48144@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270128T204500
+DTEND:20270128T210000
+SUMMARY:🔁 Ripasso Python: U03 Accumulatori: somme\, conteggi\, massimi\,
+  U07 Dizionari (cap. 7)\, U08 Pulire codici articolo e descrizioni
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U03 Accumulatori: somme\,
+  conteggi\, massimi (ripasso #5)\; U07 Dizionari (cap. 7) (ripasso #4)\; U
+ 08 Pulire codici articolo e descrizioni (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:59c08e5c530b0c75804df900e2213c325a499477@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270129T210000
+DTEND:20270129T211000
+SUMMARY:🔁 Ripasso Python: U09 CSV all'italiana: separatore \; e virgola 
+ decimale (cap. 18)\, U10 Mini-progetto distinta base\, parte 1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U09 CSV all'italiana: sep
+ aratore \; e virgola decimale (cap. 18) (ripasso #2)\; U10 Mini-progetto d
+ istinta base\, parte 1 (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:39f1e9e49b116c311b436270056731932a44e8a0@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270130T205000
+DTEND:20270130T210000
+SUMMARY:🔁 Ripasso Python: U07 Liste di dizionari: la distinta come tabel
+ la + quiz\, U09 Leggere e scrivere file (cap. 10) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U07 Liste di dizionari: l
+ a distinta come tabella + quiz (ripasso #4)\; U09 Leggere e scrivere file 
+ (cap. 10) + quiz (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f6e71727b4faa2adb78b6af5f801fe311caac9@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270131T210000
+DTEND:20270131T211000
+SUMMARY:🔁 Ripasso Python: U10 Mini-progetto distinta base\, parte 1\, U1
+ 0 Mini-progetto\, parte 2 + quiz misto
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U10 Mini-progetto distint
+ a base\, parte 1 (ripasso #2)\; U10 Mini-progetto\, parte 2 + quiz misto (
+ ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:4472781ccad397fafd8a2f86fab2b945ae67070a@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270201T210000
+DTEND:20270201T210500
+SUMMARY:🔁 Ripasso Python: U04 Funzioni (cap. 4) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U04 Funzioni (cap. 4) + q
+ uiz (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:82c83d6c7c62e0a21eb4155056fa93ef18e33236@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270202T204500
+DTEND:20270202T210000
+SUMMARY:🔁 Ripasso Python: U08 Stringhe (cap. 8)\, U09 CSV all'italiana: 
+ separatore \; e virgola decimale (cap. 18)\, U10 Mini-progetto\, parte 2 +
+  quiz misto
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U08 Stringhe (cap. 8) (ri
+ passo #4)\; U09 CSV all'italiana: separatore \; e virgola decimale (cap. 1
+ 8) (ripasso #3)\; U10 Mini-progetto\, parte 2 + quiz misto (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:001e4de50c5dcfe3396a693e5b587e08f1f8c506@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270203T210000
+DTEND:20270203T210500
+SUMMARY:🔁 Ripasso Python: Ripasso misto e prova d'esame simulata
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Ripasso misto e prova d'e
+ same simulata (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:0a191bc39b6475dae8207e21fbfa6e70d6d5fec2@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270204T204500
+DTEND:20270204T210000
+SUMMARY:🔁 Ripasso Python: U04 Parametri\, return\, ambito delle variabil
+ i\, U08 Pulire codici articolo e descrizioni\, U10 Mini-progetto distinta 
+ base\, parte 1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U04 Parametri\, return\, 
+ ambito delle variabili (ripasso #5)\; U08 Pulire codici articolo e descriz
+ ioni (ripasso #4)\; U10 Mini-progetto distinta base\, parte 1 (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:ee77037e95ef3596039dec29204b4f0c11ef19f8@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270205T210000
+DTEND:20270205T211000
+SUMMARY:🔁 Ripasso Python: Ripasso misto e prova d'esame simulata\, Ripas
+ so mirato sugli errori
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Ripasso misto e prova d'e
+ same simulata (ripasso #2)\; Ripasso mirato sugli errori (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:5caaeea98cd900502f12979a63073e3134a211db@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270206T204500
+DTEND:20270206T210000
+SUMMARY:🔁 Ripasso Python: U05 Debug\, traceback\, eccezioni (cap. 5)\, U
+ 09 Leggere e scrivere file (cap. 10) + quiz\, U10 Mini-progetto\, parte 2 
+ + quiz misto
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U05 Debug\, traceback\, e
+ ccezioni (cap. 5) (ripasso #5)\; U09 Leggere e scrivere file (cap. 10) + q
+ uiz (ripasso #4)\; U10 Mini-progetto\, parte 2 + quiz misto (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:0913f20bb755cb2ad04677eaa70bf3385ef911d4@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270207T210000
+DTEND:20270207T211000
+SUMMARY:🔁 Ripasso Python: Ripasso mirato sugli errori\, ESAME Ponte 1 (s
+ enza AI)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Ripasso mirato sugli erro
+ ri (ripasso #2)\; ESAME Ponte 1 (senza AI) (ripasso #1)
+END:VEVENT
+BEGIN:VEVENT
+UID:c04acb2da3b6391b644b072f706644db273165f8@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270208T210000
+DTEND:20270208T210500
+SUMMARY:🔁 Ripasso Python: U06 Liste (cap. 6) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U06 Liste (cap. 6) + quiz
+  (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:19571d82becd2e1a9e5c26ffec241d88bbc17053@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270209T210000
+DTEND:20270209T211500
+SUMMARY:🔁 Ripasso Python: U09 CSV all'italiana: separatore \; e virgola 
+ decimale (cap. 18)\, Ripasso misto e prova d'esame simulata\, ESAME Ponte 
+ 1 (senza AI)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U09 CSV all'italiana: sep
+ aratore \; e virgola decimale (cap. 18) (ripasso #4)\; Ripasso misto e pro
+ va d'esame simulata (ripasso #3)\; ESAME Ponte 1 (senza AI) (ripasso #2)
+END:VEVENT
+BEGIN:VEVENT
+UID:fdca364a83180ae461f04ebca2b49b7a62ec44bf@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270211T210000
+DTEND:20270211T211500
+SUMMARY:🔁 Ripasso Python: U06 Metodi\, slicing\, alias\, U10 Mini-proget
+ to distinta base\, parte 1\, Ripasso mirato sugli errori
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U06 Metodi\, slicing\, al
+ ias (ripasso #5)\; U10 Mini-progetto distinta base\, parte 1 (ripasso #4)\
+ ; Ripasso mirato sugli errori (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:e81887189bea0b53e45b32f19eda6011bf536954@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270213T210000
+DTEND:20270213T211500
+SUMMARY:🔁 Ripasso Python: U07 Dizionari (cap. 7)\, U10 Mini-progetto\, p
+ arte 2 + quiz misto\, ESAME Ponte 1 (senza AI)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U07 Dizionari (cap. 7) (r
+ ipasso #5)\; U10 Mini-progetto\, parte 2 + quiz misto (ripasso #4)\; ESAME
+  Ponte 1 (senza AI) (ripasso #3)
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0319e0d4fa79f93d1532e6c10b722f417c9ee9@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270215T210000
+DTEND:20270215T210500
+SUMMARY:🔁 Ripasso Python: U07 Liste di dizionari: la distinta come tabel
+ la + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U07 Liste di dizionari: l
+ a distinta come tabella + quiz (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ee3a78df69675128853909a7cfae47840d315a@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270216T210000
+DTEND:20270216T210500
+SUMMARY:🔁 Ripasso Python: Ripasso misto e prova d'esame simulata
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Ripasso misto e prova d'e
+ same simulata (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:52ef41184a728e6fd808c83c8e8954ace8d99f17@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270218T210000
+DTEND:20270218T211000
+SUMMARY:🔁 Ripasso Python: U08 Stringhe (cap. 8)\, Ripasso mirato sugli e
+ rrori
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U08 Stringhe (cap. 8) (ri
+ passo #5)\; Ripasso mirato sugli errori (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:849f5ea4f98ff667e8056a682341e08f6efec87a@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270220T210000
+DTEND:20270220T211000
+SUMMARY:🔁 Ripasso Python: U08 Pulire codici articolo e descrizioni\, ESA
+ ME Ponte 1 (senza AI)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U08 Pulire codici articol
+ o e descrizioni (ripasso #5)\; ESAME Ponte 1 (senza AI) (ripasso #4)
+END:VEVENT
+BEGIN:VEVENT
+UID:ae82b66b7959ecd4debb0058df39115c0839bdb2@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270222T210000
+DTEND:20270222T210500
+SUMMARY:🔁 Ripasso Python: U09 Leggere e scrivere file (cap. 10) + quiz
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U09 Leggere e scrivere fi
+ le (cap. 10) + quiz (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:55a9ae57fd38a4f2e04c4baa5cb56ae484cb6c80@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270225T210000
+DTEND:20270225T210500
+SUMMARY:🔁 Ripasso Python: U09 CSV all'italiana: separatore \; e virgola 
+ decimale (cap. 18)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U09 CSV all'italiana: sep
+ aratore \; e virgola decimale (cap. 18) (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:b195513c84b822e9c1ccc6ee478342be99918267@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270227T210000
+DTEND:20270227T210500
+SUMMARY:🔁 Ripasso Python: U10 Mini-progetto distinta base\, parte 1
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U10 Mini-progetto distint
+ a base\, parte 1 (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:e1206a6c54166a9d62a9bc28a92ed904640aec65@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270301T210000
+DTEND:20270301T210500
+SUMMARY:🔁 Ripasso Python: U10 Mini-progetto\, parte 2 + quiz misto
+DESCRIPTION:Prima a libro chiuso\, poi controlla. U10 Mini-progetto\, parte
+  2 + quiz misto (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:f99e1db8e53c05b90010d3f5f01d2e81c49918b4@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270304T210000
+DTEND:20270304T210500
+SUMMARY:🔁 Ripasso Python: Ripasso misto e prova d'esame simulata
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Ripasso misto e prova d'e
+ same simulata (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:4fdd822a5393ccd7a6159a06a4d17a88eed9369f@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270306T210000
+DTEND:20270306T210500
+SUMMARY:🔁 Ripasso Python: Ripasso mirato sugli errori
+DESCRIPTION:Prima a libro chiuso\, poi controlla. Ripasso mirato sugli erro
+ ri (ripasso #5)
+END:VEVENT
+BEGIN:VEVENT
+UID:e4aa72aa006299b6f8d904973fbffd23df627027@five-levels
+DTSTAMP:20261212T000027Z
+DTSTART:20270308T210000
+DTEND:20270308T210500
+SUMMARY:🔁 Ripasso Python: ESAME Ponte 1 (senza AI)
+DESCRIPTION:Prima a libro chiuso\, poi controlla. ESAME Ponte 1 (senza AI) 
+ (ripasso #5)
+END:VEVENT
+END:VCALENDAR

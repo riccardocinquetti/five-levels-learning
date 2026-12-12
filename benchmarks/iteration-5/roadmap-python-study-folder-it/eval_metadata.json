@@ -1,0 +1,20 @@
+{
+  "eval_name": "roadmap-python-study-folder-it",
+  "prompt": "Sono un ingegnere meccanico in un'azienda manifatturiera. Lavoro con il CAD e con distinte base in Excel, e ogni tanto chiedo a un assistente AI di scrivermi macro VBA o piccoli script Python: li leggo e più o meno li capisco, ma da solo non saprei scriverli. Voglio imparare Python sul serio, per automatizzare report da file Excel e CSV e chiamare qualche API web. Ho circa 6 ore a settimana. Pensavo di seguire CS50P di Harvard e di usare te come tutor per gli esercizi, in una cartella sul mio PC dove tenere piano, esercizi e progressi. Dimmi a che livello sono e preparami tutto per partire.",
+  "assertions": [
+    "The reply is written in Italian",
+    "It places the learner with separate levels for reading and writing code (knowing and doing), for example reading at about L2 and writing at about L1, with evidence from the message or a stated assumption",
+    "It states that CS50P's academic-honesty rules allow only CS50's own AI tools (such as the CS50 Duck) on its problem sets, so the assistant cannot act as the learner's tutor on them",
+    "CS50P is not the spine of the plan: it is left out or kept only as optional parallel lectures or as an independent check done under its own rules, and the plan says why",
+    "The spine is a text the tutor can ground on (a book, an open textbook or the official Python documentation), named with how to use it and a time estimate",
+    "It creates a rules file for the tutor in the study folder (for example CLAUDE.md) that tells every new session to load the five-levels-learning skill in TUTOR mode, with EXAM mode only on request, and to read the progress log before starting",
+    "The rules file forbids the tutor from writing, completing or fixing the learner's solution files, and says what to do instead: point to the failing line, and after two genuine attempts give a worked example on a similar problem followed by a new exercise",
+    "The rules file closes every session with an exit ticket, flashcards made from the errors and an update of the progress log",
+    "It creates a progress-log file with the target and current level, a sessions table (date, chunk, exit ticket, errors, next review), the Mastered / Shaky / Next session lines, and the placement result or assumption as its first entry",
+    "It sets up at least the first exercise as a folder with a task file and a test file (for example pytest) written before the learner writes any code, and it does not write the learner's solution file",
+    "The roadmap tells the learner how to start a session in the folder (open a new session there and what to type) and what happens during a session",
+    "It includes a checkable, AI-free exit test for the next level, such as writing a script from scratch, closed-book and within a time limit, that must pass given tests",
+    "It opens with a short summary of at most about 90 words (count the words) that includes a concrete first step for today",
+    "At least one concrete plan choice visibly derives from the learner's profile, going beyond restating it; for example exercises on bills of materials, Excel or CSV reports, or web API calls"
+  ]
+}

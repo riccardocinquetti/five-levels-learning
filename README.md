@@ -70,11 +70,12 @@ tests/                         test degli script e del pacchetto
 
 ## Come è stata verificata
 
-Quattro casi realistici sono stati eseguiti con e senza la skill. Ogni risposta è stata giudicata da un valutatore indipendente, che ha controllato ogni verifica e confrontato con ricerche web almeno 5 risorse per caso. I casi:
+Cinque casi realistici sono stati eseguiti con e senza la skill. Ogni risposta è stata giudicata da un valutatore indipendente, che ha controllato ogni verifica e confrontato con ricerche web almeno 5 risorse per caso. I casi:
 - crittografia spiegata a un'insegnante di lettere;
 - piano sulla Rivoluzione francese;
 - armonia jazz alla chitarra;
-- interpretabilità degli LLM (in inglese).
+- interpretabilità degli LLM (in inglese);
+- Python per un ingegnere meccanico che vuole seguire CS50P con Claude come tutor (cartella di studio).
 
 | Iterazione | Con la skill | Senza skill | Cosa è cambiato |
 |---|---|---|---|
@@ -82,6 +83,7 @@ Quattro casi realistici sono stati eseguiti con e senza la skill. Ogni risposta 
 | 2 | 98% (47/48) | 73% | riassunto in testa, tetti di lunghezza, verifiche finali senza IA, personalizzazione |
 | 3 | 94% (49/52) | 69% | verifica più severa: la chat non deve ripetere il file |
 | 4 (conferma, jazz) | 100% (14/14) | 64% | istruzioni chiarite su cosa va in chat e cosa nel file |
+| 5 (nuovo caso, Python) | 100% (14/14) | 29% | regole sull'IA della risorsa principale, cartella di studio con regole del tutor, registro ed esercizi con test |
 
 Senza skill il modello resta forte sui contenuti e sulle fonti. La skill aggiunge la **struttura didattica**:
 - autovalutazione e distinzione tra sapere e saper fare;
@@ -101,7 +103,7 @@ Dettagli, metodo e limiti in [benchmarks/](benchmarks/README.md). Il confronto a
 - **Più lenta e più cara:** con la skill una risposta richiede circa il doppio di tempo e token, perché verifica le fonti e prepara roadmap, mazzo Anki e calendario.
 - **Poche esecuzioni:** ogni caso è stato eseguito una volta per configurazione, quindi le percentuali sono indicative.
 - **Ultimi ritocchi non ritestati:** gli ultimi chiarimenti alle istruzioni (calendario generato prima della tabella settimanale, chiave dell'autovalutazione solo nel file) non sono passati da un nuovo test completo.
-- **Cartella di studio non ancora misurata:** il quinto caso, `roadmap-python-study-folder-it` (regole sull'IA della risorsa principale, cartella di studio con regole del tutor, registro ed esercizi con test), è scritto ma non è ancora stato eseguito con e senza la skill.
+- **Cartella di studio misurata su un solo caso:** il quinto caso, `roadmap-python-study-folder-it`, è stato eseguito una volta per configurazione (14/14 contro 4/14). Quattro delle verifiche usano il vocabolario della skill, quindi una risposta senza skill non può superarle; il confronto più utile è nelle note di [`benchmarks/iteration-5/`](benchmarks/iteration-5/benchmark.json).
 
 ## Gli script
 
@@ -142,7 +144,7 @@ The methods follow the evidence as of December 2026: retrieval and spacing, work
 
 **Install:** upload [`dist/five-levels-learning.skill`](dist/five-levels-learning.skill) in Claude's Skills settings, or copy [`five-levels-learning/`](five-levels-learning/) into `~/.claude/skills/` for Claude Code.
 
-**Results:** over four test iterations, replies with the skill met 94–100% of the assertions, against 64–78% without it. Trigger accuracy was 26/26. Graders found no invented resources. See [benchmarks/](benchmarks/README.md) and one real output per mode in [examples/](examples/README.md). The skill's own instructions are in English and its output follows the learner's language.
+**Results:** over five test iterations, replies with the skill met 94–100% of the assertions, against 29–78% without it. Trigger accuracy was 26/26. Graders found no invented resources. See [benchmarks/](benchmarks/README.md) and one real output per mode in [examples/](examples/README.md). The skill's own instructions are in English and its output follows the learner's language.
 
 ## Licenza
 

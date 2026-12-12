@@ -1,0 +1,6 @@
+{
+    // Solo per questa cartella di studio: spegne chat e suggerimenti AI integrati di VS Code (Copilot),
+    // cosi' il codice degli esercizi lo scrivi tu. Fuori da questa cartella VS Code resta com'era.
+    // Per riaccenderli: cancella questa riga o mettila a false.
+    "chat.disableAIFeatures": true
+}
